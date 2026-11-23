@@ -8,1994 +8,1994 @@ XOM,Exxonmobil Holdings Corp,NYSE
 JNJ,Johnson & Johnson,NYSE
 MA,Mastercard Incorporated,NYSE
 ABBV,AbbVie Inc.,NYSE
-CVX,Chevron Corporation,NYSE
-BRK A,Berkshire Hathaway Inc Class A,NYSE
 KO,Coca-Cola Co,NYSE
+BRK A,Berkshire Hathaway Inc Class A,NYSE
+CVX,Chevron Corporation,NYSE
 PG,The Procter & Gamble Company,NYSE
-ORCL,Oracle Corporation,NYSE
-UNH,UnitedHealth Group Incorporated,NYSE
+HD,The Home Depot  Inc.,NYSE
 MRK,Merck & Co Inc,NYSE
 BAC,Bank of America Corporation,NYSE
-HD,The Home Depot  Inc.,NYSE
 GE,General Electric Company,NYSE
+ORCL,Oracle Corporation,NYSE
+UNH,UnitedHealth Group Incorporated,NYSE
 PM,Philip Morris International Inc.,NYSE
-HSBC,HSBC Holdings PLC ADR,NYSE
 NVS,Novartis AG ADR,NYSE
-WHR PRA,Whirlpool Dep Shs Repstg 1 20th Int Mandatory Conv Prf Series A,NYSE
-MS,Morgan Stanley,NYSE
+HSBC,HSBC Holdings PLC ADR,NYSE
+SMFG,Sumitomo Mitsui Financial Group  Inc. ADR,NYSE
 AZN,AstraZeneca PLC,NYSE
+WHR PRA,Whirlpool Dep Shs Repstg 1 20th Int Mandatory Conv Prf Series A,NYSE
 SHEL,Shell plc ADR,NYSE
+MS,Morgan Stanley,NYSE
+RTX,RTX Corporation,NYSE
 RY,Royal Bank of Canada,NYSE
+TMO,Thermo Fisher Scientific Inc.,NYSE
+TM,TOYOTA MOTOR CORPORATION ADR,NYSE
+WFC,Wells Fargo & Company,NYSE
 CAT,Caterpillar Inc,NYSE
 SAP,SAP SE ADR,NYSE
-RTX,RTX Corporation,NYSE
 GS,The Goldman Sachs Group  Inc.,NYSE
-TMO,Thermo Fisher Scientific Inc.,NYSE
-WFC,Wells Fargo & Company,NYSE
-ANET,Arista Networks  Inc.,NYSE
-TM,TOYOTA MOTOR CORPORATION ADR,NYSE
-MUFG,Mitsubishi UFJ Financial Group  Inc. ADR,NYSE
-BABA,Alibaba Group Holding Limited ADR,NYSE
 IBM,International Business Machines Corp,NYSE
-DELL,Dell Technologies Inc,NYSE
+ANET,Arista Networks  Inc.,NYSE
+MUFG,Mitsubishi UFJ Financial Group  Inc. ADR,NYSE
 AXP,American Express Company,NYSE
-GEV,GE Vernova Inc.,NYSE
-TTE,TotalEnergies SE,NYSE
+BABA,Alibaba Group Holding Limited ADR,NYSE
 DIS,The Walt Disney Company,NYSE
-C,Citigroup Inc.,NYSE
-TD,The Toronto-Dominion Bank,NYSE
-BHP,BHP Group Ltd ADR,NYSE
-BLK,BlackRock  Inc.,NYSE
-APH,Amphenol Corp,NYSE
-VZ,Verizon Communications Inc,NYSE
+TTE,TotalEnergies SE,NYSE
 MCD,McDonald's Corp,NYSE
+VZ,Verizon Communications Inc,NYSE
+TD,The Toronto-Dominion Bank,NYSE
+GEV,GE Vernova Inc.,NYSE
+C,Citigroup Inc.,NYSE
+BLK,BlackRock  Inc.,NYSE
 ABT,Abbott Laboratories,NYSE
-DE,Deere & Co,NYSE
-UNP,Union Pacific Corporation,NYSE
+DELL,Dell Technologies Inc,NYSE
 WELL,Welltower Inc.,NYSE
-CRM,Salesforce  Inc.,NYSE
 NEE,NextEra Energy  Inc.,NYSE
-SAN,Banco Santander S.A. ADR,NYSE
+APH,Amphenol Corp,NYSE
+BHP,BHP Group Ltd ADR,NYSE
+UNP,Union Pacific Corporation,NYSE
+DE,Deere & Co,NYSE
 COP,ConocoPhillips,NYSE
-PFE,Pfizer Inc.,NYSE
-DHR,Danaher Corporation,NYSE
+SAN,Banco Santander S.A. ADR,NYSE
 SCHW,The Charles Schwab Corporation,NYSE
-UBS,UBS Group AG,NYSE
+DHR,Danaher Corporation,NYSE
 SONY,Sony Group Corporation ADR,NYSE
-SMFG,Sumitomo Mitsui Financial Group  Inc. ADR,NYSE
-T,AT&T Inc.,NYSE
-ACN,Accenture PLC,NYSE
+PFE,Pfizer Inc.,NYSE
 TJX,The TJX Companies  Inc.,NYSE
-BUD,Anheuser-Busch Inbev SA ADR,NYSE
-BX,Blackstone Inc.,NYSE
+T,AT&T Inc.,NYSE
+CRM,Salesforce  Inc.,NYSE
+UBS,UBS Group AG,NYSE
 CB,Chubb Limited,NYSE
-UL,Unilever PLC ADR,NYSE
-BBVA,Banco Bilbao Vizcaya Argentaria  S.A. ADR,NYSE
-UBER,Uber Technologies  Inc.,NYSE
-SCCO,Southern Copper Corp,NYSE
-NVO,Novo Nordisk A/S ADR,NYSE
-LMT,Lockheed Martin Corporation,NYSE
-SPGI,S&P Global Inc.,NYSE
-ETN,Eaton Corporation PLC,NYSE
-PGR,The Progressive Corporation,NYSE
-BA,Boeing Co,NYSE
-BTI,British American Tobacco p.l.c. ADR,NYSE
 HDB,HDFC Bank Limited ADR,NYSE
+UL,Unilever PLC ADR,NYSE
+BUD,Anheuser-Busch Inbev SA ADR,NYSE
+PGR,The Progressive Corporation,NYSE
+BX,Blackstone Inc.,NYSE
+ACN,Accenture PLC,NYSE
+LMT,Lockheed Martin Corporation,NYSE
+UBER,Uber Technologies  Inc.,NYSE
+BBVA,Banco Bilbao Vizcaya Argentaria  S.A. ADR,NYSE
 MDT,Medtronic PLC,NYSE
-MO,Altria Group Inc,NYSE
-BMY,Bristol-Myers Squibb Company,NYSE
-LOW,Lowe's Companies Inc,NYSE
-MCK,McKesson Corp,NYSE
-SPOT,Spotify Technology S.A.,NYSE
-MFG,Mizuho Financial Group  Inc. ADR,NYSE
+SPGI,S&P Global Inc.,NYSE
 IBN,ICICI Bank Limited ADR,NYSE
+NVO,Novo Nordisk A/S ADR,NYSE
+MO,Altria Group Inc,NYSE
+LOW,Lowe's Companies Inc,NYSE
+BA,Boeing Co,NYSE
+MCK,McKesson Corp,NYSE
+BTI,British American Tobacco p.l.c. ADR,NYSE
+ETN,Eaton Corporation PLC,NYSE
+BMY,Bristol-Myers Squibb Company,NYSE
+SPOT,Spotify Technology S.A.,NYSE
+SYK,Stryker Corporation,NYSE
 PLD,Prologis  Inc.,NYSE
+SCCO,Southern Copper Corp,NYSE
+BP,BP PLC ADR,NYSE
 PH,Parker-Hannifin Corporation,NYSE
 BMO,Bank of Montreal,NYSE
-BP,BP PLC ADR,NYSE
-SYK,Stryker Corporation,NYSE
-NEM,Newmont Corporation,NYSE
+SO,Southern Co,NYSE
+MFG,Mizuho Financial Group  Inc. ADR,NYSE
 COF,Capital One Financial Corp,NYSE
 CVS,CVS Health Corporation,NYSE
-MPC,Marathon Petroleum Corporation,NYSE
 BNS,The Bank of Nova Scotia,NYSE
-NET,Cloudflare  Inc.,NYSE
-SO,Southern Co,NYSE
-EQNR,Equinor ASA ADR,NYSE
 ENB,Enbridge Inc.,NYSE
-NOW,ServiceNow  Inc.,NYSE
-VLO,Valero Energy Corp,NYSE
-CM,Canadian Imperial Bank of Commerce,NYSE
-HCA,HCA Healthcare  Inc.,NYSE
-RIO,Rio Tinto plc ADR,NYSE
-PSX,Phillips 66,NYSE
-BNY,Bank of New York Mellon Corp,NYSE
-SNOW,Snowflake Inc.,NYSE
-GSK,GSK plc ADR,NYSE
-CNQ,Canadian Natural Resources Ltd,NYSE
 DUK,Duke Energy Corp,NYSE
-BN,Brookfield Corporation,NYSE
-ICE,Intercontinental Exchange  Inc.,NYSE
+MPC,Marathon Petroleum Corporation,NYSE
+HCA,HCA Healthcare  Inc.,NYSE
+NET,Cloudflare  Inc.,NYSE
+NEM,Newmont Corporation,NYSE
+EQNR,Equinor ASA ADR,NYSE
 MRSH,Marsh & McLennan Companies  Inc.,NYSE
-GLW,Corning Incorporated,NYSE
-GD,General Dynamics Corp,NYSE
+GSK,GSK plc ADR,NYSE
 WM,Waste Management Inc,NYSE
+BNY,Bank of New York Mellon Corp,NYSE
+ICE,Intercontinental Exchange  Inc.,NYSE
+CM,Canadian Imperial Bank of Commerce,NYSE
+PSX,Phillips 66,NYSE
+VLO,Valero Energy Corp,NYSE
+BN,Brookfield Corporation,NYSE
+GD,General Dynamics Corp,NYSE
+RIO,Rio Tinto plc ADR,NYSE
+NOW,ServiceNow  Inc.,NYSE
 UPS,United Parcel Service Inc,NYSE
-USB,U.S. Bancorp,NYSE
+SNOW,Snowflake Inc.,NYSE
 MMM,3M Company,NYSE
-ING,ING Groep N.V. ADR,NYSE
+CNQ,Canadian Natural Resources Ltd,NYSE
+USB,U.S. Bancorp,NYSE
+MSI,Motorola Solutions Inc,NYSE
+AMT,American Tower Corporation,NYSE
 ELV,Elevance Health Inc,NYSE
 PNC,The PNC Financial Services Group  Inc.,NYSE
 TT,Trane Technologies PLC,NYSE
-EMR,Emerson Electric Co,NYSE
 PWR,Quanta Services Inc,NYSE
-AEM,Agnico Eagle Mines Limited,NYSE
-AMT,American Tower Corporation,NYSE
-MSI,Motorola Solutions Inc,NYSE
+ING,ING Groep N.V. ADR,NYSE
 HWM,Howmet Aerospace Inc.,NYSE
-MCO,Moody's Corporation,NYSE
-KKR,KKR & Co Inc,NYSE
+EMR,Emerson Electric Co,NYSE
 ECL,Ecolab Inc.,NYSE
-RCL,Royal Caribbean Cruises Ltd.,NYSE
-WMB,The Williams Companies  Inc.,NYSE
-FCX,Freeport-McMoRan Inc,NYSE
-NGG,National Grid PLC ADR,NYSE
 SHW,Sherwin-Williams Co,NYSE
-BAM,BROOKFIELD ASSET MANAGEMENT LTD,NYSE
-JCI,Johnson Controls International PLC,NYSE
+GLW,Corning Incorporated,NYSE
 TRV,The Travelers Companies  Inc.,NYSE
-EPD,Enterprise Products Partners Units,NYSE
-E,Eni SpA ADR,NYSE
-EOG,EOG Resources  Inc.,NYSE
+MCO,Moody's Corporation,NYSE
+WMB,The Williams Companies  Inc.,NYSE
+NGG,National Grid PLC ADR,NYSE
+BAM,BROOKFIELD ASSET MANAGEMENT LTD,NYSE
+RCL,Royal Caribbean Cruises Ltd.,NYSE
+KKR,KKR & Co Inc,NYSE
+CL,Colgate-Palmolive Company,NYSE
+JCI,Johnson Controls International PLC,NYSE
 CP,Canadian Pacific Kansas City Limited,NYSE
 ITW,Illinois Tool Works Inc,NYSE
-SU,Suncor Energy Inc (Canada),NYSE
-CVNA,Carvana Co,NYSE
-ASX,ASE Technology Holding Co.  Ltd. ADR,NYSE
-CL,Colgate-Palmolive Company,NYSE
-CI,The Cigna Group,NYSE
+EPD,Enterprise Products Partners Units,NYSE
+EOG,EOG Resources  Inc.,NYSE
+AEM,Agnico Eagle Mines Limited,NYSE
 NOC,Northrop Grumman Corp,NYSE
-VRT,Vertiv Holdings Co,NYSE
+E,Eni SpA ADR,NYSE
 RSG,Republic Services Inc,NYSE
-CNI,Canadian National Railway Co,NYSE
-SLB,SLB N.V.,NYSE
-BCS,Barclays PLC ADR,NYSE
-AMX,America Movil SAB de CV ADR,NYSE
-FDX,FedEx Corp,NYSE
-SPG,Simon Property Group Inc,NYSE
-LYG,Lloyds Banking Group PLC ADR,NYSE
-NSC,Norfolk Southern Corp,NYSE
 TGT,Target Corp,NYSE
-APO,Apollo Global Management  Inc.,NYSE
-RACE,Ferrari N.V.,NYSE
-MFC,Manulife Financial Corporation,NYSE
+AMX,America Movil SAB de CV ADR,NYSE
+SU,Suncor Energy Inc (Canada),NYSE
+CNI,Canadian National Railway Co,NYSE
+SPG,Simon Property Group Inc,NYSE
 AJG,Arthur J. Gallagher & Co.,NYSE
-GM,General Motors Co,NYSE
+CI,The Cigna Group,NYSE
+FDX,FedEx Corp,NYSE
 AON,Aon PLC,NYSE
+CVNA,Carvana Co,NYSE
+NSC,Norfolk Southern Corp,NYSE
+RACE,Ferrari N.V.,NYSE
+TAK,Takeda Pharmaceutical Company Limited ADR,NYSE
+LYG,Lloyds Banking Group PLC ADR,NYSE
+BCS,Barclays PLC ADR,NYSE
+SLB,SLB N.V.,NYSE
 KMI,Kinder Morgan  Inc.,NYSE
+MFC,Manulife Financial Corporation,NYSE
 RELX,Relx PLC ADR,NYSE
 APD,Air Products and Chemicals  Inc.,NYSE
-GWW,WW Grainger Inc,NYSE
-URI,United Rentals  Inc.,NYSE
-DB,Deutsche Bank AG,NYSE
-DLR,Digital Realty Trust  Inc.,NYSE
-COR,Cencora  Inc.,NYSE
-TAK,Takeda Pharmaceutical Company Limited ADR,NYSE
-PBR,Petroleo Brasileiro ADR Reptg 2,NYSE
-TRP,TC Energy Corporation,NYSE
-TDG,TransDigm Group Incorporated,NYSE
 ALL,Allstate Corp,NYSE
+FCX,Freeport-McMoRan Inc,NYSE
+APO,Apollo Global Management  Inc.,NYSE
+VRT,Vertiv Holdings Co,NYSE
+GWW,WW Grainger Inc,NYSE
+DLR,Digital Realty Trust  Inc.,NYSE
+URI,United Rentals  Inc.,NYSE
+ASX,ASE Technology Holding Co.  Ltd. ADR,NYSE
+TRP,TC Energy Corporation,NYSE
+COR,Cencora  Inc.,NYSE
 CAH,Cardinal Health  Inc.,NYSE
-MET,MetLife  Inc.,NYSE
-BSX,Boston Scientific Corporation,NYSE
-HPE,Hewlett Packard Enterprise Company,NYSE
-TRGP,Targa Resources Corp.,NYSE
-NU,Nu Holdings Ltd.,NYSE
 AFL,Aflac Incorporated,NYSE
-LNG,Cheniere Energy  Inc.,NYSE
-NWG,NatWest Group PLC ADR,NYSE
+TDG,TransDigm Group Incorporated,NYSE
+BSX,Boston Scientific Corporation,NYSE
 PSA,Public Storage,NYSE
-TEL,TE Connectivity PLC,NYSE
-CMI,Cummins Inc,NYSE
+LNG,Cheniere Energy  Inc.,NYSE
+MET,MetLife  Inc.,NYSE
+TRGP,Targa Resources Corp.,NYSE
+PBR,Petroleo Brasileiro ADR Reptg 2,NYSE
 CRH,CRH PLC,NYSE
 EW,Edwards Lifesciences Corporation,NYSE
-B,Barrick Mining Corporation,NYSE
-TFC,Truist Financial Corporation,NYSE
-WPM,Wheaton Precious Metals Corp.,NYSE
+NWG,NatWest Group PLC ADR,NYSE
+DB,Deutsche Bank AG,NYSE
 D,Dominion Energy  Inc.,NYSE
 BDX,Becton Dickinson and Co,NYSE
-OXY,Occidental Petroleum Corp,NYSE
+TEL,TE Connectivity PLC,NYSE
 MPLX,MPLX Common Units,NYSE
-BE,Bloom Energy Corporation,NYSE
-DAL,Delta Air Lines  Inc.,NYSE
-NUE,Nucor Corporation,NYSE
-OKE,ONEOK  Inc. (Oklahoma),NYSE
-DEO,Diageo PLC ADR,NYSE
-NKE,NIKE  Inc.,NYSE
+CMI,Cummins Inc,NYSE
 O,Realty Income Corporation,NYSE
-AME,AMETEK Inc,NYSE
-GRMN,Garmin Ltd.,NYSE
-HUM,Humana Inc.,NYSE
-ETR,Entergy Corp,NYSE
-DVN,Devon Energy Corporation,NYSE
-CVE,Cenovus Energy Incorporation,NYSE
+TFC,Truist Financial Corporation,NYSE
+HPE,Hewlett Packard Enterprise Company,NYSE
+NU,Nu Holdings Ltd.,NYSE
+DEO,Diageo PLC ADR,NYSE
+NUE,Nucor Corporation,NYSE
+OXY,Occidental Petroleum Corp,NYSE
+OKE,ONEOK  Inc. (Oklahoma),NYSE
+DAL,Delta Air Lines  Inc.,NYSE
 AZO,AutoZone  Inc.,NYSE
+GRMN,Garmin Ltd.,NYSE
+B,Barrick Mining Corporation,NYSE
+AME,AMETEK Inc,NYSE
+WPM,Wheaton Precious Metals Corp.,NYSE
+ETR,Entergy Corp,NYSE
 SRE,Sempra,NYSE
-TEVA,Teva Pharmaceutical Industries Limited,NYSE
-XYZ,Block  Inc.,NYSE
-LHX,L3Harris Technologies  Inc.,NYSE
-KEYS,Keysight Technologies  Inc.,NYSE
-WAB,Westinghouse Air Brake Technologies Corp,NYSE
-INFY,Infosys Limited ADR,NYSE
+CVE,Cenovus Energy Incorporation,NYSE
+NKE,NIKE  Inc.,NYSE
 VMRK,Vivmark Residential,NYSE
-FERG,Ferguson Enterprises Inc.,NYSE
-FITB,Fifth Third Bancorp,NYSE
+INFY,Infosys Limited ADR,NYSE
 A,Agilent Technologies Inc,NYSE
-VEEV,Veeva Systems Inc.,NYSE
-WCN,Waste Connections  Inc.,NYSE
-VYLR,Vylor Inc.,NYSE
-MT,ArcelorMittal SA ADR,NYSE
-VALE,Vale S.A. ADR,NYSE
-FNV,Franco-Nevada Corporation,NYSE
-F,Ford Motor Co,NYSE
+DVN,Devon Energy Corporation,NYSE
+HUM,Humana Inc.,NYSE
+FERG,Ferguson Enterprises Inc.,NYSE
+LHX,L3Harris Technologies  Inc.,NYSE
+TEVA,Teva Pharmaceutical Industries Limited,NYSE
 VTR,Ventas  Inc.,NYSE
-STT,State Street Corporation,NYSE
-MSCI,MSCI Inc.,NYSE
-NOK,Nokia Oyj ADR,NYSE
-WAT,Waters Corp,NYSE
-VST,Vistra Corp.,NYSE
-AMP,Ameriprise Financial Inc,NYSE
-ED,Consolidated Edison  Inc.,NYSE
+VYLR,Vylor Inc.,NYSE
+WAB,Westinghouse Air Brake Technologies Corp,NYSE
 CMG,Chipotle Mexican Grill  Inc.,NYSE
-HMC,HONDA MOTOR CO.  LTD. ADR,NYSE
-ARES,Ares Management Corporation,NYSE
-CARR,Carrier Global Corporation,NYSE
-ROK,Rockwell Automation Inc,NYSE
-IQV,IQVIA Holdings Inc,NYSE
-PBR A,Petroleo Brasileiro ADR Reptg 2 Pref Shs,NYSE
-AU,Anglogold Ashanti PLC,NYSE
+WCN,Waste Connections  Inc.,NYSE
+FITB,Fifth Third Bancorp,NYSE
+F,Ford Motor Co,NYSE
+KEYS,Keysight Technologies  Inc.,NYSE
+MSCI,MSCI Inc.,NYSE
+WAT,Waters Corp,NYSE
+FNV,Franco-Nevada Corporation,NYSE
+MT,ArcelorMittal SA ADR,NYSE
+XYZ,Block  Inc.,NYSE
+BE,Bloom Energy Corporation,NYSE
+ED,Consolidated Edison  Inc.,NYSE
 YUM,Yum! Brands  Inc.,NYSE
-COHR,Coherent Corp.,NYSE
-AIG,American International Group  Inc.,NYSE
-SE,Sea Ltd ADR,NYSE
-ABEV,Ambev SA ADR,NYSE
-PRU,Prudential Financial Inc,NYSE
-STM,STMicroelectronics N.V. ADR,NYSE
-KR,Kroger Co,NYSE
-LYV,Live Nation Entertainment  Inc.,NYSE
-KB,KB Financial Group Inc. ADR,NYSE
-ITUB,Itau Unibanco Holding SA ADR,NYSE
-UI,Ubiquiti Inc.,NYSE
-EL,Estee Lauder Companies Inc,NYSE
-SLF,Sun Life Financial Inc,NYSE
-HLN,Haleon PLC ADR,NYSE
+VEEV,Veeva Systems Inc.,NYSE
+HMC,HONDA MOTOR CO.  LTD. ADR,NYSE
+STT,State Street Corporation,NYSE
 VIK,Viking Holdings Ltd,NYSE
-WDS,Woodside Energy Group Ltd ADR,NYSE
-CIEN,Ciena Corporation,NYSE
-DHI,D.R. Horton  Inc.,NYSE
-CCL,Carnival Corporation Ltd,NYSE
-FIX,Comfort Systems USA  Inc.,NYSE
+AMP,Ameriprise Financial Inc,NYSE
+AIG,American International Group  Inc.,NYSE
+CARR,Carrier Global Corporation,NYSE
+LYV,Live Nation Entertainment  Inc.,NYSE
+ARES,Ares Management Corporation,NYSE
+IQV,IQVIA Holdings Inc,NYSE
+KR,Kroger Co,NYSE
+VALE,Vale S.A. ADR,NYSE
+PRU,Prudential Financial Inc,NYSE
+ABEV,Ambev SA ADR,NYSE
+HLN,Haleon PLC ADR,NYSE
+ROK,Rockwell Automation Inc,NYSE
+VST,Vistra Corp.,NYSE
 RKT,Rocket Companies Inc,NYSE
+NOK,Nokia Oyj ADR,NYSE
+DHI,D.R. Horton  Inc.,NYSE
 WEC,WEC Energy Group  Inc.,NYSE
-CHT,Chunghwa Telecom Co Ltd ADR,NYSE
-CCI,Crown Castle Inc,NYSE
-UMC,United Microelectronics Corp ADR,NYSE
-CBRE,CBRE Group  Inc.,NYSE
 SYY,Sysco Corporation,NYSE
-SKYD,Skydance Corporation,NYSE
-PEG,Public Service Enterprise Group Incorporated,NYSE
+SLF,Sun Life Financial Inc,NYSE
+PBR A,Petroleo Brasileiro ADR Reptg 2 Pref Shs,NYSE
+CHT,Chunghwa Telecom Co Ltd ADR,NYSE
+KB,KB Financial Group Inc. ADR,NYSE
+WDS,Woodside Energy Group Ltd ADR,NYSE
 ALC,Alcon AG,NYSE
 TFIN PR,Triumph Financial 40 Dep Shs Repstg 1 Perp Non Cum 7 125  Pref Shs Series C,NYSE
+COHR,Coherent Corp.,NYSE
+PEG,Public Service Enterprise Group Incorporated,NYSE
+AU,Anglogold Ashanti PLC,NYSE
+HIG,The Hartford Insurance Group  Inc.,NYSE
+CBRE,CBRE Group  Inc.,NYSE
+FIX,Comfort Systems USA  Inc.,NYSE
+EL,Estee Lauder Companies Inc,NYSE
+CCL,Carnival Corporation Ltd,NYSE
+UI,Ubiquiti Inc.,NYSE
+MLM,Martin Marietta Materials  Inc.,NYSE
+SE,Sea Ltd ADR,NYSE
+HSY,The Hershey Company,NYSE
+ITUB,Itau Unibanco Holding SA ADR,NYSE
+CCI,Crown Castle Inc,NYSE
+STM,STMicroelectronics N.V. ADR,NYSE
+VMC,Vulcan Materials Co,NYSE
 IX,ORIX CORPORATION ADR,NYSE
 TKO,TKO Group Holdings Inc,NYSE
-HIG,The Hartford Insurance Group  Inc.,NYSE
-MLM,Martin Marietta Materials  Inc.,NYSE
-P,Everpure Inc,NYSE
-VMC,Vulcan Materials Co,NYSE
 RBLX,Roblox Corporation,NYSE
-CNC,Centene Corp,NYSE
-HSY,The Hershey Company,NYSE
-ADM,Archer-Daniels-Midland Co,NYSE
+CIEN,Ciena Corporation,NYSE
 MTD,Mettler-Toledo International Inc.,NYSE
-IRM,Iron Mountain Inc,NYSE
-NTR,Nutrien Ltd,NYSE
-ZTS,Zoetis Inc,NYSE
 RMD,ResMed Inc.,NYSE
-SUNB,Sunbelt Rentals Holdings Inc,NYSE
 EXR,Extra Space Storage Inc.,NYSE
-VG,Venture Global  Inc.,NYSE
-EQT,EQT Corporation,NYSE
-TWLO,Twilio Inc.,NYSE
-IR,Ingersoll Rand Inc.,NYSE
-RJF,Raymond James Financial  Inc.,NYSE
-SN,SharkNinja  Inc.,NYSE
-GFI,Gold Fields Limited ADR,NYSE
+ZTS,Zoetis Inc,NYSE
+CNC,Centene Corp,NYSE
+SKYD,Skydance Corporation,NYSE
+P,Everpure Inc,NYSE
+IRM,Iron Mountain Inc,NYSE
+UMC,United Microelectronics Corp ADR,NYSE
+ADM,Archer-Daniels-Midland Co,NYSE
 AEE,Ameren Corporation,NYSE
-EC,Ecopetrol SA ADR,NYSE
-MTB,M&T Bank Corporation,NYSE
-PUK,Prudential plc ADR,NYSE
-SHG,Shinhan Financial Group Co.  Ltd. ADR,NYSE
-TS,Tenaris SA ADR,NYSE
-CCJ,Cameco Corporation,NYSE
+EQT,EQT Corporation,NYSE
 FTS,Fortis Inc.,NYSE
-CLS,Celestica Inc.,NYSE
-LH,Labcorp Holdings Inc.,NYSE
-WSM,Williams-Sonoma Inc,NYSE
-CQP,Cheniere Energy Partners Units,NYSE
-ATO,Atmos Energy Corporation,NYSE
-AWK,American Water Works Company  Inc.,NYSE
-KHC,The Kraft Heinz Company,NYSE
-PHG,Koninklijke Philips N.V. ADR,NYSE
-TDY,Teledyne Technologies Incorporated,NYSE
-DG,Dollar General Corp,NYSE
-CPAY,Corpay  Inc.,NYSE
-OTIS,Otis Worldwide Corporation,NYSE
-BAP,Credicorp Ltd,NYSE
-PBA,Pembina Pipeline Corporation,NYSE
 PCG,PG&E Corp,NYSE
-TECK,Teck Resources Ltd,NYSE
-DTE,DTE Energy Company,NYSE
-WST,West Pharmaceutical Services  Inc.,NYSE
-EME,EMCOR Group  Inc.,NYSE
+NTR,Nutrien Ltd,NYSE
+VG,Venture Global  Inc.,NYSE
+IR,Ingersoll Rand Inc.,NYSE
+KHC,The Kraft Heinz Company,NYSE
+SN,SharkNinja  Inc.,NYSE
+RJF,Raymond James Financial  Inc.,NYSE
+SUNB,Sunbelt Rentals Holdings Inc,NYSE
+MTB,M&T Bank Corporation,NYSE
+LH,Labcorp Holdings Inc.,NYSE
+AWK,American Water Works Company  Inc.,NYSE
+PUK,Prudential plc ADR,NYSE
 WRB,W. R. Berkley Corporation,NYSE
-VLTO,Veralto Corporation,NYSE
+SHG,Shinhan Financial Group Co.  Ltd. ADR,NYSE
+OTIS,Otis Worldwide Corporation,NYSE
+DG,Dollar General Corp,NYSE
+ATO,Atmos Energy Corporation,NYSE
 DGX,Quest Diagnostics Inc,NYSE
-NMR,Nomura Holdings  Inc. ADR,NYSE
-HAL,Halliburton Company,NYSE
-DOV,Dover Corporation,NYSE
-VICI,VICI Properties Inc,NYSE
-CFG,Citizens Financial Group Inc,NYSE
-CNP,CenterPoint Energy  Inc.,NYSE
-CPNG,Coupang  Inc.,NYSE
+VLTO,Veralto Corporation,NYSE
+DTE,DTE Energy Company,NYSE
+GFI,Gold Fields Limited ADR,NYSE
+PBA,Pembina Pipeline Corporation,NYSE
+PHG,Koninklijke Philips N.V. ADR,NYSE
+TS,Tenaris SA ADR,NYSE
+TDY,Teledyne Technologies Incorporated,NYSE
+CPAY,Corpay  Inc.,NYSE
+EC,Ecopetrol SA ADR,NYSE
+CQP,Cheniere Energy Partners Units,NYSE
 FE,FirstEnergy Corp,NYSE
-PPG,PPG Industries  Inc.,NYSE
+WST,West Pharmaceutical Services  Inc.,NYSE
 ES,Eversource Energy,NYSE
-PPL,PPL Corp,NYSE
+BAP,Credicorp Ltd,NYSE
+VICI,VICI Properties Inc,NYSE
+TWLO,Twilio Inc.,NYSE
+EME,EMCOR Group  Inc.,NYSE
 CHD,Church & Dwight Co Inc,NYSE
-HPQ,HP Inc,NYSE
-IHG,InterContinental Hotels Group PLC ADR,NYSE
-QSR,Restaurant Brands International Inc.,NYSE
-AER,AerCap Holdings N.V.,NYSE
-JBL,Jabil Inc.,NYSE
-TPR,Tapestry  Inc.,NYSE
-ATI,ATI Inc.,NYSE
-FMX,Fomento Economico Mexicano SAB de CV ADR,NYSE
+PPL,PPL Corp,NYSE
+CNP,CenterPoint Energy  Inc.,NYSE
+PPG,PPG Industries  Inc.,NYSE
+DOV,Dover Corporation,NYSE
+CPNG,Coupang  Inc.,NYSE
 DRI,Darden Restaurants Inc,NYSE
-FTI,TechnipFMC PLC,NYSE
+CLS,Celestica Inc.,NYSE
+QSR,Restaurant Brands International Inc.,NYSE
+CCJ,Cameco Corporation,NYSE
+HAL,Halliburton Company,NYSE
+HPQ,HP Inc,NYSE
+NMR,Nomura Holdings  Inc. ADR,NYSE
+EXPD,Expeditors International of Washington Inc,NYSE
+IHG,InterContinental Hotels Group PLC ADR,NYSE
+FMX,Fomento Economico Mexicano SAB de CV ADR,NYSE
+WSM,Williams-Sonoma Inc,NYSE
+CFG,Citizens Financial Group Inc,NYSE
+AER,AerCap Holdings N.V.,NYSE
+TECK,Teck Resources Ltd,NYSE
+JBL,Jabil Inc.,NYSE
 STE,STERIS plc,NYSE
 LVS,Las Vegas Sands Corp.,NYSE
-EXPD,Expeditors International of Washington Inc,NYSE
-Q,Qnity Electronics  Inc.,NYSE
-STZ,Constellation Brands  Inc.,NYSE
-RF,Regions Financial Corporation,NYSE
-KGC,Kinross Gold Corporation,NYSE
 GPN,Global Payments Inc,NYSE
-IOT,Samsara Inc.,NYSE
-MKL,Markel Group Inc.,NYSE
-OMC,Omnicom Group Inc,NYSE
-DOW,Dow Inc.,NYSE
 BRO,Brown & Brown Inc,NYSE
-U,Unity Software Inc.,NYSE
-PHM,PulteGroup  Inc.,NYSE
-USFD,US Foods Holding Corp.,NYSE
+STZ,Constellation Brands  Inc.,NYSE
 EIX,Edison International,NYSE
-HUBB,Hubbell Inc,NYSE
-RL,Ralph Lauren Corporation,NYSE
-RBRK,Rubrik  Inc.,NYSE
-THC,Tenet Healthcare Corp,NYSE
-KEY,KeyCorp,NYSE
-L,Loews Corporation,NYSE
-SYF,Synchrony Financial,NYSE
-XPO,XPO  Inc.,NYSE
-PKG,Packaging Corp of America,NYSE
-SW,Smurfit WestRock PLC,NYSE
-NI,NiSource Inc.,NYSE
-CMS,CMS Energy Corporation,NYSE
-EFX,Equifax Inc.,NYSE
-LUV,Southwest Airlines Co,NYSE
-BBY,Best Buy Co.  Inc.,NYSE
-AMRZ,Amrize AG,NYSE
-RS,Reliance  Inc.,NYSE
-BR,Broadridge Financial Solutions Inc,NYSE
-XYL,Xylem Inc,NYSE
-HEI A,HEICO Corporation Class A,NYSE
-WIT,Wipro Limited ADR,NYSE
-LYB,LyondellBasell Industries N.V.,NYSE
+MKL,Markel Group Inc.,NYSE
+TPR,Tapestry  Inc.,NYSE
+OMC,Omnicom Group Inc,NYSE
+USFD,US Foods Holding Corp.,NYSE
+PHM,PulteGroup  Inc.,NYSE
+FTI,TechnipFMC PLC,NYSE
+RF,Regions Financial Corporation,NYSE
+ATI,ATI Inc.,NYSE
 TSN,Tyson Foods Inc,NYSE
-NRG,NRG Energy Inc,NYSE
-DD,DuPont de Nemours  Inc.,NYSE
-BEKE,KE Holdings Inc. ADR,NYSE
-IFF,International Flavors & Fragrances Inc.,NYSE
-AMCR,Amcor PLC,NYSE
-FTV,Fortive Corporation,NYSE
-TOST,Toast  Inc.,NYSE
-TPL,Texas Pacific Land Corporation,NYSE
-AXIA,Axia Energia SA ADR,NYSE
-FDXF,FedEx Freight Holding Company Inc,NYSE
+RBRK,Rubrik  Inc.,NYSE
+L,Loews Corporation,NYSE
+CMS,CMS Energy Corporation,NYSE
+IOT,Samsara Inc.,NYSE
+XYL,Xylem Inc,NYSE
+RL,Ralph Lauren Corporation,NYSE
+Q,Qnity Electronics  Inc.,NYSE
+LUV,Southwest Airlines Co,NYSE
+HUBB,Hubbell Inc,NYSE
+NI,NiSource Inc.,NYSE
+SYF,Synchrony Financial,NYSE
+DOW,Dow Inc.,NYSE
+THC,Tenet Healthcare Corp,NYSE
+PKG,Packaging Corp of America,NYSE
+AMRZ,Amrize AG,NYSE
+EFX,Equifax Inc.,NYSE
+BBY,Best Buy Co.  Inc.,NYSE
+KEY,KeyCorp,NYSE
+BR,Broadridge Financial Solutions Inc,NYSE
 BCE,BCE Inc,NYSE
-BCH,Banco de Chile ADR,NYSE
-ZBH,Zimmer Biomet Holdings  Inc.,NYSE
-BG,Bunge Global SA,NYSE
-RDDT,Reddit  Inc.,NYSE
-SNX,TD SYNNEX Corporation,NYSE
-ITT,ITT Inc,NYSE
-PR,Permian Resources Corporation,NYSE
-VIV,Telefonica Brasil  SA ADR,NYSE
-BSBR,Banco Santander Brasil SA ADR,NYSE
-SNA,Snap-On Inc,NYSE
-HEI,HEICO Corporation,NYSE
-ROL,Rollins Inc,NYSE
-NVT,nVent Electric PLC,NYSE
-J,Jacobs Solutions Inc,NYSE
-APG,APi Group Corporation,NYSE
-BEN,Franklin Templeton  Inc.,NYSE
-GIS,General Mills Inc,NYSE
-CF,CF Industries Holdings Inc,NYSE
-IP,International Paper Co,NYSE
+BEKE,KE Holdings Inc. ADR,NYSE
+XPO,XPO  Inc.,NYSE
+KGC,Kinross Gold Corporation,NYSE
+RS,Reliance  Inc.,NYSE
+WIT,Wipro Limited ADR,NYSE
+HEI A,HEICO Corporation Class A,NYSE
+AXIA,Axia Energia SA ADR,NYSE
+IFF,International Flavors & Fragrances Inc.,NYSE
+U,Unity Software Inc.,NYSE
+SW,Smurfit WestRock PLC,NYSE
 BIP,Brookfield Infrastructure Partners Units,NYSE
-GFL,GFL Environmental Inc.,NYSE
+AMCR,Amcor PLC,NYSE
+DD,DuPont de Nemours  Inc.,NYSE
+ZBH,Zimmer Biomet Holdings  Inc.,NYSE
+GIS,General Mills Inc,NYSE
+FTV,Fortive Corporation,NYSE
+VIV,Telefonica Brasil  SA ADR,NYSE
+TPL,Texas Pacific Land Corporation,NYSE
+NRG,NRG Energy Inc,NYSE
+BCH,Banco de Chile ADR,NYSE
+TOST,Toast  Inc.,NYSE
+LYB,LyondellBasell Industries N.V.,NYSE
+ITT,ITT Inc,NYSE
+HEI,HEICO Corporation,NYSE
+FDXF,FedEx Freight Holding Company Inc,NYSE
+ROL,Rollins Inc,NYSE
+SNA,Snap-On Inc,NYSE
+APG,APi Group Corporation,NYSE
+PR,Permian Resources Corporation,NYSE
+TU,Telus Corporation,NYSE
+J,Jacobs Solutions Inc,NYSE
+BSBR,Banco Santander Brasil SA ADR,NYSE
+BG,Bunge Global SA,NYSE
 RGA,Reinsurance Group of America  Incorporated,NYSE
-PS,Pershing Square Inc,NYSE
-WF,Woori Financial Group Inc ADR,NYSE
-OVV,Ovintiv Inc.,NYSE
 ESS,Essex Property Trust  Inc.,NYSE
+GFL,GFL Environmental Inc.,NYSE
+SNX,TD SYNNEX Corporation,NYSE
 PFGC,Performance Food Group Company,NYSE
+WF,Woori Financial Group Inc ADR,NYSE
 H,Hyatt Hotels Corp,NYSE
-DINO,HF Sinclair Corporation,NYSE
-IEX,IDEX Corporation,NYSE
-WES,Western Midstream Partners Common Units,NYSE
-LEN,Lennar Corporation Class A,NYSE
-SBS,Companhia de Saneamento Basico do Estado de Sao Paulo - SABESP ADR,NYSE
-RBA,RB Global  Inc (Ontario),NYSE
-RVTY,Revvity  Inc.,NYSE
-YUMC,Yum China Holdings Inc,NYSE
-CW,Curtiss-Wright Corporation,NYSE
-BALL,Ball Corp,NYSE
-GPC,Genuine Parts Co,NYSE
+CF,CF Industries Holdings Inc,NYSE
 KIM,Kimco Realty Corp,NYSE
+LEN,Lennar Corporation Class A,NYSE
+YUMC,Yum China Holdings Inc,NYSE
+RBA,RB Global  Inc (Ontario),NYSE
+BALL,Ball Corp,NYSE
+WES,Western Midstream Partners Common Units,NYSE
+RDDT,Reddit  Inc.,NYSE
+NVT,nVent Electric PLC,NYSE
+BEN,Franklin Templeton  Inc.,NYSE
+GPC,Genuine Parts Co,NYSE
+OVV,Ovintiv Inc.,NYSE
+RVTY,Revvity  Inc.,NYSE
+IEX,IDEX Corporation,NYSE
 TYL,Tyler Technologies  Inc.,NYSE
+IP,International Paper Co,NYSE
+EMA,Emera Inc,NYSE
+CW,Curtiss-Wright Corporation,NYSE
+MAS,Masco Corporation,NYSE
 SWK,Stanley Black & Decker  Inc.,NYSE
 JLL,Jones Lang LaSalle Incorporated,NYSE
 AS,Amer Sports Inc,NYSE
-MAS,Masco Corporation,NYSE
-ULS,UL Solutions Inc,NYSE
-CRL,Charles River Laboratories International  Inc.,NYSE
-ALLE,Allegion PLC,NYSE
-JHX,James Hardie Industries PLC,NYSE
-CX,Cemex  S.A.B. de C.V. ADR,NYSE
-MGA,Magna International Inc.,NYSE
-CRCL,Circle Internet Group  Inc,NYSE
-CRBG,Corebridge Financial Inc,NYSE
-LDOS,Leidos Holdings  Inc.,NYSE
+SBS,Companhia de Saneamento Basico do Estado de Sao Paulo - SABESP ADR,NYSE
 EG,Everest Group  Ltd.,NYSE
 AIZ,Assurant Inc,NYSE
-EMA,Emera Inc,NYSE
-WCC,WESCO International  Inc.,NYSE
-CLH,Clean Harbors Inc,NYSE
-NVR,NVR  Inc.,NYSE
-INVH,Invitation Homes Inc.,NYSE
-PAAS,Pan American Silver Corp.,NYSE
-TRU,TransUnion,NYSE
-FICO,Fair Isaac Corporation,NYSE
-RBC,RBC Bearings Incorporated,NYSE
-BURL,Burlington Stores  Inc.,NYSE
 ZTO,ZTO Express (Cayman) Inc ADR,NYSE
-W,Wayfair Inc.,NYSE
-CSL,Carlisle Companies Incorporated,NYSE
-BSAC,Banco Santander Chile ADR,NYSE
-OWL,Blue Owl Capital Inc.,NYSE
-PNFP,Pinnacle Financial Partners  Inc.,NYSE
-FIS,Fidelity National Information Services  Inc.,NYSE
-PKX,POSCO Holdings Inc. ADR,NYSE
-SOLV,Solventum Corporation,NYSE
-WPC,W. P. Carey Inc.,NYSE
-WY,Weyerhaeuser Company,NYSE
-EQH,Equitable Holdings  Inc.,NYSE
-GIB,CGI Inc,NYSE
-YPF,YPF SA ADR,NYSE
-CNH,CNH Industrial N.V.,NYSE
-MTZ,MasTec Inc,NYSE
-GKOS,Glaukos Corporation,NYSE
-CRS,Carpenter Technology Corporation,NYSE
-OHI,Omega Healthcare Investors  Inc.,NYSE
-RNR,RenaissanceRe Holdings Ltd.,NYSE
-CDE,Coeur Mining  Inc.,NYSE
-CACI,CACI International Inc,NYSE
+ALLE,Allegion PLC,NYSE
+BURL,Burlington Stores  Inc.,NYSE
+JHX,James Hardie Industries PLC,NYSE
 RCI,Rogers Communications Inc,NYSE
-TME,Tencent Music Entertainment Group ADR,NYSE
-ARMK,Aramark,NYSE
-AVY,Avery Dennison Corp,NYSE
+MGA,Magna International Inc.,NYSE
+INVH,Invitation Homes Inc.,NYSE
+CRL,Charles River Laboratories International  Inc.,NYSE
+WPC,W. P. Carey Inc.,NYSE
+DINO,HF Sinclair Corporation,NYSE
+CLH,Clean Harbors Inc,NYSE
+LDOS,Leidos Holdings  Inc.,NYSE
+ULS,UL Solutions Inc,NYSE
+CSL,Carlisle Companies Incorporated,NYSE
+RBC,RBC Bearings Incorporated,NYSE
+NVR,NVR  Inc.,NYSE
+SOLV,Solventum Corporation,NYSE
+CRBG,Corebridge Financial Inc,NYSE
+WCC,WESCO International  Inc.,NYSE
+PS,Pershing Square Inc,NYSE
+FICO,Fair Isaac Corporation,NYSE
+GIB,CGI Inc,NYSE
 SJM,The J. M. Smucker Company,NYSE
-TXT,Textron Inc,NYSE
-SUI,Sun Communities Inc,NYSE
-FLUT,Flutter Entertainment PLC,NYSE
-MAIR,Madison Air Solutions Corp,NYSE
-EMBJ,Embraer S.A. ADR,NYSE
-SGI,Somnigroup International Inc.,NYSE
-BJ,BJ's Wholesale Club Holdings  Inc.,NYSE
+ARMK,Aramark,NYSE
+TRU,TransUnion,NYSE
+BSAC,Banco Santander Chile ADR,NYSE
+WY,Weyerhaeuser Company,NYSE
+CX,Cemex  S.A.B. de C.V. ADR,NYSE
+GKOS,Glaukos Corporation,NYSE
+TME,Tencent Music Entertainment Group ADR,NYSE
+PNFP,Pinnacle Financial Partners  Inc.,NYSE
 PAG,Penske Automotive Group Inc,NYSE
-NLY,Annaly Capital Management  Inc.,NYSE
-GDDY,GoDaddy Inc.,NYSE
-EHC,Encompass Health Corporation,NYSE
+RNR,RenaissanceRe Holdings Ltd.,NYSE
+OHI,Omega Healthcare Investors  Inc.,NYSE
+OWL,Blue Owl Capital Inc.,NYSE
+SUI,Sun Communities Inc,NYSE
+AVY,Avery Dennison Corp,NYSE
+PKX,POSCO Holdings Inc. ADR,NYSE
+TXT,Textron Inc,NYSE
+GME,GameStop Corp.,NYSE
+EQH,Equitable Holdings  Inc.,NYSE
+AHR,American Healthcare REIT  Inc.,NYSE
+FIS,Fidelity National Information Services  Inc.,NYSE
+SGI,Somnigroup International Inc.,NYSE
+CNH,CNH Industrial N.V.,NYSE
 DOC,Healthpeak Properties  Inc,NYSE
+NLY,Annaly Capital Management  Inc.,NYSE
+BJ,BJ's Wholesale Club Holdings  Inc.,NYSE
+BAX,Baxter International Inc.,NYSE
+EHC,Encompass Health Corporation,NYSE
 MAA,Mid-America Apartment Communities Inc,NYSE
 TOL,Toll Brothers Inc,NYSE
-TU,Telus Corporation,NYSE
-BBD,Banco Bradesco ADR Reptg 1 Pref Shs,NYSE
-AHR,American Healthcare REIT  Inc.,NYSE
-ELAN,Elanco Animal Health Incorporated,NYSE
-BAX,Baxter International Inc.,NYSE
-IONQ,IonQ  Inc.,NYSE
-AFG,American Financial Group  Inc.,NYSE
-DKS,DICK'S Sporting Goods  Inc.,NYSE
-CLX,The Clorox Company,NYSE
-SKM,SK Telecom Co.  Ltd. ADR,NYSE
 RPM,RPM International Inc,NYSE
+AFG,American Financial Group  Inc.,NYSE
+CACI,CACI International Inc,NYSE
+W,Wayfair Inc.,NYSE
+MAIR,Madison Air Solutions Corp,NYSE
 CNA,CNA Financial Corp,NYSE
-CCK,Crown Holdings Inc,NYSE
-QXO,QXO  Inc.,NYSE
-SNN,Smith & Nephew PLC ADR,NYSE
-GWRE,Guidewire Software  Inc.,NYSE
-KEP,Korea Electric Power Corporation ADR,NYSE
-GME,GameStop Corp.,NYSE
-PNW,Pinnacle West Capital Corporation,NYSE
+HRL,Hormel Foods Corp,NYSE
 JBS,Jbs NV,NYSE
 WTRG,Essential Utilities Inc,NYSE
-LTM,LATAM Airlines Group S.A. ADR,NYSE
+ELAN,Elanco Animal Health Incorporated,NYSE
+CCK,Crown Holdings Inc,NYSE
+YPF,YPF SA ADR,NYSE
+CLX,The Clorox Company,NYSE
+PAAS,Pan American Silver Corp.,NYSE
+CRS,Carpenter Technology Corporation,NYSE
+PEN,Penumbra  Inc.,NYSE
+EMBJ,Embraer S.A. ADR,NYSE
+SNN,Smith & Nephew PLC ADR,NYSE
 DT,Dynatrace  Inc,NYSE
+RDY,Dr. Reddy's Laboratories Limited ADR,NYSE
+PNW,Pinnacle West Capital Corporation,NYSE
+CRCL,Circle Internet Group  Inc,NYSE
+LTM,LATAM Airlines Group S.A. ADR,NYSE
+GDDY,GoDaddy Inc.,NYSE
 AEG,Aegon Ltd. ADR,NYSE
 IVZ,Invesco Ltd,NYSE
-PEN,Penumbra  Inc.,NYSE
-BBDO,Banco Bradesco ADS Representing 1 Ord Shs,NYSE
-UNM,Unum Group,NYSE
-PAC,Grupo Aeroportuario del Pacifico SAB de CV ADR,NYSE
-RDY,Dr. Reddy's Laboratories Limited ADR,NYSE
-DTM,DT Midstream  Inc.,NYSE
-MICC,The Magnum Ice Cream Company N.V.,NYSE
-HRL,Hormel Foods Corp,NYSE
-CR,Crane Company,NYSE
-GL,Globe Life Inc.,NYSE
-IT,Gartner  Inc.,NYSE
-RRC,Range Resources Corporation,NYSE
-ELS,Equity LifeStyle Properties Inc,NYSE
-HII,Huntington Ingalls Industries  Inc.,NYSE
+MTZ,MasTec  Inc.,NYSE
+SKM,SK Telecom Co.  Ltd. ADR,NYSE
 RTO,Rentokil Initial PLC ADR,NYSE
-LII,Lennox International Inc.,NYSE
-WTS,Watts Water Technologies  Inc.,NYSE
-EVR,Evercore Inc.,NYSE
-MLI,Mueller Industries Inc,NYSE
-AGI,Alamos Gold Inc.,NYSE
 MKC,McCormick & Co Non-Voting Ord Shs,NYSE
-AR,Antero Resources Corporation,NYSE
-SUZ,Suzano SA ADR,NYSE
+ELS,Equity LifeStyle Properties Inc,NYSE
 RYAN,Ryan Specialty Holdings  Inc.,NYSE
-RRX,Regal Rexnord Corporation,NYSE
-FDS,FactSet Research Systems Inc.,NYSE
-FN,Fabrinet,NYSE
-NYT,The New York Times Company,NYSE
+BBD,Banco Bradesco ADR Reptg 1 Pref Shs,NYSE
+UNM,Unum Group,NYSE
+DKS,DICK'S Sporting Goods  Inc.,NYSE
+CR,Crane Company,NYSE
+FLUT,Flutter Entertainment PLC,NYSE
 FNF,Fidelity National Financial Inc,NYSE
-GGG,Graco Inc.,NYSE
-PCOR,Procore Technologies Inc,NYSE
+MICC,The Magnum Ice Cream Company N.V.,NYSE
+KEP,Korea Electric Power Corporation ADR,NYSE
+WTS,Watts Water Technologies  Inc.,NYSE
+PAC,Grupo Aeroportuario del Pacifico SAB de CV ADR,NYSE
+LII,Lennox International Inc.,NYSE
+GL,Globe Life Inc.,NYSE
 AMH,American Homes 4 Rent,NYSE
-DECK,Deckers Outdoor Corporation,NYSE
-TLK,Telkom Indonesia (Persero) Tbk PT ADR,NYSE
-UDR,UDR  Inc.,NYSE
-ALLY,Ally Financial Inc,NYSE
-FMS,Fresenius Medical Care AG ADR,NYSE
-BWXT,BWX Technologies Inc,NYSE
 GNRC,Generac Holdings Inc.,NYSE
-ONON,On Holding AG,NYSE
-PAYC,Paycom Software  Inc.,NYSE
-UHS,Universal Health Services  Inc.,NYSE
-STLA,Stellantis N.v,NYSE
-WSO,Watsco  Inc.,NYSE
-FHN,First Horizon Corporation,NYSE
-ALB,Albemarle Corp,NYSE
-BMNR,BitMine Immersion Technologies  Inc.,NYSE
-PINS,Pinterest  Inc.,NYSE
-DVA,DaVita Inc,NYSE
-MOH,Molina Healthcare Inc,NYSE
+DTM,DT Midstream  Inc.,NYSE
+UDR,UDR  Inc.,NYSE
+SUZ,Suzano SA ADR,NYSE
+RRC,Range Resources Corporation,NYSE
+GGG,Graco Inc.,NYSE
+BBDO,Banco Bradesco ADS Representing 1 Ord Shs,NYSE
+HII,Huntington Ingalls Industries  Inc.,NYSE
+GWRE,Guidewire Software  Inc.,NYSE
+EVR,Evercore Inc.,NYSE
+IT,Gartner  Inc.,NYSE
+FDS,FactSet Research Systems Inc.,NYSE
+NYT,The New York Times Company,NYSE
 PNR,Pentair plc,NYSE
-AIT,Applied Industrial Technologies  Inc.,NYSE
-SF,Stifel Financial Corp.,NYSE
-AA,Alcoa Corp,NYSE
-R,Ryder System  Inc.,NYSE
-OGE,OGE Energy Corp.,NYSE
+AR,Antero Resources Corporation,NYSE
+CDE,Coeur Mining  Inc.,NYSE
+ALLY,Ally Financial Inc,NYSE
+PAYC,Paycom Software  Inc.,NYSE
+TLK,Telkom Indonesia (Persero) Tbk PT ADR,NYSE
+MLI,Mueller Industries Inc,NYSE
+QXO,QXO  Inc.,NYSE
+HZN,Bright Horizon Energy Corp,NYSE
+PCOR,Procore Technologies Inc,NYSE
 AES,The AES Corporation,NYSE
-EGP,EastGroup Properties  Inc.,NYSE
-HUBS,HubSpot  Inc.,NYSE
-FLS,Flowserve Corporation,NYSE
-AVTR,Avantor  Inc.,NYSE
-JEF,Jefferies Financial Group Inc,NYSE
-PSO,Pearson PLC ADR,NYSE
-FRO,Frontline PLC,NYSE
+FMS,Fresenius Medical Care AG ADR,NYSE
+OGE,OGE Energy Corp.,NYSE
+R,Ryder System  Inc.,NYSE
+WSO,Watsco  Inc.,NYSE
 LTH,Life Time Group Holdings  Inc.,NYSE
-FIG,Figma  Inc.,NYSE
-ALSN,Allison Transmission Holdings  Inc.,NYSE
-KNX,Knight-Swift Transportation Holdings Inc.,NYSE
-QGEN,QIAGEN N.V.,NYSE
-BAH,Booz Allen Hamilton Holding Corporation,NYSE
-BWA,BorgWarner Inc.,NYSE
-SCI,Service Corporation International,NYSE
-BXP,BXP  Inc.,NYSE
-DOCN,DigitalOcean Holdings  Inc.,NYSE
-SSB,SouthState Bank Corp,NYSE
-DCI,Donaldson Company  Inc.,NYSE
-CUBE,CubeSmart,NYSE
-TTC,The Toro Company,NYSE
-ONTO,Onto Innovation Inc.,NYSE
-CPT,Camden Property Trust,NYSE
-HLI,Houlihan Lokey  Inc.,NYSE
-MUSA,Murphy USA Inc.,NYSE
-IAG,IAMGOLD Corp,NYSE
-AYI,Acuity Inc.,NYSE
-CTRE,CareTrust REIT  Inc.,NYSE
-TX,Ternium SA ADR,NYSE
-CIB,Grupo Cibest SA ADR,NYSE
-ARW,Arrow Electronics  Inc.,NYSE
-AMG,Affiliated Managers Group  Inc.,NYSE
-FRT,Federal Realty Investment Trust,NYSE
-AM,Antero Midstream Corporation,NYSE
-MOG A,Moog Inc Class A,NYSE
-OSCR,Oscar Health  Inc.,NYSE
-GMED,Globus Medical  Inc.,NYSE
-ORI,Old Republic International Corporation,NYSE
-HBM,Hudbay Minerals Inc.,NYSE
-HMY,Harmony Gold Mining Company Limited ADR,NYSE
-HNGE,Hinge Health  Inc.,NYSE
-ZETA,Zeta Global Holdings Corp.,NYSE
-ESTC,Elastic N.V.,NYSE
-RHP,Ryman Hospitality Properties Inc,NYSE
-LEVI,Levi Strauss & Co,NYSE
-BRX,Brixmor Property Group Inc,NYSE
-WMS,Advanced Drainage Systems Inc,NYSE
-JAN,Janus Living Inc,NYSE
-VIRT,Virtu Financial Inc,NYSE
-JXN,Jackson Financial Inc.,NYSE
-VOYA,Voya Financial  Inc.,NYSE
-SARO,StandardAero  Inc.,NYSE
-TIMB,TIM S.A. ADR,NYSE
-SSL,Sasol Limited ADR,NYSE
-CHWY,Chewy Inc,NYSE
-XPEV,Xpeng Inc ADR,NYSE
-OC,Owens Corning,NYSE
-STN,Stantec Inc.,NYSE
-EDU,New Oriental Education & Technology Group Inc. ADR,NYSE
-SNAP,Snap Inc,NYSE
-BEP,Brookfield Renewable Partners Non Voting Units,NYSE
+DECK,Deckers Outdoor Corporation,NYSE
+AGI,Alamos Gold Inc.,NYSE
+MOH,Molina Healthcare Inc,NYSE
+EGP,EastGroup Properties  Inc.,NYSE
+FHN,First Horizon Corporation,NYSE
+FN,Fabrinet,NYSE
+RRX,Regal Rexnord Corporation,NYSE
 ACM,AECOM,NYSE
-ATR,AptarGroup  Inc.,NYSE
-KT,KT Corporation ADR,NYSE
+AIT,Applied Industrial Technologies  Inc.,NYSE
+ONON,On Holding AG,NYSE
+SF,Stifel Financial Corp.,NYSE
+BWXT,BWX Technologies Inc,NYSE
+STLA,Stellantis N.v,NYSE
+IONQ,IonQ  Inc.,NYSE
+UHS,Universal Health Services  Inc.,NYSE
+CTRE,CareTrust REIT  Inc.,NYSE
+QGEN,QIAGEN N.V.,NYSE
+PSO,Pearson PLC ADR,NYSE
+DVA,DaVita Inc,NYSE
+FRO,Frontline PLC,NYSE
+AVTR,Avantor  Inc.,NYSE
+CUBE,CubeSmart,NYSE
+BXP,BXP  Inc.,NYSE
+FLS,Flowserve Corporation,NYSE
+KNX,Knight-Swift Transportation Holdings Inc.,NYSE
+BAH,Booz Allen Hamilton Holding Corporation,NYSE
+SSB,SouthState Bank Corp,NYSE
+CPT,Camden Property Trust,NYSE
+ORI,Old Republic International Corporation,NYSE
+ALSN,Allison Transmission Holdings  Inc.,NYSE
+TTC,The Toro Company,NYSE
+MOG A,Moog Inc Class A,NYSE
+FRT,Federal Realty Investment Trust,NYSE
+HUBS,HubSpot  Inc.,NYSE
+BWA,BorgWarner Inc.,NYSE
+ALB,Albemarle Corp,NYSE
+SCI,Service Corporation International,NYSE
+PINS,Pinterest  Inc.,NYSE
+DCI,Donaldson Company  Inc.,NYSE
+AM,Antero Midstream Corporation,NYSE
+BRX,Brixmor Property Group Inc,NYSE
+STN,Stantec Inc.,NYSE
 ADC,Agree Realty Corporation,NYSE
+AYI,Acuity Inc.,NYSE
+JAN,Janus Living Inc,NYSE
+MUSA,Murphy USA Inc.,NYSE
+RHP,Ryman Hospitality Properties Inc,NYSE
+HLI,Houlihan Lokey  Inc.,NYSE
 YMM,Full Truck Alliance Co. Ltd. ADR,NYSE
-KNTK,Kinetik Holdings Inc.,NYSE
+AMG,Affiliated Managers Group  Inc.,NYSE
+TX,Ternium SA ADR,NYSE
 KNSL,Kinsale Capital Group Inc,NYSE
+JEF,Jefferies Financial Group Inc,NYSE
+CIB,Grupo Cibest SA ADR,NYSE
+ATR,AptarGroup  Inc.,NYSE
+GMED,Globus Medical  Inc.,NYSE
+AA,Alcoa Corp,NYSE
+BEP,Brookfield Renewable Partners Non Voting Units,NYSE
+EDU,New Oriental Education & Technology Group Inc. ADR,NYSE
+LEVI,Levi Strauss & Co,NYSE
+SARO,StandardAero  Inc.,NYSE
 PRI,Primerica  Inc.,NYSE
 BF B,Brown-Forman Corporation Class B,NYSE
-TBBB,BBB Foods Inc.,NYSE
-HL,Hecla Mining Co,NYSE
-PB,Prosperity Bancshares  Inc.,NYSE
-DAR,Darling Ingredients Inc.,NYSE
-ALV,Autoliv  Inc.,NYSE
-PBF,PBF Energy Inc.,NYSE
-OSK,Oshkosh Corp,NYSE
-PRMB,Primo Brands Corp,NYSE
+ARW,Arrow Electronics  Inc.,NYSE
+TIMB,TIM S.A. ADR,NYSE
+HNGE,Hinge Health  Inc.,NYSE
+VIRT,Virtu Financial Inc,NYSE
+KNTK,Kinetik Holdings Inc.,NYSE
+FIG,Figma  Inc.,NYSE
+ONTO,Onto Innovation Inc.,NYSE
+BMNR,BitMine Immersion Technologies  Inc.,NYSE
+DOCN,DigitalOcean Holdings  Inc.,NYSE
+SNAP,Snap Inc,NYSE
+XPEV,Xpeng Inc ADR,NYSE
+VOYA,Voya Financial  Inc.,NYSE
 AOS,A. O. Smith Corporation,NYSE
-IDA,IDACORP  Inc.,NYSE
-CNM,Core & Main Inc,NYSE
-MHK,Mohawk Industries  Inc.,NYSE
+OC,Owens Corning,NYSE
+PRMB,Primo Brands Corp,NYSE
+JXN,Jackson Financial Inc.,NYSE
 THG,The Hanover Insurance Group  Inc.,NYSE
-UHAL B,U-Haul Holding Company Series N,NYSE
+PB,Prosperity Bancshares  Inc.,NYSE
+IDA,IDACORP  Inc.,NYSE
+ALV,Autoliv  Inc.,NYSE
+TBBB,BBB Foods Inc.,NYSE
+WMS,Advanced Drainage Systems Inc,NYSE
+MHK,Mohawk Industries  Inc.,NYSE
 MGM,MGM Resorts International,NYSE
-VSXY,Victoria's Secret & Co.,NYSE
-EPAM,EPAM Systems  Inc.,NYSE
-EGO,Eldorado Gold Corporation,NYSE
-NCLH,Norwegian Cruise Line Holdings Ltd.,NYSE
-EAT,Brinker International Inc,NYSE
-VFC,VF Corp,NYSE
-WLK,Westlake Corp,NYSE
+IAG,IAMGOLD Corp,NYSE
 ASR,Grupo Aeroportuario del Sureste SAB de CV ADR,NYSE
-ELPC,Companhia Paranaense de Energia ADR,NYSE
-UGI,UGI Corporation,NYSE
-VMI,Valmont Industries  Inc.,NYSE
-WAL,Western Alliance Bancorporation,NYSE
-SSD,Simpson Manufacturing Co.  Inc.,NYSE
-ESI,Element Solutions Inc,NYSE
-BIO,Bio-Rad Laboratories  Inc. Class A,NYSE
-LNC,Lincoln National Corp,NYSE
-NNN,NNN REIT  Inc.,NYSE
-REXR,Rexford Industrial Realty  Inc.,NYSE
-TFII,TFI International Inc.,NYSE
-APTV,APTIV PLC,NYSE
-COMP,Compass Inc,NYSE
-AXTA,Axalta Coating Systems Ltd.,NYSE
-AXS,AXIS Capital Holdings Limited,NYSE
+UHAL B,U-Haul Holding Company Series N,NYSE
+HMY,Harmony Gold Mining Company Limited ADR,NYSE
 S,SentinelOne Inc,NYSE
-LW,Lamb Weston Holdings  Inc.,NYSE
-AGCO,AGCO Corporation,NYSE
-SM,SM Energy Co,NYSE
-ETSY,Etsy  Inc.,NYSE
-PACS,PACS Group  Inc.,NYSE
-SQM,Sociedad Quimica y Minera de Chile SA ADR,NYSE
-ARE,Alexandria Real Estate Equities  Inc,NYSE
-RAL,Ralliant Corporation,NYSE
-SPXC,SPX Technologies Inc,NYSE
+OSK,Oshkosh Corp,NYSE
+ESTC,Elastic N.V.,NYSE
+DAR,Darling Ingredients Inc.,NYSE
+CHWY,Chewy Inc,NYSE
+BIO,Bio-Rad Laboratories  Inc. Class A,NYSE
+EPAM,EPAM Systems  Inc.,NYSE
+NNN,NNN REIT  Inc.,NYSE
+EAT,Brinker International Inc,NYSE
+CNM,Core & Main Inc,NYSE
+OSCR,Oscar Health  Inc.,NYSE
+AXS,AXIS Capital Holdings Limited,NYSE
+SSD,Simpson Manufacturing Co.  Inc.,NYSE
+UGI,UGI Corporation,NYSE
+KT,KT Corporation ADR,NYSE
+VFC,VF Corp,NYSE
+REXR,Rexford Industrial Realty  Inc.,NYSE
+LNC,Lincoln National Corp,NYSE
+VSXY,Victoria's Secret & Co.,NYSE
+ZETA,Zeta Global Holdings Corp.,NYSE
+PBF,PBF Energy Inc.,NYSE
+ELPC,Companhia Paranaense de Energia ADR,NYSE
+WLK,Westlake Corp,NYSE
+COMP,Compass Inc,NYSE
+VMI,Valmont Industries  Inc.,NYSE
+NCLH,Norwegian Cruise Line Holdings Ltd.,NYSE
 MSGK,MSG Knickerbockers Corp.,NYSE
+AXTA,Axalta Coating Systems Ltd.,NYSE
+WAL,Western Alliance Bancorporation,NYSE
+SSL,Sasol Limited ADR,NYSE
 ZWS,Zurn Elkay Water Solutions Corp,NYSE
-KMX,Carmax Inc,NYSE
+TFII,TFI International Inc.,NYSE
+ADT,ADT Inc,NYSE
+HBM,Hudbay Minerals Inc.,NYSE
+ESI,Element Solutions Inc,NYSE
+APTV,APTIV PLC,NYSE
+LW,Lamb Weston Holdings  Inc.,NYSE
+HL,Hecla Mining Co,NYSE
+RAL,Ralliant Corporation,NYSE
+ARE,Alexandria Real Estate Equities  Inc,NYSE
 BLCO,Bausch + Lomb Corp,NYSE
 YOU,CLEAR Secure  Inc.,NYSE
+SPXC,SPX Technologies Inc,NYSE
+GAP,The Gap  Inc.,NYSE
+CHE,Chemed Corporation,NYSE
+CAG,Conagra Brands  Inc.,NYSE
+TRNO,Terreno Realty Corporation,NYSE
+FR,First Industrial Realty Trust  Inc.,NYSE
+NFG,National Fuel Gas Company,NYSE
+AGCO,AGCO Corporation,NYSE
+AWI,Armstrong World Industries  Inc.,NYSE
+G,Genpact Limited,NYSE
+STAG,STAG Industrial  Inc.,NYSE
+PACS,PACS Group  Inc.,NYSE
+KMX,Carmax Inc,NYSE
+TAP,Molson Coors Beverage Company Class B,NYSE
 TKR,Timken Co,NYSE
 EMN,Eastman Chemical Co,NYSE
-GAP,The Gap  Inc.,NYSE
-TRNO,Terreno Realty Corporation,NYSE
-AWI,Armstrong World Industries  Inc.,NYSE
-FR,First Industrial Realty Trust  Inc.,NYSE
-G,Genpact Limited,NYSE
-NFG,National Fuel Gas Company,NYSE
-ADT,ADT Inc,NYSE
-CLF,Cleveland-Cliffs Inc,NYSE
-NIO,NIO Inc. ADR,NYSE
-ESE,ESCO Technologies Inc.,NYSE
-CHE,Chemed Corporation,NYSE
-STAG,STAG Industrial  Inc.,NYSE
-MAC,The Macerich Company,NYSE
-TAP,Molson Coors Beverage Company Class B,NYSE
-FSS,Federal Signal Corp,NYSE
-CAG,Conagra Brands  Inc.,NYSE
-LOAR,Loar Holdings Inc.,NYSE
-ELF,e.l.f. Beauty  Inc.,NYSE
-MOS,Mosaic Co,NYSE
-NE,Noble Corporation PLC,NYSE
-SOBO,South Bow Corporation,NYSE
-PATH,UiPath Inc,NYSE
-MP,MP Materials Corp.,NYSE
+SM,SM Energy Co,NYSE
+SQM,Sociedad Quimica y Minera de Chile SA ADR,NYSE
 MBGL,Mobility Global Inc,NYSE
-CWEN,Clearway Energy Inc,NYSE
+FSS,Federal Signal Corp,NYSE
+MOD,Modexus Solutions  Inc.,NYSE
+MAC,The Macerich Company,NYSE
+SOBO,South Bow Corporation,NYSE
 ANDG,Andersen Group Inc,NYSE
-CMC,Commercial Metals Co,NYSE
-BVN,Compania de Minas Buenaventura SAA ADR,NYSE
-CAVA,CAVA Group  Inc.,NYSE
-SWX,Southwest Gas Holdings  Inc.,NYSE
-PDI,PIMCO Dynamic Income Fund,NYSE
-KEX,Kirby Corp,NYSE
-FPS,Forgent Power Solutions  Inc.,NYSE
-AG,First Majestic Silver Corp.,NYSE
-MSA,Msa Safety Inc,NYSE
-DY,Dycom Industries Inc,NYSE
-GATX,GATX Corporation,NYSE
-BKH,Black Hills Corp,NYSE
+ETSY,Etsy  Inc.,NYSE
 FAF,First American Financial Corp,NYSE
-MSM,MSC Industrial Direct Co.  Inc.,NYSE
-MTDR,Matador Resources Company,NYSE
-HR,Healthcare Realty Trust Inc,NYSE
-MGY,Magnolia Oil & Gas Corp,NYSE
-BLDR,Builders FirstSource Inc,NYSE
-NEU,NewMarket Corporation,NYSE
-INGM,Ingram Micro Holding Corporation,NYSE
-OR,OR Royalties Inc,NYSE
-VNO,Vornado Realty Trust,NYSE
-TXNM,TXNM Energy Inc,NYSE
-GIL,Gildan Activewear Inc.,NYSE
-LAD,Lithia Motors Inc,NYSE
-TEX,Terex Corporation,NYSE
-MOD,Modine Manufacturing Company,NYSE
-M,Macy's  Inc.,NYSE
-NOV,NOV Inc.,NYSE
-IBP,Installed Building Products  Inc.,NYSE
-JBTM,JBT Marel Corporation,NYSE
 RLI,RLI Corp,NYSE
-HESM,Hess Midstream LP,NYSE
-GTES,Gates Industrial Corporation Ltd,NYSE
-FNB,FNB Corp,NYSE
-VIPS,Vipshop Holdings Limited ADR,NYSE
-RNG,RingCentral  Inc.,NYSE
-RYN,Rayonier Inc.,NYSE
-KOF,Coca-Cola Femsa SAB de CV ADR,NYSE
-OMF,OneMain Holdings  Inc.,NYSE
-ANF,Abercrombie & Fitch Co.,NYSE
-CTVA,Corteva  Inc.,NYSE
-FLR,Fluor Corp,NYSE
-BROS,Dutch Bros Inc.,NYSE
-GBCI,Glacier Bancorp Inc,NYSE
-BA PRA,Boeing Depositary Shares Representing a 1 20th int in a share of 6 00 Mndtry,NYSE
-TFPM,Triple Flag Precious Metals Corp.,NYSE
-KVYO,Klaviyo  Inc.,NYSE
-SBSW,Sibanye Stillwater Limited ADR,NYSE
-UGP,Ultrapar Participacoes SA ADR,NYSE
-RIG,Transocean Ltd.,NYSE
-MATX,Matson Inc,NYSE
-JMKE,Jersey Mike's Subs Inc,NYSE
-GXO,GXO Logistics  Inc.,NYSE
-VIST,Vista Energy  S.A.B. de C.V. ADR,NYSE
-ACI,Albertsons Companies  Inc.,NYSE
+HR,Healthcare Realty Trust Inc,NYSE
+MSA,Msa Safety Inc,NYSE
+ESE,ESCO Technologies Inc.,NYSE
+TXNM,TXNM Energy Inc,NYSE
+EGO,Eldorado Gold Corporation,NYSE
+PDI,PIMCO Dynamic Income Fund,NYSE
+NEU,NewMarket Corporation,NYSE
 TFX,Teleflex Incorporated,NYSE
+KEX,Kirby Corp,NYSE
+SWX,Southwest Gas Holdings  Inc.,NYSE
+GATX,GATX Corporation,NYSE
+OMF,OneMain Holdings  Inc.,NYSE
+LAD,Lithia Motors Inc,NYSE
+IBP,Installed Building Products  Inc.,NYSE
+DY,Dycom Industries Inc,NYSE
 EPRT,Essential Properties Realty Trust  Inc.,NYSE
-HRB,H & R Block Inc,NYSE
-HXL,Hexcel Corporation,NYSE
-WPP,WPP PLC ADR,NYSE
-BIRK,Birkenstock Holding PLC,NYSE
+JBTM,JBT Marel Corporation,NYSE
+ELF,e.l.f. Beauty  Inc.,NYSE
+KOF,Coca-Cola Femsa SAB de CV ADR,NYSE
+GIL,Gildan Activewear Inc.,NYSE
+CLF,Cleveland-Cliffs Inc,NYSE
+MGY,Magnolia Oil & Gas Corp,NYSE
+NIO,NIO Inc. ADR,NYSE
+VNO,Vornado Realty Trust,NYSE
+MP,MP Materials Corp.,NYSE
+M,Macy's  Inc.,NYSE
+INGM,Ingram Micro Holding Corporation,NYSE
+MTDR,Matador Resources Company,NYSE
+CMC,Commercial Metals Co,NYSE
+HESM,Hess Midstream LP,NYSE
+LOAR,Loar Holdings Inc.,NYSE
+MOS,Mosaic Co,NYSE
+CWEN,Clearway Energy Inc,NYSE
+FPS,Forgent Power Solutions  Inc.,NYSE
+KVYO,Klaviyo  Inc.,NYSE
+VIPS,Vipshop Holdings Limited ADR,NYSE
 BOX,Box Inc,NYSE
+RYN,Rayonier Inc.,NYSE
+MATX,Matson Inc,NYSE
+GBCI,Glacier Bancorp Inc,NYSE
+BLDR,Builders FirstSource Inc,NYSE
+FNB,FNB Corp,NYSE
+GXO,GXO Logistics  Inc.,NYSE
+NE,Noble Corporation PLC,NYSE
+ANF,Abercrombie & Fitch Co.,NYSE
+BA PRA,Boeing Depositary Shares Representing a 1 20th int in a share of 6 00 Mndtry,NYSE
+MSM,MSC Industrial Direct Co.  Inc.,NYSE
 WEX,WEX Inc.,NYSE
-HOMB,Home BancShares Inc,NYSE
-DLB,Dolby Laboratories  Inc.,NYSE
-PJT,PJT Partners Inc.,NYSE
-DOCS,Doximity  Inc.,NYSE
-OGC,OceanaGold Corp,NYSE
-SGHC,Super Group (SGHC) Ltd,NYSE
-OUT,OUTFRONT Media Inc.,NYSE
-BBUC,Brookfield Business Holdings Corp,NYSE
-INGR,Ingredion Inc,NYSE
-ENIC,Enel Chile SA ADR,NYSE
-ICL,ICL Group Ltd.,NYSE
+BROS,Dutch Bros Inc.,NYSE
+PATH,UiPath Inc,NYSE
+NOV,NOV Inc.,NYSE
+CAVA,CAVA Group  Inc.,NYSE
 VNT,Vontier Corporation,NYSE
-NPO,Enpro Inc.,NYSE
+ACI,Albertsons Companies  Inc.,NYSE
+BBUC,Brookfield Business Holdings Corp,NYSE
+OR,OR Royalties Inc,NYSE
+ESNT,Essent Group Ltd.,NYSE
+NJR,New Jersey Resources Corp,NYSE
+TEX,Terex Corporation,NYSE
+HOMB,Home BancShares Inc,NYSE
 WH,Wyndham Hotels & Resorts  Inc.,NYSE
 CPA,Copa Holdings  S.A.,NYSE
-ASB,Associated Banc-Corp,NYSE
-NIQ,NIQ Global Intelligence PLC,NYSE
+RNG,RingCentral  Inc.,NYSE
 AN,AutoNation  Inc.,NYSE
-ESNT,Essent Group Ltd.,NYSE
-ST,Sensata Technologies Holding PLC,NYSE
-BETA,BETA Technologies  Inc.,NYSE
-MANE,Veradermics  Incorporated,NYSE
-VAL,Valaris Ltd,NYSE
+FCN,FTI Consulting  Inc.,NYSE
+HRB,H & R Block Inc,NYSE
+FLR,Fluor Corp,NYSE
+TFPM,Triple Flag Precious Metals Corp.,NYSE
+INGR,Ingredion Inc,NYSE
+PJT,PJT Partners Inc.,NYSE
+HGTY,Hagerty Inc,NYSE
+BIRK,Birkenstock Holding PLC,NYSE
+GTES,Gates Industrial Corporation Ltd,NYSE
+HXL,Hexcel Corporation,NYSE
+ENIC,Enel Chile SA ADR,NYSE
 FBIN,Fortune Brands Innovations  Inc.,NYSE
-TAL,TAL Education Group ADR,NYSE
-CE,Celanese Corp,NYSE
-NJR,New Jersey Resources Corp,NYSE
-IFS,Intercorp Financial Services Inc,NYSE
+OUT,OUTFRONT Media Inc.,NYSE
+WPP,WPP PLC ADR,NYSE
+VIST,Vista Energy  S.A.B. de C.V. ADR,NYSE
+HAE,Haemonetics Corp,NYSE
+UGP,Ultrapar Participacoes SA ADR,NYSE
 LB,LandBridge Corporation,NYSE
 BEPC,Brhc Holdings Ltd,NYSE
-HAE,Haemonetics Corp,NYSE
-ORA,Ormat Technologies Inc,NYSE
-HGTY,Hagerty Inc,NYSE
-ABCB,Ameris Bancorp,NYSE
+ASB,Associated Banc-Corp,NYSE
+BVN,Compania de Minas Buenaventura SAA ADR,NYSE
+JMKE,Jersey Mike's Subs Inc,NYSE
+AG,First Majestic Silver Corp.,NYSE
+NPO,Enpro Inc.,NYSE
 BXSL,Blackstone Secured Lending Fund,NYSE
-HRI,Herc Holdings Inc.,NYSE
-CMBT,CMB.TECH NV,NYSE
-FCN,FTI Consulting  Inc.,NYSE
-MTG,MGIC Investment Corporation,NYSE
-AUB,Atlantic Union Bankshares Corporation,NYSE
-EXP,Eagle Materials Inc,NYSE
-GVA,Granite Construction Incorporated,NYSE
-GGB,Gerdau SA ADR,NYSE
-POR,Portland General Electric Co,NYSE
-BYD,Boyd Gaming Corporation,NYSE
 MTN,Vail Resorts  Inc.,NYSE
-KRMN,Karman Holdings Inc,NYSE
+TAL,TAL Education Group ADR,NYSE
+PSN,Parsons Corp,NYSE
+BILL,BILL Holdings  Inc.,NYSE
+SBSW,Sibanye Stillwater Limited ADR,NYSE
+POR,Portland General Electric Co,NYSE
+ABCB,Ameris Bancorp,NYSE
+MTG,MGIC Investment Corporation,NYSE
 CON,Concentra Group Holdings Parent Inc,NYSE
-INSW,International Seaways  Inc.,NYSE
+BYD,Boyd Gaming Corporation,NYSE
+BIPC,Brookfield Infrastructure Corp,NYSE
+ICL,ICL Group Ltd.,NYSE
+CTVA,Corteva  Inc.,NYSE
+EXP,Eagle Materials Inc,NYSE
+GHC,Graham Holdings Co,NYSE
+CHH,Choice Hotels International  Inc.,NYSE
+SGHC,Super Group (SGHC) Ltd,NYSE
 OBDC,Blue Owl Capital Corp,NYSE
-AMTM,Amentum Holdings  Inc.,NYSE
-NXE,NexGen Energy Ltd.,NYSE
+IFS,Intercorp Financial Services Inc,NYSE
+RIG,Transocean Ltd.,NYSE
+GGB,Gerdau SA ADR,NYSE
 BF A,Brown-Forman Corporation Class A,NYSE
 WTM,White Mountains Insurance Group  Ltd.,NYSE
-LPX,Louisiana-Pacific Corporation,NYSE
 MAIN,Main Street Capital Corp,NYSE
-CHH,Choice Hotels International  Inc.,NYSE
-MUR,Murphy Oil Corporation,NYSE
-TREX,Trex Company  Inc.,NYSE
+ORA,Ormat Technologies Inc,NYSE
+ST,Sensata Technologies Holding PLC,NYSE
 OGS,ONE Gas  Inc.,NYSE
+DLB,Dolby Laboratories  Inc.,NYSE
+DOCS,Doximity  Inc.,NYSE
+AUB,Atlantic Union Bankshares Corporation,NYSE
+LPX,Louisiana-Pacific Corporation,NYSE
+CMBT,CMB.TECH NV,NYSE
 SR,Spire Inc,NYSE
-CNO,CNO Financial Group  Inc.,NYSE
-PSN,Parsons Corp,NYSE
-LEA,Lear Corporation,NYSE
-BB,BlackBerry Limited,NYSE
+MANE,Veradermics  Incorporated,NYSE
+GVA,Granite Construction Incorporated,NYSE
+TREX,Trex Company  Inc.,NYSE
+AMTM,Amentum Holdings  Inc.,NYSE
+INSW,International Seaways  Inc.,NYSE
 CNX,CNX Resources Corporation,NYSE
-TPC,Tutor Perini Corporation,NYSE
-GHC,Graham Holdings Co,NYSE
-ESAB,ESAB Corp,NYSE
-AX,Axos Financial  Inc.,NYSE
-JOBY,Joby Aviation  Inc.,NYSE
-SNDR,Schneider National  Inc.,NYSE
-HAFN,Hafnia Limited,NYSE
-CRGY,Crescent Energy Company,NYSE
-DPC,DPC Holdings PLC,NYSE
-SEI,Solaris Energy Infrastructure  Inc.,NYSE
-ENS,EnerSys,NYSE
-KRG,Kite Realty Group Trust,NYSE
-WFG,West Fraser Timber Co. Ltd.,NYSE
-PL,Planet Labs PBC,NYSE
-RITM,Rithm Capital Corp.,NYSE
-FND,Floor & Decor Holdings  Inc.,NYSE
-KLAR,Klarna Group PLC,NYSE
-WHD,Cactus  Inc.,NYSE
-SXT,Sensient Technologies Corporation,NYSE
-HASI,Ha Sustainable Infrastructure Capital  Inc.,NYSE
+OGC,OceanaGold Corp,NYSE
+CE,Celanese Corp,NYSE
+CNO,CNO Financial Group  Inc.,NYSE
+VAL,Valaris Ltd,NYSE
+LEA,Lear Corporation,NYSE
 SKY,Champion Homes Inc,NYSE
-HHH,Howard Hughes Holdings Inc,NYSE
-BC,Brunswick Corp,NYSE
-CUZ,Cousins Properties Inc,NYSE
-BIPC,Brookfield Infrastructure Corp,NYSE
-SITE,SiteOne Landscape Supply Inc,NYSE
-SON,Sonoco Products Company,NYSE
-BCO,The Brink's Company,NYSE
-PRM,Perimeter Group Inc.,NYSE
-AROC,Archrock  Inc.,NYSE
-MCY,Mercury General Corporation,NYSE
+FND,Floor & Decor Holdings  Inc.,NYSE
+KRG,Kite Realty Group Trust,NYSE
+SNDR,Schneider National  Inc.,NYSE
+SXT,Sensient Technologies Corporation,NYSE
+AX,Axos Financial  Inc.,NYSE
+WFG,West Fraser Timber Co. Ltd.,NYSE
 STVN,Stevanato Group SpA,NYSE
-COLD,Americold Realty Trust Inc,NYSE
+NIQ,NIQ Global Intelligence PLC,NYSE
+HAFN,Hafnia Limited,NYSE
+HASI,Ha Sustainable Infrastructure Capital  Inc.,NYSE
+ESAB,ESAB Corp,NYSE
+DPC,DPC Holdings PLC,NYSE
+TPC,Tutor Perini Corporation,NYSE
+WHD,Cactus  Inc.,NYSE
+BB,BlackBerry Limited,NYSE
+KLAR,Klarna Group PLC,NYSE
+PRM,Perimeter Group Inc.,NYSE
+HRI,Herc Holdings Inc.,NYSE
+NXE,NexGen Energy Ltd.,NYSE
+SEI,Solaris Energy Infrastructure  Inc.,NYSE
+ALH,Alliance Laundry Holdings Inc.,NYSE
+CUZ,Cousins Properties Inc,NYSE
+TNL,Travel + Leisure Co,NYSE
+RXO,RXO Inc,NYSE
+RDN,Radian Group Inc.,NYSE
+BCO,The Brink's Company,NYSE
+SITE,SiteOne Landscape Supply Inc,NYSE
+BC,Brunswick Corp,NYSE
+VVV,Valvoline Inc.,NYSE
+MUR,Murphy Oil Corporation,NYSE
 GFF,Griffon Corporation,NYSE
 GOLF,Acushnet Holdings Corp,NYSE
-TNL,Travel + Leisure Co,NYSE
-CNK,Cinemark Holdings Inc,NYSE
-FHI,Federated Hermes Inc,NYSE
-RXO,RXO Inc,NYSE
-MDA,MDA Space Ltd.,NYSE
-BILL,BILL Holdings  Inc.,NYSE
-OKLO,Oklo Inc.,NYSE
-PIPR,Piper Sandler Companies,NYSE
-ALH,Alliance Laundry Holdings Inc.,NYSE
-RDN,Radian Group Inc.,NYSE
-HIMS,Hims & Hers Health  Inc.,NYSE
-CSW,CSW Industrials  Inc.,NYSE
-EPR,Epr Properties,NYSE
-APLE,Apple Hospitality REIT Inc,NYSE
-QTWO,Q2 Holdings Inc,NYSE
-PLNT,Planet Fitness Inc,NYSE
-SPHR,Sphere Entertainment Co.,NYSE
+COLD,Americold Realty Trust Inc,NYSE
+HHH,Howard Hughes Holdings Inc,NYSE
+SON,Sonoco Products Company,NYSE
 ATH PRA,Athene Holding DS Representing 1 1000 Pref Shs Series A,NYSE
-CVI,CVR Energy Inc,NYSE
-SKT,Tanger Inc.,NYSE
-KGS,Kodiak Gas Services Inc,NYSE
-ATMU,Atmus Filtration Technologies Inc.,NYSE
-KBR,KBR Inc,NYSE
-SFBS,ServisFirst Bancshares Inc,NYSE
-NNI,Nelnet  Inc.,NYSE
-UCB,United Community Banks Inc,NYSE
-CRK,Comstock Resources  Inc.,NYSE
+EPR,Epr Properties,NYSE
+CNK,Cinemark Holdings Inc,NYSE
+MCY,Mercury General Corporation,NYSE
+RITM,Rithm Capital Corp.,NYSE
+APLE,Apple Hospitality REIT Inc,NYSE
+CRGY,Crescent Energy Company,NYSE
+AROC,Archrock  Inc.,NYSE
+ENS,EnerSys,NYSE
+CSW,CSW Industrials  Inc.,NYSE
 BMI,Badger Meter  Inc.,NYSE
-VVV,Valvoline Inc.,NYSE
-HCC,Warrior Met Coal Inc,NYSE
+PLNT,Planet Fitness Inc,NYSE
+SKT,Tanger Inc.,NYSE
 BBU,Brookfield Business Partners Units,NYSE
-MC,Moelis & Company,NYSE
-SIG,Signet Jewelers Limited,NYSE
-AIR,AAR CORP.,NYSE
-MIR,Mirion Technologies  Inc.,NYSE
-ECG,Everus Construction Group  Inc.,NYSE
-ALK,Alaska Air Group Inc,NYSE
-LAZ,Lazard  Inc.,NYSE
-AGX,Argan  Inc.,NYSE
-UNF,UniFirst Corporation,NYSE
-MTRN,Materion Corporation,NYSE
 KTB,Kontoor Brands  Inc.,NYSE
-PAY,Paymentus Holdings Inc,NYSE
-SLGN,Silgan Holdings Inc.,NYSE
+SPHR,Sphere Entertainment Co.,NYSE
 ARX,Accelerant Holdings,NYSE
-BBWI,Bath & Body Works  Inc.,NYSE
 AQN,Algonquin Power & Utilities Corp.,NYSE
-OTF,Blue Owl Technology Finance Corp,NYSE
-ITGR,Integer Holdings Corp,NYSE
+FHI,Federated Hermes Inc,NYSE
+NNI,Nelnet  Inc.,NYSE
+PIPR,Piper Sandler Companies,NYSE
+UCB,United Community Banks Inc,NYSE
+ATMU,Atmus Filtration Technologies Inc.,NYSE
+SFBS,ServisFirst Bancshares Inc,NYSE
+SLGN,Silgan Holdings Inc.,NYSE
+MDA,MDA Space Ltd.,NYSE
 PVH,PVH Corp.,NYSE
-RHI,Robert Half Inc,NYSE
-EE,Excelerate Energy  Inc.,NYSE
-MRP,Millrose Properties Inc,NYSE
-GEO,The GEO Group  Inc.,NYSE
-CRC,California Resources Corporation,NYSE
-OPLN,OPENLANE  Inc.,NYSE
-STNG,Scorpio Tankers Inc.,NYSE
-TKC,Turkcell Iletisim Hizmetleri A.S. ADR,NYSE
-CNR,Core Natural Resources  Inc.,NYSE
-KRC,Kilroy Realty Corporation,NYSE
-MDU,MDU Resources Group  Inc.,NYSE
-LION,Lionsgate Studios Corp.,NYSE
-TAC,TransAlta Corporation,NYSE
-FLG,Flagstar Bank  National Association,NYSE
 WFC PRL,Wells Fargo 7.50% Non Cumulative Perpetual Convertible Pref Shs Class A Series L,NYSE
-ENVA,Enova International  Inc.,NYSE
-MTH,Meritage Homes Corp,NYSE
-DK,Delek US Holdings Inc,NYSE
-CAAP,Corporacion America Airports SA,NYSE
-STWD,Starwood Property Trust Inc (Maryland),NYSE
-KFY,Korn Ferry,NYSE
+UNF,UniFirst Corporation,NYSE
+QTWO,Q2 Holdings Inc,NYSE
+AIR,AAR CORP.,NYSE
 BOOT,Boot Barn Holdings  Inc.,NYSE
+HCC,Warrior Met Coal Inc,NYSE
+KRC,Kilroy Realty Corporation,NYSE
+BETA,BETA Technologies  Inc.,NYSE
+KGS,Kodiak Gas Services Inc,NYSE
+OTF,Blue Owl Technology Finance Corp,NYSE
+MC,Moelis & Company,NYSE
+MIR,Mirion Technologies  Inc.,NYSE
+GEO,The GEO Group  Inc.,NYSE
+ECG,Everus Construction Group  Inc.,NYSE
+KRMN,Karman Holdings Inc,NYSE
+PL,Planet Labs PBC,NYSE
+MTRN,Materion Corporation,NYSE
+AGX,Argan  Inc.,NYSE
+OPLN,OPENLANE  Inc.,NYSE
+MRP,Millrose Properties Inc,NYSE
+ENVA,Enova International  Inc.,NYSE
+KFY,Korn Ferry,NYSE
+STNG,Scorpio Tankers Inc.,NYSE
+MTH,Meritage Homes Corp,NYSE
+FLG,Flagstar Bank  National Association,NYSE
+KBR,KBR Inc,NYSE
+MDU,MDU Resources Group  Inc.,NYSE
+PAY,Paymentus Holdings Inc,NYSE
+STWD,Starwood Property Trust Inc (Maryland),NYSE
 AVNT,Avient Corp,NYSE
-VSH,Vishay Intertechnology  Inc.,NYSE
-GPGI,GPGI Inc (Nevada),NYSE
-ORCL PRD,Oracle Depositary Shares Rep 1 2000th Prf Series D,NYSE
-VAC,Marriott Vacations Worldwide Corporation,NYSE
-AZZ,AZZ Inc,NYSE
+LION,Lionsgate Studios Corp.,NYSE
+TKC,Turkcell Iletisim Hizmetleri A.S. ADR,NYSE
 THO,THOR Industries  Inc.,NYSE
-BDC,Belden Inc.,NYSE
-JOE,St Joe Co,NYSE
-TDW,Tidewater Inc.,NYSE
-CVSA,Covista Inc.,NYSE
-NVST,Envista Holdings Corporation,NYSE
-CGAU,Centerra Gold Inc.,NYSE
+OKLO,Oklo Inc.,NYSE
+CRC,California Resources Corporation,NYSE
+TAC,TransAlta Corporation,NYSE
+CNR,Core Natural Resources  Inc.,NYSE
+RHI,Robert Half Inc,NYSE
+LAZ,Lazard  Inc.,NYSE
+EE,Excelerate Energy  Inc.,NYSE
 NP,Neptune Insurance Holdings Inc.,NYSE
-FBP,First BanCorp,NYSE
-MANU,Manchester United PLC,NYSE
-DNP,DNP Select Income Fund Inc,NYSE
-HP,Helmerich & Payne  Inc.,NYSE
+ALK,Alaska Air Group Inc,NYSE
 HG,Hamilton Insurance Group  Ltd.,NYSE
+VIA,Via Transportation  Inc.,NYSE
+SIG,Signet Jewelers Limited,NYSE
+GPGI,GPGI Inc (Nevada),NYSE
+DNP,DNP Select Income Fund Inc,NYSE
 MSGE,Madison Square Garden Entertainment Corp,NYSE
+BBWI,Bath & Body Works  Inc.,NYSE
+TXR,Torex Resources Inc.,NYSE
+VAC,Marriott Vacations Worldwide Corporation,NYSE
 MWA,Mueller Water Products  Inc.,NYSE
-BFH,Bread Financial Holdings  Inc.,NYSE
-BRC,Brady Corporation,NYSE
-SMG,Scotts Miracle-Gro Co,NYSE
-WK,Workiva Inc.,NYSE
-HPE PRC,Hewlett Packard Enterprise 7 625 Mandatory Convertible Pref Shs Series C,NYSE
-KD,Kyndryl Holdings  Inc.,NYSE
-FIGS,FIGS  Inc.,NYSE
-PRIM,Primoris Services Corporation,NYSE
-CDP,Copt Defense Properties,NYSE
-ZGN,Ermenegildo Zegna NV,NYSE
-MIAX,Miami International Holdings  Inc.,NYSE
-PSUS,Pershing Square USA Ltd,NYSE
-CBT,Cabot Corp,NYSE
-CNS,Cohen & Steers Inc,NYSE
-PII,Polaris Inc,NYSE
-PARR,Par Pacific Holdings  Inc.,NYSE
-CIG,Companhia Energetica Minas Gerais ADR Repstg One Pref Shs,NYSE
+NVST,Envista Holdings Corporation,NYSE
+JOBY,Joby Aviation  Inc.,NYSE
+CAAP,Corporacion America Airports SA,NYSE
+CVI,CVR Energy Inc,NYSE
 OGN,Organon & Co.,NYSE
-AEO,American Eagle Outfitters  Inc.,NYSE
+MIAX,Miami International Holdings  Inc.,NYSE
+CVSA,Covista Inc.,NYSE
+BDC,Belden Inc.,NYSE
+PII,Polaris Inc,NYSE
+DK,Delek US Holdings Inc,NYSE
+ZGN,Ermenegildo Zegna NV,NYSE
+CBT,Cabot Corp,NYSE
+CDP,Copt Defense Properties,NYSE
+JOE,St Joe Co,NYSE
+ABG,Asbury Automotive Group Inc,NYSE
+FBP,First BanCorp,NYSE
+ZIM,ZIM Integrated Shipping Services Ltd,NYSE
+AZZ,AZZ Inc,NYSE
 RNST,Renasant Corp,NYSE
-NIC,Nicolet Bankshares Inc,NYSE
-SKE,Skeena Resources Limited,NYSE
-BWLP,BW LPG Ltd,NYSE
+BFH,Bread Financial Holdings  Inc.,NYSE
+COTY,Coty Inc.,NYSE
+CRK,Comstock Resources  Inc.,NYSE
+VSH,Vishay Intertechnology  Inc.,NYSE
+HIMS,Hims & Hers Health  Inc.,NYSE
+ORCL PRD,Oracle Depositary Shares Rep 1 2000th Prf Series D,NYSE
+SMG,Scotts Miracle-Gro Co,NYSE
+AEO,American Eagle Outfitters  Inc.,NYSE
+WK,Workiva Inc.,NYSE
+NATL,NCR Atleos Corporation,NYSE
 DHT,DHT Holdings  Inc.,NYSE
 BAC PRL,Bank of America 7.25% Non Cumulative Perpetual Conv Pref Series L,NYSE
-BMA,Banco Macro SA ADR,NYSE
-POST,Post Holdings  Inc.,NYSE
-NATL,NCR Atleos Corporation,NYSE
-COTY,Coty Inc.,NYSE
-PAM,Pampa Energia SA ADR,NYSE
-PHI,PLDT Inc. ADR,NYSE
-OII,Oceaneering International Inc,NYSE
-VIA,Via Transportation  Inc.,NYSE
-ABG,Asbury Automotive Group Inc,NYSE
-ZIM,ZIM Integrated Shipping Services Ltd,NYSE
 CURB,Curbline Properties Corp.,NYSE
-ECO,Okeanis Eco Tankers Corp.,NYSE
-IRT,Independence Realty Trust  Inc.,NYSE
-AWR,American States Water Company,NYSE
-ASH,Ashland Inc.,NYSE
 HNI,HNI Corporation,NYSE
-SLG,SL Green Realty Corp,NYSE
-KAI,Kadant Inc,NYSE
-LMND,Lemonade Inc,NYSE
-TDS,Telephone and Data Systems  Inc.,NYSE
-HAYW,Hayward Holdings  Inc.,NYSE
-HIW,Highwoods Properties  Inc.,NYSE
-AVA,Avista Corporation,NYSE
-CPK,Chesapeake Utilities Corporation,NYSE
-WRBY,Warby Parker Inc.,NYSE
-MNSO,MINISO Group Holding Ltd ADR,NYSE
-WBI,WaterBridge Infrastructure LLC,NYSE
-CBU,Community Financial System Inc,NYSE
-MMS,Maximus  Inc.,NYSE
-BLSH,Bullish,NYSE
+AWR,American States Water Company,NYSE
+BWLP,BW LPG Ltd,NYSE
+TDW,Tidewater Inc.,NYSE
+IRT,Independence Realty Trust  Inc.,NYSE
+POST,Post Holdings  Inc.,NYSE
+NIC,Nicolet Bankshares Inc,NYSE
+MANU,Manchester United PLC,NYSE
 BNL,Broadstone Net Lease  Inc.,NYSE
-AAMI,Acadian Asset Management Inc.,NYSE
+PSUS,Pershing Square USA Ltd,NYSE
+ECO,Okeanis Eco Tankers Corp.,NYSE
+CPK,Chesapeake Utilities Corporation,NYSE
+CIG,Companhia Energetica Minas Gerais ADR Repstg One Pref Shs,NYSE
+BRC,Brady Corporation,NYSE
+AVA,Avista Corporation,NYSE
+FIGS,FIGS  Inc.,NYSE
+ASH,Ashland Inc.,NYSE
+TDS,Telephone and Data Systems  Inc.,NYSE
 HGV,Hilton Grand Vacations Inc.,NYSE
-VTMX,Vesta Real Estate Corporation SAB de CV ADR,NYSE
-AGO,Assured Guaranty Ltd,NYSE
-CXT,Crane NXT  Co.,NYSE
+HAYW,Hayward Holdings  Inc.,NYSE
+MMS,Maximus  Inc.,NYSE
+PAM,Pampa Energia SA ADR,NYSE
+KD,Kyndryl Holdings  Inc.,NYSE
+CNS,Cohen & Steers Inc,NYSE
 HOG,Harley-Davidson  Inc.,NYSE
+HIW,Highwoods Properties  Inc.,NYSE
+AGO,Assured Guaranty Ltd,NYSE
+CGAU,Centerra Gold Inc.,NYSE
+TDC,Teradata Corporation,NYSE
+PHI,PLDT Inc. ADR,NYSE
+CBU,Community Financial System Inc,NYSE
+SLG,SL Green Realty Corp,NYSE
+EBR.B,Centrais Eletricas Brasileiras Eletrobras ADR Representing 1 Pref Shs,NYSE
+PARR,Par Pacific Holdings  Inc.,NYSE
+HP,Helmerich & Payne  Inc.,NYSE
 PK,Park Hotels & Resorts Inc,NYSE
-WT,WisdomTree  Inc.,NYSE
-REZI,Resideo Technologies  Inc.,NYSE
-KNF,Knife River Corp,NYSE
-KEN,Kenon Holdings Ltd,NYSE
-ACHR,Archer Aviation Inc.,NYSE
-FOUR,Shift4 Payments  Inc.,NYSE
-GPK,Graphic Packaging Holding Company,NYSE
-SHAK,Shake Shack Inc,NYSE
+OII,Oceaneering International Inc,NYSE
 ABM,ABM Industries Inc,NYSE
 LRN,Stride Inc,NYSE
-FSK,FS KKR Capital Corp.,NYSE
-EBR.B,Centrais Eletricas Brasileiras Eletrobras ADR Representing 1 Pref Shs,NYSE
-TDC,Teradata Corporation,NYSE
-MHO,M/I Homes Inc,NYSE
-PFSI,PennyMac Financial Services  Inc.,NYSE
-GRDN,Guardian Pharmacy Services  Inc.,NYSE
-ADX,Adams Diversified Equity Fund，Inc.,NYSE
-CWEN.A,Clearway Energy Inc Class A,NYSE
-BHC,Bausch Health Companies Inc.,NYSE
-CWK,Cushman & Wakefield Ltd,NYSE
-APAM,Artisan Partners Asset Management Inc,NYSE
+BMA,Banco Macro SA ADR,NYSE
+HPE PRC,Hewlett Packard Enterprise 7 625 Mandatory Convertible Pref Shs Series C,NYSE
+MNSO,MINISO Group Holding Ltd ADR,NYSE
+REZI,Resideo Technologies  Inc.,NYSE
+KAI,Kadant Inc,NYSE
 CWT,California Water Service Group,NYSE
+WBI,WaterBridge Infrastructure LLC,NYSE
+SHAK,Shake Shack Inc,NYSE
+BHC,Bausch Health Companies Inc.,NYSE
 GPI,Group 1 Automotive Inc,NYSE
-TNK,Teekay Tankers Ltd,NYSE
-NHI,National Health Investors  Inc.,NYSE
-AB,AllianceBernstein Holding Units,NYSE
-DKL,Delek Logistics Partners Common Units,NYSE
-SPNT,SiriusPoint Ltd.,NYSE
-GNW,Genworth Financial Inc,NYSE
-FG,F&G Annuities & Life Inc,NYSE
-ARIS,Aris Mining Corporation,NYSE
-BKU,BankUnited  Inc.,NYSE
-ERO,Ero Copper Corp.,NYSE
-NEA,Nuveen AMT-Free Quality Municipal Income Fund,NYSE
-BSM,Black Stone Minerals Units,NYSE
-TNET,TriNet Group  Inc.,NYSE
-CSTM,Constellium SE,NYSE
-HTGC,Hercules Capital  Inc.,NYSE
-CALY,Callaway Golf Co,NYSE
-VGNT,Versigent PLC,NYSE
-PFS,Provident Financial Services Inc,NYSE
-BTE,Baytex Energy Corp.,NYSE
-WOR,Worthington Enterprises  Inc.,NYSE
-UNFI,United Natural Foods Inc,NYSE
-SXI,Standex International Corp,NYSE
-KBH,KB Home,NYSE
-AAUC,Allied Gold Corporation,NYSE
-AMC,AMC Entertainment Holdings  Inc.,NYSE
+VTMX,Vesta Real Estate Corporation SAB de CV ADR,NYSE
+GPK,Graphic Packaging Holding Company,NYSE
+SKE,Skeena Resources Limited,NYSE
+CXT,Crane NXT  Co.,NYSE
+PRIM,Primoris Services Corporation,NYSE
+CWEN.A,Clearway Energy Inc Class A,NYSE
+MHO,M/I Homes Inc,NYSE
 MSGR,MSG Rangers Corp.,NYSE
-EXG,Eaton Vance Tax-Managed Global Diversified Equity Income Closed Fund,NYSE
-CIG C,Companhia Energ ADR Reptg One Ord Shs,NYSE
-UTF,Cohen & Steers Infrastructure Fund Inc,NYSE
-YETI,YETI Holdings  Inc.,NYSE
-GPOR,Gulfport Energy Corporation,NYSE
+SPNT,SiriusPoint Ltd.,NYSE
+UNFI,United Natural Foods Inc,NYSE
+PFSI,PennyMac Financial Services  Inc.,NYSE
+NHI,National Health Investors  Inc.,NYSE
+GRDN,Guardian Pharmacy Services  Inc.,NYSE
+TNK,Teekay Tankers Ltd,NYSE
+VGNT,Versigent PLC,NYSE
+CWK,Cushman & Wakefield Ltd,NYSE
+DKL,Delek Logistics Partners Common Units,NYSE
+FSK,FS KKR Capital Corp.,NYSE
+NEA,Nuveen AMT-Free Quality Municipal Income Fund,NYSE
+TNET,TriNet Group  Inc.,NYSE
+FG,F&G Annuities & Life Inc,NYSE
+WRBY,Warby Parker Inc.,NYSE
+BLSH,Bullish,NYSE
 IHS,IHS Holding Limited,NYSE
-CUBI,Customers Bancorp  Inc.,NYSE
-BANC,Banc of California  Inc.,NYSE
-CSQR,Csquare Inc,NYSE
-KN,Knowles Corporation,NYSE
-SDRL,Seadrill Limited,NYSE
+FOUR,Shift4 Payments  Inc.,NYSE
+BKU,BankUnited  Inc.,NYSE
+BSM,Black Stone Minerals Units,NYSE
+AB,AllianceBernstein Holding Units,NYSE
+HTGC,Hercules Capital  Inc.,NYSE
+AAMI,Acadian Asset Management Inc.,NYSE
+KEN,Kenon Holdings Ltd,NYSE
+CALY,Callaway Golf Co,NYSE
+WT,WisdomTree  Inc.,NYSE
+PFS,Provident Financial Services Inc,NYSE
+KNF,Knife River Corp,NYSE
+GNW,Genworth Financial Inc,NYSE
 AKR,Acadia Realty Trust,NYSE
-XXI,Twenty One Capital Inc,NYSE
-AMBP,Ardagh Metal Packaging SA,NYSE
-AAP,Advance Auto Parts Inc,NYSE
-DAC,Danaos Corporation,NYSE
+ADX,Adams Diversified Equity Fund，Inc.,NYSE
+LMND,Lemonade Inc,NYSE
+KBH,KB Home,NYSE
 LCLN,Lincoln International Inc,NYSE
-SII,Sprott Inc,NYSE
+WOR,Worthington Enterprises  Inc.,NYSE
+AAP,Advance Auto Parts Inc,NYSE
+APAM,Artisan Partners Asset Management Inc,NYSE
+UTF,Cohen & Steers Infrastructure Fund Inc,NYSE
+BTE,Baytex Energy Corp.,NYSE
+CSTM,Constellium SE,NYSE
+EXG,Eaton Vance Tax-Managed Global Diversified Equity Income Closed Fund,NYSE
+GPOR,Gulfport Energy Corporation,NYSE
+VVVV,vVARDIS Holding AG,NYSE
+YETI,YETI Holdings  Inc.,NYSE
+DAC,Danaos Corporation,NYSE
+CUBI,Customers Bancorp  Inc.,NYSE
+KN,Knowles Corporation,NYSE
 RSI,Rush Street Interactive  Inc.,NYSE
-BOH,Bank of Hawaii Corporation,NYSE
-KSS,Kohl's Corporation,NYSE
 CXW,CoreCivic  Inc.,NYSE
-TALO,Talos Energy Inc.,NYSE
-BOBS,Bob's Discount Furniture  Inc,NYSE
-SA,Seabridge Gold Inc.,NYSE
-FBK,FB Financial Corporation,NYSE
-FSM,Fortuna Mining Corp,NYSE
-KWR,Quaker Chemical Corp,NYSE
-IMAX,IMAX Corporation,NYSE
-NOG,Northern Oil and Gas  Inc.,NYSE
-FUL,H.B. Fuller Company,NYSE
+CIG C,Companhia Energ ADR Reptg One Ord Shs,NYSE
+AMBP,Ardagh Metal Packaging SA,NYSE
+BOH,Bank of Hawaii Corporation,NYSE
+BANC,Banc of California  Inc.,NYSE
+SXI,Standex International Corp,NYSE
+KSS,Kohl's Corporation,NYSE
+AAUC,Allied Gold Corporation,NYSE
+ARIS,Aris Mining Corporation,NYSE
 PHIN,PHINIA Inc.,NYSE
+BOBS,Bob's Discount Furniture  Inc,NYSE
 UE,Urban Edge Properties,NYSE
-GRND,Grindr Inc,NYSE
 DX,Dynex Capital  Inc.,NYSE
-GRBK,Green Brick Partners  Inc.,NYSE
-BBT,Beacon Financial Corporation,NYSE
+IMAX,IMAX Corporation,NYSE
+KWR,Quaker Chemical Corp,NYSE
 FCPT,Four Corners Property Trust Inc,NYSE
+FBK,FB Financial Corporation,NYSE
+FUL,H.B. Fuller Company,NYSE
 JPC,Nuveen Preferred & Income Opportunities Fund,NYSE
-LPL,LG Display Co Ltd ADR,NYSE
-BFAM,Bright Horizons Family Solutions Inc.,NYSE
-SPXX,Nuveen S&P 500 Dynamic Overwrite Closed End Fund,NYSE
-NMM,Navios Maritime Partners Units,NYSE
-VVX,V2X  Inc.,NYSE
-GDV,Gabelli Dividend & Income Trust,NYSE
-ATHM,Autohome Inc ADR,NYSE
-RCUS,Arcus Biosciences  Inc.,NYSE
-ARDT,Ardent Health Inc,NYSE
-DNOW,DNOW Inc.,NYSE
-EFXT,Enerflex Ltd.,NYSE
-IVT,InvenTrust Properties Corp.,NYSE
-RH,RH,NYSE
-LEN B,Lennar Corporation Class B,NYSE
-MD,Pediatrix Medical Group Inc,NYSE
+TALO,Talos Energy Inc.,NYSE
 BNT,Brookfield Wealth Solutions Ltd.,NYSE
-NAD,Nuveen Quality Municipal Income Fund,NYSE
-LTC,LTC Properties  Inc.,NYSE
-PEB,Pebblebrook Hotel Trust,NYSE
-AERO,Grupo Aeromexico SAB de CV ADR,NYSE
-AD,Array Digital Infrastructure Inc,NYSE
-TRN,Trinity Industries Inc,NYSE
+BBT,Beacon Financial Corporation,NYSE
+CSQR,Csquare Inc,NYSE
+IVT,InvenTrust Properties Corp.,NYSE
+GRBK,Green Brick Partners  Inc.,NYSE
+BFAM,Bright Horizons Family Solutions Inc.,NYSE
+NOG,Northern Oil and Gas  Inc.,NYSE
 LCII,LCI Industries,NYSE
-HCI,Hci Group Inc,NYSE
-NVG,Nuveen AMT-Free Municipal Credit Income Fund,NYSE
-PTY,PIMCO Corporate & Income Opportunity Fund,NYSE
+SDRL,Seadrill Limited,NYSE
+LTC,LTC Properties  Inc.,NYSE
+GRND,Grindr Inc,NYSE
+SII,Sprott Inc,NYSE
 C PRN,Citigroup Capital XIII 7.875% Fixed Rate/Floating Rate Trust Preferred,NYSE
+MD,Pediatrix Medical Group Inc,NYSE
+VVX,V2X  Inc.,NYSE
+AD,Array Digital Infrastructure Inc,NYSE
+LEN B,Lennar Corporation Class B,NYSE
+PBH,Prestige Consumer Healthcare Inc.,NYSE
+PEB,Pebblebrook Hotel Trust,NYSE
+HCI,Hci Group Inc,NYSE
+ATHM,Autohome Inc ADR,NYSE
+LPL,LG Display Co Ltd ADR,NYSE
+NTST,NETSTREIT Corp.,NYSE
+GDV,Gabelli Dividend & Income Trust,NYSE
+DNOW,DNOW Inc.,NYSE
+NAD,Nuveen Quality Municipal Income Fund,NYSE
+SPXX,Nuveen S&P 500 Dynamic Overwrite Closed End Fund,NYSE
+MH,McGraw Hill  Inc.,NYSE
+AMC,AMC Entertainment Holdings  Inc.,NYSE
+NMM,Navios Maritime Partners Units,NYSE
+ACHR,Archer Aviation Inc.,NYSE
+XXI,Twenty One Capital Inc,NYSE
+PTY,PIMCO Corporate & Income Opportunity Fund,NYSE
 CDLR,Cadeler PLC,NYSE
-WTTR,Select Water Solutions  Inc.,NYSE
+NVG,Nuveen AMT-Free Municipal Credit Income Fund,NYSE
+SHO,Sunstone Hotel Investors Inc,NYSE
+RCUS,Arcus Biosciences  Inc.,NYSE
+ERO,Ero Copper Corp.,NYSE
+AERO,Grupo Aeromexico SAB de CV ADR,NYSE
+TRN,Trinity Industries Inc,NYSE
+PRGO,Perrigo Company PLC,NYSE
 KYN,Kayne Anderson Energy Infrastructure Fund Inc,NYSE
 BCC,Boise Cascade Co,NYSE
-NTST,NETSTREIT Corp.,NYSE
-TIC,TIC Solutions Inc,NYSE
-DAO,Youdao  Inc. ADR,NYSE
-CTOS,Custom Truck One Source  Inc.,NYSE
-EXK,Endeavour Silver Corp,NYSE
-BHE,Benchmark Electronics Inc,NYSE
+ATEN,A10 Networks  Inc.,NYSE
+EFXT,Enerflex Ltd.,NYSE
+FSM,Fortuna Mining Corp,NYSE
 DAN,Dana Inc,NYSE
-DXC,DXC Technology Company,NYSE
-PLGO,Pelagos Insurance Capital Ltd,NYSE
+WTTR,Select Water Solutions  Inc.,NYSE
 AKO B,Embotelladora Andina S.A. ADR Series B,NYSE
-SHO,Sunstone Hotel Investors Inc,NYSE
-PRGO,Perrigo Company PLC,NYSE
 SAM,The Boston Beer Company  Inc.,NYSE
 BKE,The Buckle  Inc.,NYSE
-NTB,Bank of NT Butterfield & Son Ltd,NYSE
-ROG,Rogers Corporation,NYSE
-PAGS,PagSeguro Digital Ltd,NYSE
-ASAN,Asana  Inc.,NYSE
-MH,McGraw Hill  Inc.,NYSE
-CPRI,Capri Holdings Ltd,NYSE
 LC,LendingClub Corp,NYSE
-SMA,SmartStop Self Storage REIT Inc,NYSE
-CTRI,Centuri Holdings Inc,NYSE
+PLGO,Pelagos Insurance Capital Ltd,NYSE
 NWN,Northwest Natural Holding Company,NYSE
+SMA,SmartStop Self Storage REIT Inc,NYSE
+ARDT,Ardent Health Inc,NYSE
+DXC,DXC Technology Company,NYSE
+PAGS,PagSeguro Digital Ltd,NYSE
+NTB,Bank of NT Butterfield & Son Ltd,NYSE
 BKD,Brookdale Senior Living Inc,NYSE
-PBH,Prestige Consumer Healthcare Inc.,NYSE
-NZF,Nuveen Municipal Credit Income Fund,NYSE
-BBAR,Banco BBVA Argentina SA ADR,NYSE
-MAN,ManpowerGroup Inc.,NYSE
-OFG,OFG Bancorp,NYSE
-ETY,Eaton Vance Tax Managed Diversified Equity Income Closed Fund,NYSE
-GEF B,Greif Inc Class B,NYSE
-HMN,Horace Mann Educators Corporation,NYSE
-LEU,Centrus Energy Corp.,NYSE
-LBRT,Liberty Energy Inc.,NYSE
-BTU,Peabody Energy Corp,NYSE
 DV,DoubleVerify Holdings  Inc.,NYSE
-KKR PRD,KKR And Co Mandatory Convertible Preference Ser D,NYSE
-PBI,Pitney Bowes Inc.,NYSE
-RVT,Royce Small-Cap Trust Inc,NYSE
-DCO,Ducommun Incorporated,NYSE
-WU,The Western Union Company,NYSE
-TRLV,Trulieve Cannabis Corp ( Delaware ),NYSE
-WLY,John Wiley & Sons  Inc. Class A,NYSE
-USB PRR,Us Ban Del Depositary Shs Repstg 1 1000Th Int Pfd Ser M 4 Drc Series M,NYSE
-BHVN,Biohaven Ltd.,NYSE
-NGVT,Ingevity Corporation,NYSE
-NEE PRS,Nextera Energy Units,NYSE
-BKV,BKV Corporation,NYSE
-TTAM,Titan America SA,NYSE
+HMN,Horace Mann Educators Corporation,NYSE
 TGLS,Tecnoglass Holdings Inc.,NYSE
-LPG,Dorian LPG Ltd.,NYSE
-IDT,IDT Corporation,NYSE
-ATEN,A10 Networks  Inc.,NYSE
+DAO,Youdao  Inc. ADR,NYSE
+NEE PRS,Nextera Energy Units,NYSE
+MAN,ManpowerGroup Inc.,NYSE
+RH,RH,NYSE
+USB PRR,Us Ban Del Depositary Shs Repstg 1 1000Th Int Pfd Ser M 4 Drc Series M,NYSE
+NZF,Nuveen Municipal Credit Income Fund,NYSE
 BGSI,Boyd Group Services Inc,NYSE
-EVT,Eaton Vance Tax Advantaged Dividend Income Closed Fund,NYSE
-UTZ,Utz Brands  Inc.,NYSE
-HTH,Hilltop Holdings Inc.,NYSE
-FCF,First Commonwealth Financial Corp,NYSE
-UWMC,UWM Holdings Corporation,NYSE
-SPB,Spectrum Brands Holdings  Inc.,NYSE
-EPAC,Enerpac Tool Group Corp.,NYSE
-KMPR,Kemper Corporation,NYSE
-SMR,Nuscale Power Corp,NYSE
 CALX,Calix  Inc.,NYSE
-DRD,DRDGOLD Ltd ADR,NYSE
-STUB,Stubhub Holdings  Inc,NYSE
 WWW,Wolverine World Wide  Inc.,NYSE
+DCO,Ducommun Incorporated,NYSE
+ASAN,Asana  Inc.,NYSE
+OFG,OFG Bancorp,NYSE
+GEF B,Greif Inc Class B,NYSE
+CTRI,Centuri Holdings Inc,NYSE
+BHE,Benchmark Electronics Inc,NYSE
 XHR,Xenia Hotels & Resorts  Inc.,NYSE
-CC,The Chemours Company,NYSE
-AKO A,Embotelladora Andina S.A. ADR Series A,NYSE
-OLN,Olin Corp,NYSE
-CCU,Compania Cervecerias Unidas SA ADR,NYSE
+PBI,Pitney Bowes Inc.,NYSE
+CTOS,Custom Truck One Source  Inc.,NYSE
 BIO B,Bio-Rad Laboratories  Inc. Class B,NYSE
-RLJ,RLJ Lodging Trust,NYSE
-GLOB,GLOBANT S.A.,NYSE
-WS,Worthington Steel Inc,NYSE
-AMR,Alpha Metallurgical Resources  Inc.,NYSE
-WMK,Weis Markets  Inc.,NYSE
-AGL,agilon health  inc.,NYSE
-AIN,Albany International Corp,NYSE
-GOF,Guggenheim Strategic Opportunities Mutual Fund,NYSE
-RDW,Redwire Corporation,NYSE
-EVTC,Evertec Inc,NYSE
-KRP,Kimbell Royalty Partners LP Units,NYSE
-FLOC,Flowco Holdings Inc.,NYSE
-GTY,Getty Realty Corp.,NYSE
-NSP,Insperity  Inc.,NYSE
-INFQ,Infleqtion Inc,NYSE
-WHR,Whirlpool Corporation,NYSE
-RLX,RLX Technology Inc ADR,NYSE
-MTX,Minerals Technologies Inc.,NYSE
-NMZ,Nuveen Municipal High Income Opportunity Closed Fund,NYSE
-AI,C3.ai  Inc.,NYSE
-ALB PRA,Albemarle Dep Shares Each Rep A 1 20Th Interest In A Share Of 7 25 Mandatory,NYSE
-NGL,NGL Energy Partners Units,NYSE
-SAH,Sonic Automotive Inc,NYSE
-SIND,Sinda Ltd,NYSE
-SSMR,Sunshine Silver Mining & Refining Co,NYSE
-MHD,BlackRock MuniHoldings Fund，Inc.,NYSE
-VSTS,Vestis Corporation,NYSE
-GFR,Greenfire Resources Ltd.,NYSE
-DBD,Diebold Nixdorf Inc,NYSE
-KMT,Kennametal Inc.,NYSE
-DCOM,Dime Community Bancshares  Inc.,NYSE
-EROC,ERock Inc,NYSE
-GAB,Gabelli Equity Trust Inc,NYSE
-GRC,The Gorman-Rupp Company,NYSE
-STEW,SRH Total Return Fund，Inc,NYSE
-WKC,World Kinect Corporation,NYSE
-PRKS,United Parks & Resorts Inc.,NYSE
-USA,Liberty All Star Equity Closed Fund,NYSE
-TY,Tri Continental Closed Fund,NYSE
-DUKU,DUKE ENERGY Units,NYSE
-BRSL,Brightstar Lottery PLC,NYSE
-GIC,Global Industrial Company,NYSE
-BXMT,Blackstone Mortgage Trust Inc,NYSE
-INVX,Innovex International Inc,NYSE
-ARR,ARMOUR Residential REIT  Inc.,NYSE
-INSP,Inspire Medical Systems  Inc.,NYSE
-GEF,Greif Inc Class A,NYSE
-TRIN,Trinity Capital Inc,NYSE
-ETG,Eaton Vance Tax Advantaged Global Dividend Income Closed Fund,NYSE
-STDN,Standard Nuclear Inc,NYSE
-BFLY,Butterfly Network  Inc.,NYSE
-AVEX,AEVEX Corp,NYSE
-BY,Byline Bancorp Inc,NYSE
-AGM,Federal Agricultural Mortgage Corporation Class C,NYSE
-BPRE,Bluerock Private Real Estate Closed End Fund,NYSE
-NUV,Nuveen Municipal Value Fund Inc,NYSE
-GENI,Genius Sports Ltd,NYSE
-SFL,SFL Corporation Ltd.,NYSE
-SBH,Sally Beauty Holdings  Inc.,NYSE
-CTS,CTS Corp,NYSE
-BDJ,BlackRock Enhanced Equity Dividend Trust,NYSE
-BSTZ,BlackRock Science and Technology Term Closed End Fund,NYSE
-NAC,Nuveen California Quality Municipal Income Fund,NYSE
-SOMN,Southern Units,NYSE
-ALG,Alamo Group Inc.,NYSE
-CBL,CBL & Associates Properties  Inc.,NYSE
-TSLX,Sixth Street Specialty Lending  Inc.,NYSE
-WSO B,Watsco  Inc. Class B,NYSE
-BXDC,Blackstone Digital Infrastructure Trust Inc,NYSE
-VOYG,Voyager Technologies  Inc.,NYSE
-ATS,ATS Corporation,NYSE
-PDO,PIMCO Dynamic Income Opportunities Fund,NYSE
-HLF,Herbalife Ltd,NYSE
-HUN,Huntsman Corp,NYSE
-ETV,Eaton Vance Tax Managed Buy Write Opportunities Closed Fund,NYSE
-NOMD,Nomad Foods Limited,NYSE
-VET,Vermilion Energy Inc.,NYSE
-DFIN,Donnelley Financial Solutions  Inc.,NYSE
-DEI,Douglas Emmett  Inc.,NYSE
+ETY,Eaton Vance Tax Managed Diversified Equity Income Closed Fund,NYSE
+KKR PRD,KKR And Co Mandatory Convertible Preference Ser D,NYSE
 ENR,Energizer Holdings  Inc.,NYSE
-NBHC,National Bank Holdings Corp,NYSE
-CEPU,Central Puerto S.A. ADR,NYSE
-NRP,Natural Resource Partners Units,NYSE
-JPM PRC,JPMORGAN CHASE Depositary SH Repstg 1 400TH Pfd Ser EE,NYSE
-TR,Tootsie Roll Industries  Inc.,NYSE
-LOB,Live Oak Bancshares  Inc.,NYSE
-SNDA,Sonida Senior Living  Inc.,NYSE
-CMRE,Costamare Inc.,NYSE
-PRLB,Proto Labs  Inc.,NYSE
-SVV,Savers Value Village  Inc.,NYSE
-TDOC,Teladoc Health Inc,NYSE
-ENOV,Enovis Corporation,NYSE
-CXM,Sprinklr  Inc.,NYSE
-RQI,Cohen & Steers Quality Income Realty Fund Inc,NYSE
-GEL,Genesis Energy Units Class A,NYSE
-MQY,BlackRock MuniYield Quality Fund，Inc.,NYSE
-LYNX,Lyntris Inc.,NYSE
-BLX,Bladex Inc,NYSE
-GAM,General American Investors Closed Fund,NYSE
-GSL,Global Ship Lease  Inc.,NYSE
-BST,BlackRock Science and Technology Trust,NYSE
-MNR,Mach Natural Resources Units,NYSE
-AVAL,Grupo Aval Acciones y Valores S.A. ADR,NYSE
-SLVM,Sylvamo Corp,NYSE
-HLIO,Helios Technologies Inc,NYSE
-HYT,BlackRock Corporate High Yield Fund，Inc.,NYSE
-SCL,Stepan Co,NYSE
-CNMD,Conmed Corp,NYSE
-RYZ,Ryerson Holding Corporation,NYSE
-NEXA,Nexa Resources SA,NYSE
-GNL,Global Net Lease Inc,NYSE
-AADX,Applied Aerospace & Defense Inc,NYSE
-HAWK,HawkEye 360 Inc,NYSE
-XPRO,Expro Ltd,NYSE
-GLP,Global Partners Units,NYSE
-ARCO,Arcos Dorados Holdings Inc.,NYSE
-PRG,PROG Holdings Inc,NYSE
-TGS,Transportadora de Gas del Sur SA ADR,NYSE
-CLVT,Clarivate PLC,NYSE
-HE,Hawaiian Electric Industries  Inc.,NYSE
-USPH,US Physical Therapy Inc,NYSE
-PRSU,Pursuit Attractions and Hospitality  Inc.,NYSE
-LUXE,LuxExperience BV ADR,NYSE
-AMN,AMN Healthcare Services  Inc.,NYSE
-IIPR,Innovative Industrial Properties Inc,NYSE
-SG,Sweetgreen  Inc.,NYSE
-EFOR,Everforth  Inc.,NYSE
-CCS,Century Communities Inc,NYSE
-PBT,Permian Basin Royalty Units,NYSE
-EFC,Ellington Financial Inc.,NYSE
-CDRE,Cadre Holdings  Inc.,NYSE
-XZO,Exzeo Group Inc,NYSE
-TFIN,Triumph Financial  Inc.,NYSE
-TEN,Tsakos Energy Navigation Ltd,NYSE
-VYX,NCR Voyix Corporation,NYSE
-NAT,Nordic American Tankers Limited,NYSE
-NUVB,Nuvation Bio Inc.,NYSE
-JPM PRD,Jpmorgan Chase Depositary Shares Representing 1/400 Pref Shs Series DD,NYSE
-BTT,BlackRock Municipal 2030 Target Term Trust,NYSE
-FLNG,FLEX LNG Ltd.,NYSE
-BCAT,BlackRock Capital Allocation Term Closed End Fund,NYSE
-ASBH,American Savings Bank NA,NYSE
-LSPD,Lightspeed Commerce Inc.,NYSE
-AMRC,Ameresco Inc,NYSE
-IBTA,Ibotta  Inc.,NYSE
-UVE,Universal Insurance Holdings Inc,NYSE
-DOLE,Dole PLC,NYSE
-RVLV,Revolve Group  Inc.,NYSE
-AAT,American Assets Trust  Inc.,NYSE
-WOLF,Wolfspeed Inc,NYSE
-KOS,Kosmos Energy Ltd.,NYSE
-TEO,Telecom Argentina SA ADR,NYSE
-WD,Walker & Dunlop Inc,NYSE
-NFJ,Virtus Dividend  Interest & Prem Str Fd,NYSE
-SECZ,Securitize Corp,NYSE
-HOS,Hornbeck Offshore Services  Inc.,NYSE
-STC,Stewart Information Services Corp,NYSE
-LZB,La-Z-Boy Inc,NYSE
-MBC,MasterBrand  Inc.,NYSE
-NVGS,Navigator Holdings Ltd.,NYSE
-ARES PRB,Ares Management 6 75 Mandatory Convertible Prf Shs Series B,NYSE
-NBR,Nabors Industries Ltd.,NYSE
-DMC,Del Monte Corporation,NYSE
-GBX,The Greenbrier Companies  Inc.,NYSE
-ARLO,Arlo Technologies  Inc.,NYSE
-TNC,Tennant Company,NYSE
-REX,REX American Resources Corporation,NYSE
-EPC,Edgewell Personal Care Company,NYSE
-ALX,Alexander's Inc,NYSE
-RSKD,Riskified Ltd,NYSE
-ECAT,BlackRock ESG Capital Allocation Term Closed End Fund,NYSE
-FLO,Flowers Foods Inc,NYSE
-AGRO,Adecoagro S.A.,NYSE
-RES,RPC Inc,NYSE
-DXYZ,Destiny Tech100 Closed End Fund,NYSE
-CRI,Carter's  Inc.,NYSE
-PD,PagerDuty  Inc.,NYSE
-UMH,UMH Properties Inc,NYSE
-PDM,Piedmont Realty Trust  Inc.,NYSE
-MUC,BlackRock MuniHoldings California Quality Fd，Inc.,NYSE
-RF PRF,Regions Financial Depositary Shares Representing a 1 40th Interest in a Share,NYSE
-DLX,Deluxe Corporation,NYSE
+TTAM,Titan America SA,NYSE
+HTH,Hilltop Holdings Inc.,NYSE
+ROG,Rogers Corporation,NYSE
+WMK,Weis Markets  Inc.,NYSE
+FCF,First Commonwealth Financial Corp,NYSE
+RVT,Royce Small-Cap Trust Inc,NYSE
+WLY,John Wiley & Sons  Inc. Class A,NYSE
+TIC,TIC Solutions Inc,NYSE
+GTY,Getty Realty Corp.,NYSE
+RLJ,RLJ Lodging Trust,NYSE
+LPG,Dorian LPG Ltd.,NYSE
+BTU,Peabody Energy Corp,NYSE
+AKO A,Embotelladora Andina S.A. ADR Series A,NYSE
+KMPR,Kemper Corporation,NYSE
+BKV,BKV Corporation,NYSE
+BHVN,Biohaven Ltd.,NYSE
+EPAC,Enerpac Tool Group Corp.,NYSE
+EVT,Eaton Vance Tax Advantaged Dividend Income Closed Fund,NYSE
+WU,The Western Union Company,NYSE
+NGVT,Ingevity Corporation,NYSE
+CPRI,Capri Holdings Ltd,NYSE
+SA,Seabridge Gold Inc.,NYSE
+WS,Worthington Steel Inc,NYSE
+LBRT,Liberty Energy Inc.,NYSE
+FLOC,Flowco Holdings Inc.,NYSE
+WKC,World Kinect Corporation,NYSE
+SPB,Spectrum Brands Holdings  Inc.,NYSE
+SAH,Sonic Automotive Inc,NYSE
+NSP,Insperity  Inc.,NYSE
+GOF,Guggenheim Strategic Opportunities Mutual Fund,NYSE
+NMZ,Nuveen Municipal High Income Opportunity Closed Fund,NYSE
+GFR,Greenfire Resources Ltd.,NYSE
+IDT,IDT Corporation,NYSE
+CCU,Compania Cervecerias Unidas SA ADR,NYSE
+VSTS,Vestis Corporation,NYSE
+MHD,BlackRock MuniHoldings Fund，Inc.,NYSE
+MTX,Minerals Technologies Inc.,NYSE
+GLOB,GLOBANT S.A.,NYSE
+BBAR,Banco BBVA Argentina SA ADR,NYSE
+SONN,SOUTHERN 2026 Units Series A,NYSE
+UWMC,UWM Holdings Corporation,NYSE
+AIN,Albany International Corp,NYSE
+EVTC,Evertec Inc,NYSE
+DUKU,DUKE ENERGY Units,NYSE
+STUB,Stubhub Holdings  Inc,NYSE
+KRP,Kimbell Royalty Partners LP Units,NYSE
+DBD,Diebold Nixdorf Inc,NYSE
+DRD,DRDGOLD Ltd ADR,NYSE
+OLN,Olin Corp,NYSE
+GAB,Gabelli Equity Trust Inc,NYSE
+PRKS,United Parks & Resorts Inc.,NYSE
+DCOM,Dime Community Bancshares  Inc.,NYSE
+RLX,RLX Technology Inc ADR,NYSE
+STEW,SRH Total Return Fund，Inc,NYSE
+SOMN,Southern Units,NYSE
+BXMT,Blackstone Mortgage Trust Inc,NYSE
+NUV,Nuveen Municipal Value Fund Inc,NYSE
 BRBR,BellRing Brands  Inc.,NYSE
-MYI,BlackRock MuniYield Quality Fund III，Inc.,NYSE
-HQH,abrdn Healthcare Investors,NYSE
-JPM PRM,Jpmorgan Chase And Co DS Repstg 1 400Th Series MM,NYSE
-JPM PRL,JPMorgan Chase Depositary Shares Each Rep 1 400th Interest 4 625 Non Cumulative,NYSE
+NGL,NGL Energy Partners Units,NYSE
+TY,Tri Continental Closed Fund,NYSE
+GRC,The Gorman-Rupp Company,NYSE
+EXK,Endeavour Silver Corp,NYSE
+LEU,Centrus Energy Corp.,NYSE
+TRLV,Trulieve Cannabis Corp ( Delaware ),NYSE
+ALB PRA,Albemarle Dep Shares Each Rep A 1 20Th Interest In A Share Of 7 25 Mandatory,NYSE
+USA,Liberty All Star Equity Closed Fund,NYSE
+BY,Byline Bancorp Inc,NYSE
+AMR,Alpha Metallurgical Resources  Inc.,NYSE
+TRIN,Trinity Capital Inc,NYSE
+BPRE,Bluerock Private Real Estate Closed End Fund,NYSE
+KMT,Kennametal Inc.,NYSE
+CC,The Chemours Company,NYSE
+GIC,Global Industrial Company,NYSE
+WHR,Whirlpool Corporation,NYSE
+SBH,Sally Beauty Holdings  Inc.,NYSE
+HAWK,HawkEye 360 Inc,NYSE
+WSO B,Watsco  Inc. Class B,NYSE
+ETG,Eaton Vance Tax Advantaged Global Dividend Income Closed Fund,NYSE
+ATS,ATS Corporation,NYSE
+CTS,CTS Corp,NYSE
+INVX,Innovex International Inc,NYSE
+BXDC,Blackstone Digital Infrastructure Trust Inc,NYSE
+SSMR,Sunshine Silver Mining & Refining Co,NYSE
+SIND,Sinda Ltd,NYSE
+INFQ,Infleqtion Inc,NYSE
+HLF,Herbalife Ltd,NYSE
+TSLX,Sixth Street Specialty Lending  Inc.,NYSE
+NAC,Nuveen California Quality Municipal Income Fund,NYSE
+NOMD,Nomad Foods Limited,NYSE
+ARR,ARMOUR Residential REIT  Inc.,NYSE
+TR,Tootsie Roll Industries  Inc.,NYSE
+SFL,SFL Corporation Ltd.,NYSE
+BDJ,BlackRock Enhanced Equity Dividend Trust,NYSE
+PDO,PIMCO Dynamic Income Opportunities Fund,NYSE
+INSP,Inspire Medical Systems  Inc.,NYSE
+AGM,Federal Agricultural Mortgage Corporation Class C,NYSE
+JPM PRC,JPMORGAN CHASE Depositary SH Repstg 1 400TH Pfd Ser EE,NYSE
+NBHC,National Bank Holdings Corp,NYSE
+DFIN,Donnelley Financial Solutions  Inc.,NYSE
+BRSL,Brightstar Lottery PLC,NYSE
+DEI,Douglas Emmett  Inc.,NYSE
+VET,Vermilion Energy Inc.,NYSE
+SNDA,Sonida Senior Living  Inc.,NYSE
+GEF,Greif Inc Class A,NYSE
+PRG,PROG Holdings Inc,NYSE
+ALG,Alamo Group Inc.,NYSE
+CXM,Sprinklr  Inc.,NYSE
+CBL,CBL & Associates Properties  Inc.,NYSE
+NRP,Natural Resource Partners Units,NYSE
+AGL,agilon health  inc.,NYSE
+MQY,BlackRock MuniYield Quality Fund，Inc.,NYSE
+GEL,Genesis Energy Units Class A,NYSE
+ETV,Eaton Vance Tax Managed Buy Write Opportunities Closed Fund,NYSE
+BSTZ,BlackRock Science and Technology Term Closed End Fund,NYSE
+RQI,Cohen & Steers Quality Income Realty Fund Inc,NYSE
+HYT,BlackRock Corporate High Yield Fund，Inc.,NYSE
+CMRE,Costamare Inc.,NYSE
+CEPU,Central Puerto S.A. ADR,NYSE
+LOB,Live Oak Bancshares  Inc.,NYSE
+ENOV,Enovis Corporation,NYSE
+AI,C3.ai  Inc.,NYSE
+HUN,Huntsman Corp,NYSE
+SG,Sweetgreen  Inc.,NYSE
+BLX,Bladex Inc,NYSE
+LUXE,LuxExperience BV ADR,NYSE
+SMR,Nuscale Power Corp,NYSE
+BFLY,Butterfly Network  Inc.,NYSE
+SCL,Stepan Co,NYSE
+GENI,Genius Sports Ltd,NYSE
+GLP,Global Partners Units,NYSE
+USPH,US Physical Therapy Inc,NYSE
+EFC,Ellington Financial Inc.,NYSE
+SLVM,Sylvamo Corp,NYSE
+RDW,Redwire Corporation,NYSE
+GSL,Global Ship Lease  Inc.,NYSE
+SVV,Savers Value Village  Inc.,NYSE
+AVEX,AEVEX Corp,NYSE
+LYNX,Lyntris Inc.,NYSE
+HLIO,Helios Technologies Inc,NYSE
+PRLB,Proto Labs  Inc.,NYSE
+TDOC,Teladoc Health Inc,NYSE
+RYZ,Ryerson Holding Corporation,NYSE
+BST,BlackRock Science and Technology Trust,NYSE
+EROC,ERock Inc,NYSE
+STDN,Standard Nuclear Inc,NYSE
+BTT,BlackRock Municipal 2030 Target Term Trust,NYSE
+CNMD,Conmed Corp,NYSE
+CCS,Century Communities Inc,NYSE
+JPM PRD,Jpmorgan Chase Depositary Shares Representing 1/400 Pref Shs Series DD,NYSE
+AMN,AMN Healthcare Services  Inc.,NYSE
+HE,Hawaiian Electric Industries  Inc.,NYSE
+WD,Walker & Dunlop Inc,NYSE
+PBT,Permian Basin Royalty Units,NYSE
+STC,Stewart Information Services Corp,NYSE
+MNR,Mach Natural Resources Units,NYSE
+PRSU,Pursuit Attractions and Hospitality  Inc.,NYSE
+ARCO,Arcos Dorados Holdings Inc.,NYSE
+NUVB,Nuvation Bio Inc.,NYSE
+UVE,Universal Insurance Holdings Inc,NYSE
+GNL,Global Net Lease Inc,NYSE
+TGS,Transportadora de Gas del Sur SA ADR,NYSE
+NAT,Nordic American Tankers Limited,NYSE
+XZO,Exzeo Group Inc,NYSE
+IIPR,Innovative Industrial Properties Inc,NYSE
+TFIN,Triumph Financial  Inc.,NYSE
+EPC,Edgewell Personal Care Company,NYSE
+RVLV,Revolve Group  Inc.,NYSE
+CRI,Carter's  Inc.,NYSE
+XPRO,Expro Ltd,NYSE
+AVAL,Grupo Aval Acciones y Valores S.A. ADR,NYSE
+AAT,American Assets Trust  Inc.,NYSE
+EFOR,Everforth  Inc.,NYSE
+CLVT,Clarivate PLC,NYSE
+TEN,Tsakos Energy Navigation Ltd,NYSE
+ARLO,Arlo Technologies  Inc.,NYSE
+GAM,General American Investors Closed Fund,NYSE
+ASBH,American Savings Bank NA,NYSE
+CDRE,Cadre Holdings  Inc.,NYSE
+RSKD,Riskified Ltd,NYSE
+TNC,Tennant Company,NYSE
+NEXA,Nexa Resources SA,NYSE
+LSPD,Lightspeed Commerce Inc.,NYSE
+VYX,NCR Voyix Corporation,NYSE
+IBTA,Ibotta  Inc.,NYSE
+FLNG,FLEX LNG Ltd.,NYSE
+RF PRF,Regions Financial Depositary Shares Representing a 1 40th Interest in a Share,NYSE
 BHLB,Berkshire Hills Bancorp Inc,NYSE
-UTI,Universal Technical Institute  Inc.,NYSE
-AMTB,Amerant Bancorp Inc.,NYSE
-PDS,Precision Drilling Corp(Calgary),NYSE
-TK,Teekay Corp Ltd,NYSE
-ADNT,Adient PLC,NYSE
-TV,Grupo Televisa  S.A.B. ADR,NYSE
-ECVT,Ecovyst Inc.,NYSE
-UAN,CVR Partners Units,NYSE
-ANRO,Alto Neuroscience  Inc.,NYSE
-MCB,Metropolitan Bank Holding Corp,NYSE
-FUN,Six Flags Entertainment Corp,NYSE
-AMBQ,Ambiq Micro  Inc.,NYSE
-VTOL,Bristow Group Inc.,NYSE
+MBC,MasterBrand  Inc.,NYSE
+JPM PRM,Jpmorgan Chase And Co DS Repstg 1 400Th Series MM,NYSE
+BCAT,BlackRock Capital Allocation Term Closed End Fund,NYSE
+PDM,Piedmont Realty Trust  Inc.,NYSE
+TEO,Telecom Argentina SA ADR,NYSE
+JPM PRL,JPMorgan Chase Depositary Shares Each Rep 1 400th Interest 4 625 Non Cumulative,NYSE
+ARES PRB,Ares Management 6 75 Mandatory Convertible Prf Shs Series B,NYSE
+NFJ,Virtus Dividend  Interest & Prem Str Fd,NYSE
+UMH,UMH Properties Inc,NYSE
+MUC,BlackRock MuniHoldings California Quality Fd，Inc.,NYSE
+ALX,Alexander's Inc,NYSE
+NVGS,Navigator Holdings Ltd.,NYSE
 ASIC,Ategrity Specialty Insurance Company Holdings,NYSE
+VOYG,Voyager Technologies  Inc.,NYSE
+PD,PagerDuty  Inc.,NYSE
+FUN,Six Flags Entertainment Corp,NYSE
+AMRC,Ameresco Inc,NYSE
+WOLF,Wolfspeed Inc,NYSE
+MYI,BlackRock MuniYield Quality Fund III，Inc.,NYSE
 HZO,MarineMax Inc,NYSE
-RHLD,Resolute Holdings Management  Inc,NYSE
-AMPX,Amprius Technologies Inc,NYSE
-SPH,Suburban Propane Partners Common Units,NYSE
+DMC,Del Monte Corporation,NYSE
+DOLE,Dole PLC,NYSE
+LZB,La-Z-Boy Inc,NYSE
+DLX,Deluxe Corporation,NYSE
+TK,Teekay Corp Ltd,NYSE
 JFR,Nuveen Floating Rate Income Closed Fund,NYSE
-MSDL,Morgan Stanley Direct Lending Fund,NYSE
-WFC PRZ,Wells Fargo 1000 Depositary Shares Representing Pref Shs Class A,NYSE
-GNK,Genco Shipping & Trading Limited,NYSE
 FOR,Forestar Group Inc,NYSE
-BAC PRB,Bank Amer Depositary Shares Representing 1/1000 Non Cumulative Pref Shs Series,NYSE
+AGRO,Adecoagro S.A.,NYSE
+ECAT,BlackRock ESG Capital Allocation Term Closed End Fund,NYSE
 BOW,Bowhead Specialty Holdings Inc.,NYSE
+TV,Grupo Televisa  S.A.B. ADR,NYSE
+REX,REX American Resources Corporation,NYSE
+DXYZ,Destiny Tech100 Closed End Fund,NYSE
+WFC PRZ,Wells Fargo 1000 Depositary Shares Representing Pref Shs Class A,NYSE
+BAC PRB,Bank Amer Depositary Shares Representing 1/1000 Non Cumulative Pref Shs Series,NYSE
+AMTB,Amerant Bancorp Inc.,NYSE
+MCB,Metropolitan Bank Holding Corp,NYSE
+CPAC,Cementos Pacasmayo SAA ADR,NYSE
+AADX,Applied Aerospace & Defense Inc,NYSE
+SPH,Suburban Propane Partners Common Units,NYSE
+GBX,The Greenbrier Companies  Inc.,NYSE
+PCG PRX,PG And E 6 Conv Pref Series A,NYSE
+HOS,Hornbeck Offshore Services  Inc.,NYSE
+REF,Reformation Inc.,NYSE
 MOG B,Moog Inc Class B,NYSE
+VTOL,Bristow Group Inc.,NYSE
+ADNT,Adient PLC,NYSE
+PDS,Precision Drilling Corp(Calgary),NYSE
+MSDL,Morgan Stanley Direct Lending Fund,NYSE
+HQH,abrdn Healthcare Investors,NYSE
 DSL,DoubleLine Income Solutions Fd,NYSE
-DCH,Dauch Corp,NYSE
+RES,RPC Inc,NYSE
+ACEL,Accel Entertainment  Inc.,NYSE
+NBR,Nabors Industries Ltd.,NYSE
+T PRC,AT&T Depo Sha Rep 1000 Preferred Series C,NYSE
+GOLD,Gold.com Inc,NYSE
+RHLD,Resolute Holdings Management  Inc,NYSE
+PPLC,Ppl Units,NYSE
+FLO,Flowers Foods Inc,NYSE
+LADR,Ladder Capital Corp,NYSE
+BAC PRM,Bank Amer DS Representing 1/1000 Non Cum Pref Shs Series KK,NYSE
+ANRO,Alto Neuroscience  Inc.,NYSE
+UTL,Unitil Corp,NYSE
+UHAL,U-Haul Holding Company,NYSE
+DEA,Easterly Government Properties Inc,NYSE
+UAN,CVR Partners Units,NYSE
+NPK,National Presto Industries Inc,NYSE
+SECZ,Securitize Corp,NYSE
 NBXG,Neuberger Next Gen Connectivity Fund Inc.,NYSE
 YELP,Yelp Inc.,NYSE
-TPB,Turning Point Brands  Inc.,NYSE
-UAA,Under Armour Inc Class A,NYSE
-CPAC,Cementos Pacasmayo SAA ADR,NYSE
-LNN,Lindsay Corporation,NYSE
-ACEL,Accel Entertainment  Inc.,NYSE
-REF,Reformation Inc.,NYSE
-BMEZ,BlackRock Health Sciences Term Closed End Fund,NYSE
-EOS,Eaton Vance Enhanced Equity Income II Closed Fund,NYSE
-LADR,Ladder Capital Corp,NYSE
-AOD,abrdn Total Dynamic Dividend Mutual Fund,NYSE
-UHAL,U-Haul Holding Company,NYSE
-MYE,Myers Industries Inc,NYSE
-GOLD,Gold.com Inc,NYSE
-ODC,Oil-Dri Corporation of America,NYSE
-NMAX,Newsmax Inc.,NYSE
-PPLC,Ppl Units,NYSE
-PCG PRX,PG And E 6 Conv Pref Series A,NYSE
-BORR,Borr Drilling Limited,NYSE
-FOIL,Londian Wason New Energy Tech Inc ADR,NYSE
-TDAY,USA TODAY Co Inc,NYSE
-DEA,Easterly Government Properties Inc,NYSE
 RPC,Ridgepost Capital Inc,NYSE
-BAC PRM,Bank Amer DS Representing 1/1000 Non Cum Pref Shs Series KK,NYSE
-T PRC,AT&T Depo Sha Rep 1000 Preferred Series C,NYSE
-UTL,Unitil Corp,NYSE
-SBSI,Southside Bancshares Inc,NYSE
-FSCO,FS Credit Opportunities Corp.,NYSE
-CII,BlackRock Enhanced Large Cap Core Closed End Fund,NYSE
-TBN,Tamboran Resources Corp,NYSE
-EQBK,Equity Bancshares Inc,NYSE
-ETW,Eaton Vance Tax Managed Global Buy Write Opportunities Closed Fund,NYSE
-LOMA,Loma Negra Compania Industrial Argentina SA ADR,NYSE
-AGBK,Agi Inc,NYSE
-KFRC,Kforce Inc.,NYSE
-TUYA,Tuya Inc. ADR,NYSE
-HRTG,Heritage Insurance Holdings Inc,NYSE
-EMO,ClearBridge Energy Midstream Opportunity Closed End Fund,NYSE
-NPK,National Presto Industries Inc,NYSE
-HIPO,Hippo Holdings Inc.,NYSE
-IRS,IRSA Inversiones y Representaciones SA ADR,NYSE
-CPF,Central Pacific Financial Corp,NYSE
-BKSY,BlackSky Technology Inc.,NYSE
-SMP,Standard Motor Products Inc,NYSE
+AMBQ,Ambiq Micro  Inc.,NYSE
+KOS,Kosmos Energy Ltd.,NYSE
+GNK,Genco Shipping & Trading Limited,NYSE
+ECVT,Ecovyst Inc.,NYSE
+EOS,Eaton Vance Enhanced Equity Income II Closed Fund,NYSE
+UTI,Universal Technical Institute  Inc.,NYSE
+FOIL,Londian Wason New Energy Tech Inc ADR,NYSE
+BORR,Borr Drilling Limited,NYSE
 MPT,Medical Properties Trust  Inc.,NYSE
-GHM,Graham Corp,NYSE
-DEC,Diversified Energy Co,NYSE
-UA,Under Armour Inc Class C,NYSE
-TYG,Tortoise Energy Infrastructure Closed Fund,NYSE
+FSCO,FS Credit Opportunities Corp.,NYSE
+BMEZ,BlackRock Health Sciences Term Closed End Fund,NYSE
+ODC,Oil-Dri Corporation of America,NYSE
+UAA,Under Armour Inc Class A,NYSE
+KFRC,Kforce Inc.,NYSE
+MYE,Myers Industries Inc,NYSE
+SBSI,Southside Bancshares Inc,NYSE
+SMP,Standard Motor Products Inc,NYSE
 JPM PRK,JPMorgan Chase DRC Rep 1 400 4 55 Non Cumul Pref Shs Series JJ,NYSE
-DFH,Dream Finders Homes Inc (Texas),NYSE
-CSR,Centerspace,NYSE
-KRO,Kronos Worldwide  Inc.,NYSE
-FPF,First Trust Intermediate Duration Preferred & Inc,NYSE
-COF PRI,Capital One Financial 40 DS Representing Perpetual Pref Shs Series I,NYSE
+LNN,Lindsay Corporation,NYSE
+EQBK,Equity Bancshares Inc,NYSE
+HRTG,Heritage Insurance Holdings Inc,NYSE
+AOD,abrdn Total Dynamic Dividend Mutual Fund,NYSE
+HIPO,Hippo Holdings Inc.,NYSE
 GS PRD,Goldman Sachs Group Depository Shares Repstg 1/1000th Floating Rate Non,NYSE
-TTI,TETRA Technologies  Inc.,NYSE
-OPY,Oppenheimer Holdings Inc.,NYSE
-CMP,Compass Minerals International  Inc.,NYSE
-SB,Safe Bulkers  Inc.,NYSE
-UVV,Universal Corporation,NYSE
-SBR,Sabine Royalty Units,NYSE
-MMI,Marcus and Millichap  Inc,NYSE
-PTA,Cohen & Steers Tax-Adv Pref Secs and Inc Fund,NYSE
-AORT,Artivion  Inc.,NYSE
+COF PRI,Capital One Financial 40 DS Representing Perpetual Pref Shs Series I,NYSE
+CPF,Central Pacific Financial Corp,NYSE
+ETW,Eaton Vance Tax Managed Global Buy Write Opportunities Closed Fund,NYSE
+FPF,First Trust Intermediate Duration Preferred & Inc,NYSE
 VLRS,Controladora Vuela Compania de Aviacion SAB de CV ADR,NYSE
-BBAI,BigBear.ai Holdings  Inc.,NYSE
-FTK,Flotek Industries Inc,NYSE
-GSBD,Goldman Sachs BDC  Inc.,NYSE
+LOMA,Loma Negra Compania Industrial Argentina SA ADR,NYSE
+CII,BlackRock Enhanced Large Cap Core Closed End Fund,NYSE
+CSR,Centerspace,NYSE
+TPB,Turning Point Brands  Inc.,NYSE
+PTA,Cohen & Steers Tax-Adv Pref Secs and Inc Fund,NYSE
 MS PRQ,Morgan Stanley Depositary Shares Each Repsng 1 1000th Share of 6 625 Non,NYSE
-BAC PRN,Bank of America 1000 Depositary Shares Representing Pref Series LL,NYSE
-BTX,BlackRock Technology and Private Equity Term Trust,NYSE
-BV,BrightView Holdings  Inc.,NYSE
-SXC,SunCoke Energy Inc,NYSE
-SID,Companhia Siderurgica Nacional SA ADR,NYSE
-PAR,PAR Technology Corporation,NYSE
-SKYH,Sky Harbour Group Corporation,NYSE
-PUMP,ProPetro Holding Corp.,NYSE
-RNP,Cohen & Steers REIT & Preferred & Income Fund Inc,NYSE
-ASA,ASA Gold And Precious Metals Limited,NYSE
-USB PRA,U S Bancorp 100 DS Rep Non Cumulative preference Series A,NYSE
-ANGX,Angel Studios  Inc.,NYSE
-PDX,PIMCO Dynamic Income Strategy Fund,NYSE
-FSSL,FS Specialty Lending Close End Fund,NYSE
-BBDC,Barings BDC Inc,NYSE
-BCX,BlackRock Resources And Commodities Strategy Trust,NYSE
-RERE,ATRenew Inc ADR,NYSE
-COUR,Coursera  Inc.,NYSE
-MS PRP,Morgan Stanley Dep Shs Repstg 1 1000 Sh Non-Cumulative Ser P Pref Shs Series P,NYSE
-ORC,Orchid Island Capital Inc,NYSE
-STK,Columbia Seligman Premium Technology Growth Fund,NYSE
-FET,Forum Energy Technologies Inc,NYSE
-BBN,BlackRock Taxable Municipal Bond Trust,NYSE
-WGO,Winnebago Industries  Inc.,NYSE
-NX,Quanex Building Products Corp,NYSE
+EMO,ClearBridge Energy Midstream Opportunity Closed End Fund,NYSE
+NMAX,Newsmax Inc.,NYSE
 CODI,Compass Diversified Holdings,NYSE
-BTZ,BlackRock Credit Allocation Income Trust,NYSE
-EVC,Entravision Communications Corp,NYSE
-MAX,MediaAlpha  Inc.,NYSE
+DFH,Dream Finders Homes Inc (Texas),NYSE
+BAC PRN,Bank of America 1000 Depositary Shares Representing Pref Series LL,NYSE
+TUYA,Tuya Inc. ADR,NYSE
+USB PRA,U S Bancorp 100 DS Rep Non Cumulative preference Series A,NYSE
+SBR,Sabine Royalty Units,NYSE
+DCH,Dauch Corp,NYSE
+AORT,Artivion  Inc.,NYSE
+MS PRP,Morgan Stanley Dep Shs Repstg 1 1000 Sh Non-Cumulative Ser P Pref Shs Series P,NYSE
+TDAY,USA TODAY Co Inc,NYSE
+TYG,Tortoise Energy Infrastructure Closed Fund,NYSE
+UA,Under Armour Inc Class C,NYSE
+OPY,Oppenheimer Holdings Inc.,NYSE
+DEC,Diversified Energy Co,NYSE
+BBN,BlackRock Taxable Municipal Bond Trust,NYSE
+FSSL,FS Specialty Lending Close End Fund,NYSE
+COUR,Coursera  Inc.,NYSE
 MS PRI,Morgan Stanley DS Representing 1 1000 Fixed Floating Non Cumulative Pref Shs,NYSE
-PLOW,Douglas Dynamics Inc,NYSE
-MYN,BlackRock MuniYield New York Quality Fund，Inc.,NYSE
-ABX,Abacus Global Management  Inc.,NYSE
-NABL,N-Able Inc,NYSE
-SYF PRA,Synchrony Finl 40 Dep Shs Representing Perp Prf Shs Series A,NYSE
-MTW,Manitowoc Company Inc,NYSE
-DUK PRA,Duke Energy 1000 Drc Representing Pref Shs Series A,NYSE
-KBDC,Kayne Anderson BDC Inc,NYSE
-PML,PIMCO Municipal Income Fund II,NYSE
-ESRT,Empire State Realty Trust  Inc.,NYSE
-MCS,Marcus Corp,NYSE
-YALA,Yalla Group Limited ADR,NYSE
-EIG,Employers Holdings  Inc.,NYSE
+RNP,Cohen & Steers REIT & Preferred & Income Fund Inc,NYSE
+BBDC,Barings BDC Inc,NYSE
+WGO,Winnebago Industries  Inc.,NYSE
+MMI,Marcus and Millichap  Inc,NYSE
+RERE,ATRenew Inc ADR,NYSE
+PDX,PIMCO Dynamic Income Strategy Fund,NYSE
+TTI,TETRA Technologies  Inc.,NYSE
+SKYH,Sky Harbour Group Corporation,NYSE
+PAR,PAR Technology Corporation,NYSE
+AMPX,Amprius Technologies Inc,NYSE
+GHM,Graham Corp,NYSE
+FTK,Flotek Industries Inc,NYSE
+BTZ,BlackRock Credit Allocation Income Trust,NYSE
+GSBD,Goldman Sachs BDC  Inc.,NYSE
+ORC,Orchid Island Capital Inc,NYSE
 MS PRE,Morgan Stanley Depositary Shares Representing 1/1000th Fixed/Floating Non,NYSE
-NXP,Nuveen Select Tax-Free Income Portfolio,NYSE
-GRNT,Granite Ridge Resources  Inc.,NYSE
-CVLG,Covenant Logistics Group Inc,NYSE
-AWF,AllianceBernstein Global High Income Closed Fund,NYSE
-FUBO,FuboTV Inc.,NYSE
-LXU,LSB Industries  Inc.,NYSE
-SMBK,SmartFinancial Inc,NYSE
-AZUL,Azul SA ADR,NYSE
-INR,Infinity Natural Resources Inc,NYSE
+SB,Safe Bulkers  Inc.,NYSE
+YALA,Yalla Group Limited ADR,NYSE
+IRS,IRSA Inversiones y Representaciones SA ADR,NYSE
+SYF PRA,Synchrony Finl 40 Dep Shs Representing Perp Prf Shs Series A,NYSE
+ESRT,Empire State Realty Trust  Inc.,NYSE
+PML,PIMCO Municipal Income Fund II,NYSE
+RGR,Sturm  Ruger & Company  Inc.,NYSE
+NABL,N-Able Inc,NYSE
+DUK PRA,Duke Energy 1000 Drc Representing Pref Shs Series A,NYSE
 ALL PRH,Allstate Depositary Shares Representing 1/1000th Shares Perpetual Preferred,NYSE
-ONT,Onterris  Inc.,NYSE
-AIO,Virtus Artificial Intelligence and Technology Opportunities Fund,NYSE
+EIG,Employers Holdings  Inc.,NYSE
+MYN,BlackRock MuniYield New York Quality Fund，Inc.,NYSE
+KRO,Kronos Worldwide  Inc.,NYSE
+PLOW,Douglas Dynamics Inc,NYSE
+AGBK,Agi Inc,NYSE
+AWF,AllianceBernstein Global High Income Closed Fund,NYSE
+NXP,Nuveen Select Tax-Free Income Portfolio,NYSE
+CMP,Compass Minerals International  Inc.,NYSE
+NX,Quanex Building Products Corp,NYSE
+UVV,Universal Corporation,NYSE
+SXC,SunCoke Energy Inc,NYSE
+BTX,BlackRock Technology and Private Equity Term Trust,NYSE
+MAX,MediaAlpha  Inc.,NYSE
+MCS,Marcus Corp,NYSE
+EVC,Entravision Communications Corp,NYSE
+MS PRK,Morgan Stanley DS Representing 1/1000 Non Cum Pref Shs Series K,NYSE
+MS PRF,Morgan Stanley DS Representing 1/1000th Non-Cumulative Pref Shs Series F,NYSE
+FET,Forum Energy Technologies Inc,NYSE
+BCX,BlackRock Resources And Commodities Strategy Trust,NYSE
+KBDC,Kayne Anderson BDC Inc,NYSE
+BH,Biglari Holdings Inc Class B,NYSE
+PUMP,ProPetro Holding Corp.,NYSE
 NRK,Nuveen New York AMT-Free Quality Municipal Inc Fd,NYSE
+INN,Summit Hotel Properties  Inc.,NYSE
+SMBK,SmartFinancial Inc,NYSE
+TBN,Tamboran Resources Corp,NYSE
 HTD,John Hancock Tax Advantaged Dividend Income Closed Fund,NYSE
 PCN,PIMCO Corporate & Income Strategy Fund,NYSE
-VRTS,Virtus Investment Partners  Inc.,NYSE
-VCX,Fundrise Innovation Fund  LLC,NYSE
-MS PRK,Morgan Stanley DS Representing 1/1000 Non Cum Pref Shs Series K,NYSE
 KODK,Eastman Kodak Co,NYSE
-MS PRF,Morgan Stanley DS Representing 1/1000th Non-Cumulative Pref Shs Series F,NYSE
-YSS,York Space Systems Inc,NYSE
+CVLG,Covenant Logistics Group Inc,NYSE
+ONT,Onterris  Inc.,NYSE
+MS PRA,Morgan Stanley Depository Shares Repstg 1/1000th Interest in Floating Rate Non,NYSE
+CTO,CTO Realty Growth  Inc.,NYSE
+BBAI,BigBear.ai Holdings  Inc.,NYSE
+MS PRO,Morgan Stanley Each DS Repstg 1 1000 Shs of 4 250  Non Cum Pref Shs Series O,NYSE
+BAC PRQ,Bank Amer DS Repstg 1 1000Th Non Cum Pref Shs Series QQ,NYSE
+STK,Columbia Seligman Premium Technology Growth Fund,NYSE
+COF PRJ,Capital One Finl 40 DS Representing 1 Perp Pfd Series J,NYSE
+ANGX,Angel Studios  Inc.,NYSE
+CAPL,CrossAmerica Partners Common Units,NYSE
+ASA,ASA Gold And Precious Metals Limited,NYSE
+BV,BrightView Holdings  Inc.,NYSE
 CYD,China Yuchai International Ltd,NYSE
-FMC,FMC Corp,NYSE
-RGR,Sturm  Ruger & Company  Inc.,NYSE
+MTW,Manitowoc Company Inc,NYSE
+AIO,Virtus Artificial Intelligence and Technology Opportunities Fund,NYSE
+BKSY,BlackSky Technology Inc.,NYSE
+PSTL,Postal Realty Trust  Inc.,NYSE
+T PRA,AT T Depositary Shares Reprs a 1 1 000th interest in a share of 5.000%,NYSE
+MTB PRJ,M And T Bk Dep Shs Repstg 1 400Th Int Perp Prf Shs Series J,NYSE
+WFC PRA,Wells Fargo And New 1000 DS Repstg Perp Pfd Ser Aa Class A,NYSE
 PEO,Adams Natural Resources Fund，Inc.,NYSE
-BH,Biglari Holdings Inc Class B,NYSE
-ASC,Ardmore Shipping Corp,NYSE
+NLY PRF,Annaly Capital Mgt 6.95% Fixed to Floating Rate Cum Redeemable Pref Shs Series F,NYSE
+WLKP,Westlake Chemical Partners Units,NYSE
+WFC PRD,Wells Fargo And Company Dep Shs Repstg 1 1000Th Int Perp Pfd Class A Ser Dd,NYSE
+GRNT,Granite Ridge Resources  Inc.,NYSE
+PXED,Phoenix Education Partners  Inc.,NYSE
+PHK,PIMCO High Income Fund,NYSE
+HTB,HomeTrust Bancshares Inc,NYSE
+CLDT,Chatham Lodging Trust,NYSE
 BUR,Burford Capital Ltd,NYSE
+MEGI,NYLIM CBRE Global Infrstrctr Megatrends Term Fd,NYSE
 THQ,abrdn Healthcare Opportunities Fund,NYSE
 PHR,Phreesia  Inc.,NYSE
-CTO,CTO Realty Growth  Inc.,NYSE
-INN,Summit Hotel Properties  Inc.,NYSE
-MS PRA,Morgan Stanley Depository Shares Repstg 1/1000th Interest in Floating Rate Non,NYSE
-EOI,Eaton Vance Enhanced Equity Income Closed Fund,NYSE
-GMRS,GMR Solutions Inc,NYSE
-MS PRO,Morgan Stanley Each DS Repstg 1 1000 Shs of 4 250  Non Cum Pref Shs Series O,NYSE
-COF PRJ,Capital One Finl 40 DS Representing 1 Perp Pfd Series J,NYSE
-ADIG,ADI Global Distribution Inc.,NYSE
-BAC PRQ,Bank Amer DS Repstg 1 1000Th Non Cum Pref Shs Series QQ,NYSE
-OI,O-I Glass  Inc.,NYSE
-CAPL,CrossAmerica Partners Common Units,NYSE
-YEXT,Yext  Inc.,NYSE
-WFC PRA,Wells Fargo And New 1000 DS Repstg Perp Pfd Ser Aa Class A,NYSE
-NPKI,NPK International Inc.,NYSE
-CLDT,Chatham Lodging Trust,NYSE
-MEGI,NYLIM CBRE Global Infrstrctr Megatrends Term Fd,NYSE
-HSHP,Himalaya Shipping Ltd,NYSE
-PHK,PIMCO High Income Fund,NYSE
-PSTL,Postal Realty Trust  Inc.,NYSE
-HTB,HomeTrust Bancshares Inc,NYSE
-WLKP,Westlake Chemical Partners Units,NYSE
-MTB PRJ,M And T Bk Dep Shs Repstg 1 400Th Int Perp Prf Shs Series J,NYSE
-T PRA,AT T Depositary Shares Reprs a 1 1 000th interest in a share of 5.000%,NYSE
-BTO,John Hancock Financial Opportunities Fund,NYSE
-TXO,TXO Partners Units,NYSE
-WFC PRD,Wells Fargo And Company Dep Shs Repstg 1 1000Th Int Perp Pfd Class A Ser Dd,NYSE
-DQ,Daqo New Energy Corp ADR,NYSE
-MUX,McEwen Inc,NYSE
-NLY PRF,Annaly Capital Mgt 6.95% Fixed to Floating Rate Cum Redeemable Pref Shs Series F,NYSE
-JBGS,JBG SMITH Properties,NYSE
-FFC,Flaherty Crumrine Preferred and Income Securities Mutual Fund  Incorporated,NYSE
-BCSF,Bain Capital Specialty Finance Inc,NYSE
-XIFR,XPLR Infrastructure LP,NYSE
-SMWB,Similarweb Ltd.,NYSE
-OGG,Osisko Gold Group Inc,NYSE
 C PRR,Citigroup Dep Shs Repstg 1 1000 Int Sh Non Cum Pfd Ser II,NYSE
-NVRI,Enviri Corp (Delaware),NYSE
-RMT,Royce Micro Cap Closed Fund,NYSE
-BFS,Saul Centers Inc,NYSE
-PXED,Phoenix Education Partners  Inc.,NYSE
-MTUS,Metallus Inc,NYSE
-BAC PRK,Bank of America DS Rep 1/1000th 5.875% Non Cum PRF Series HH,NYSE
-AESI,Atlas Energy Solutions Inc.,NYSE
-BUI,BlackRock Utilities Infrastructure & Power Oppty,NYSE
-WHK,Whitehawk Minerals Corp,NYSE
-SAFE,Safehold Inc,NYSE
-USB PRH,US Depository Shares Repstg 1/1000th Non Cum Perp Pref Shs Series B,NYSE
+YEXT,Yext  Inc.,NYSE
+JBGS,JBG SMITH Properties,NYSE
+BTO,John Hancock Financial Opportunities Fund,NYSE
+ASC,Ardmore Shipping Corp,NYSE
+EOI,Eaton Vance Enhanced Equity Income Closed Fund,NYSE
+SMWB,Similarweb Ltd.,NYSE
+INR,Infinity Natural Resources Inc,NYSE
 MKC V,Mccormick & Co Voting Ord Shs,NYSE
-VPG,Vishay Precision Group  Inc.,NYSE
-JMIA,Jumia Technologies AG ADR,NYSE
-BW,Babcock & Wilcox Enterprises  Inc.,NYSE
-NRGV,Energy Vault Holdings  Inc.,NYSE
-FINV,FinVolution Group ADR,NYSE
-CNNE,Cannae Holdings Inc,NYSE
-BWMX,Betterware de Mexico S.A.P.I. de C.V.,NYSE
+BAC PRK,Bank of America DS Rep 1/1000th 5.875% Non Cum PRF Series HH,NYSE
+HSHP,Himalaya Shipping Ltd,NYSE
+FFC,Flaherty Crumrine Preferred and Income Securities Mutual Fund  Incorporated,NYSE
+NPKI,NPK International Inc.,NYSE
+TXO,TXO Partners Units,NYSE
+ADIG,ADI Global Distribution Inc.,NYSE
+SID,Companhia Siderurgica Nacional SA ADR,NYSE
+GMRS,GMR Solutions Inc,NYSE
+BCSF,Bain Capital Specialty Finance Inc,NYSE
+NVRI,Enviri Corp (Delaware),NYSE
+BFS,Saul Centers Inc,NYSE
 JQC,Nuveen Credit Strategies Income Closed Fund,NYSE
 MET PRF,Metlife 1000 DS Rep Prf Series F,NYSE
-NGVC,Natural Grocers by Vitamin Cottage Inc,NYSE
-CARS,Cars.com Inc,NYSE
-TCBX,Third Coast Bancshares Inc,NYSE
-ASGI,abrdn Global Infrastructure Income Fund,NYSE
-PFLT,PennantPark Floating Rate Capital Ltd,NYSE
-GDOT,Green Dot Corporation,NYSE
-BAC PRO,Bank of America Depositary shares Representing 1 1000 Non Cumulative Pref Shs,NYSE
-MATV,Mativ Holdings  Inc.,NYSE
-VTS,Vitesse Energy Inc,NYSE
+USB PRH,US Depository Shares Repstg 1/1000th Non Cum Perp Pref Shs Series B,NYSE
+BUI,BlackRock Utilities Infrastructure & Power Oppty,NYSE
+VRTS,Virtus Investment Partners  Inc.,NYSE
+CNNE,Cannae Holdings Inc,NYSE
 PMT,PennyMac Mortgage Investment Trust,NYSE
-NIE,Virtus Equity And Convertible Income Fund,NYSE
+OI,O-I Glass  Inc.,NYSE
+SAFE,Safehold Inc,NYSE
 MET PRE,Metlife DS 1 1000 representing Pref Shs Series E,NYSE
+LXU,LSB Industries  Inc.,NYSE
+BAC PRO,Bank of America Depositary shares Representing 1 1000 Non Cumulative Pref Shs,NYSE
+MTUS,Metallus Inc,NYSE
+BWMX,Betterware de Mexico S.A.P.I. de C.V.,NYSE
+WHK,Whitehawk Minerals Corp,NYSE
+RMT,Royce Micro Cap Closed Fund,NYSE
+AESI,Atlas Energy Solutions Inc.,NYSE
+XIFR,XPLR Infrastructure LP,NYSE
+AZUL,Azul SA ADR,NYSE
+FMC,FMC Corp,NYSE
+FUBO,FuboTV Inc.,NYSE
+DQ,Daqo New Energy Corp ADR,NYSE
+VPG,Vishay Precision Group  Inc.,NYSE
 MG,Mistras Group Inc,NYSE
-VTEX,VTEX,NYSE
+CARS,Cars.com Inc,NYSE
 RA,Brookfield Real Assets Income Closed Fund,NYSE
-BIT,BlackRock Multi-Sector Income Trust,NYSE
-SCHW PRD,Charles Schwab DS Representing 1 40 interest 5.95 Non Cum Perpetual Pref Shs,NYSE
-NKX,Nuveen California AMT-Free Quality Municipal In Fd,NYSE
+GDOT,Green Dot Corporation,NYSE
+NGVC,Natural Grocers by Vitamin Cottage Inc,NYSE
+TCBX,Third Coast Bancshares Inc,NYSE
 DLY,DoubleLine Yield Opportunities Fund,NYSE
-AHRT,AH Realty Trust  Inc,NYSE
-VEL,Velocity Financial Inc,NYSE
-LU,Lufax Holding Ltd ADR,NYSE
-BOE,BlackRock Enhanced Global Dividend Closed End Fund,NYSE
-SMC,Summit Midstream Corp,NYSE
-BME,BlackRock Health Sciences Trust,NYSE
-GPRK,GeoPark Ltd,NYSE
-PAXS,PIMCO Access Income Fund,NYSE
-JPM PRJ,JP Morgan Chase DS Representing 1 400 Non Cumulaive Series GG Pref Shs,NYSE
+NKX,Nuveen California AMT-Free Quality Municipal In Fd,NYSE
+BIT,BlackRock Multi-Sector Income Trust,NYSE
 EVAC,EQV Ventures Acquisition Corp. II,NYSE
-PFN,Pimco Income Strategy II Closed Fund,NYSE
-LAR,Lithium Argentina AG,NYSE
 ALL PRJ,Allstate Dep Shs Repstg 1 1000Th Non Cum Perp Pfd Series J,NYSE
 BCSS U,Bain Capital GSS Investment Units,NYSE
-VMO,Invesco Municipal Opportunity Trust,NYSE
+FINV,FinVolution Group ADR,NYSE
+SCHW PRD,Charles Schwab DS Representing 1 40 interest 5.95 Non Cum Perpetual Pref Shs,NYSE
+VTS,Vitesse Energy Inc,NYSE
+JPM PRJ,JP Morgan Chase DS Representing 1 400 Non Cumulaive Series GG Pref Shs,NYSE
+ABX,Abacus Global Management  Inc.,NYSE
+VEL,Velocity Financial Inc,NYSE
+BCSS,Bain Capital GSS Investment Corp,NYSE
+ASGI,abrdn Global Infrastructure Income Fund,NYSE
+OGG,Osisko Gold Group Inc,NYSE
+PFLT,PennantPark Floating Rate Capital Ltd,NYSE
+SMC,Summit Midstream Corp,NYSE
+KEY PRL,KeyCorp Depositary Shares Reprstg A 1 40th interest Fixed Rate Perpetual Non,NYSE
+AHRT,AH Realty Trust  Inc,NYSE
 WFC PRC,Wells Fargo 1000 Depositary Shares representing Non-Cumulative Perpetual Class,NYSE
 BHK,BlackRock Core Bond Closed Fund,NYSE
-BCSS,Bain Capital GSS Investment Corp,NYSE
-DNA,Ginkgo Bioworks Holdings  Inc.,NYSE
+PAXS,PIMCO Access Income Fund,NYSE
+IVR,Invesco Mortgage Capital Inc,NYSE
+PFN,Pimco Income Strategy II Closed Fund,NYSE
+NIE,Virtus Equity And Convertible Income Fund,NYSE
+MFA,MFA Financial  Inc.,NYSE
 WDI,Western Asset Diversified Income Fund,NYSE
 TFC PRR,Truist Financial DS Rep 1 1000th Non Cum Perp Pfd Series R,NYSE
+MATV,Mativ Holdings  Inc.,NYSE
 MUJ,BlackRock MuniHoldings New Jersey Quality Fd，Inc.,NYSE
-KEY PRL,KeyCorp Depositary Shares Reprstg A 1 40th interest Fixed Rate Perpetual Non,NYSE
-KOP,Koppers Holdings Inc,NYSE
 PDT,John Hancock Premium Dividend Fund,NYSE
-GOTU,Gaotu Techedu Inc. ADR,NYSE
-NCDL,Nuveen Churchill Direct Lending Corp,NYSE
-EVEX,Eve Holding  Inc.,NYSE
-EGY,VAALCO Energy Inc,NYSE
-TE,T1 Energy Inc.,NYSE
-RVI,Robinhood Ventures Fund I,NYSE
-IGR,CBRE Global Real Estate Income Closed End Fund,NYSE
-LAC,Lithium Americas Corp.,NYSE
-BALY,Bally's Corporation,NYSE
-WFC PRY,Wells Fargo DS Repstg 1000 Int Non Cumulative Perp Series Y Pref shs Class A,NYSE
-MFA,MFA Financial  Inc.,NYSE
-FOUR PRA,Shift4 Pmts Mandatory Pfd Stk Conv Prf Shs Ser A,NYSE
-MSIF,MSC Income Fund Inc,NYSE
-GTN,Gray Media Inc,NYSE
-RNR PRF,Renaissancere Holdings Depositary Shares Rep 1/1000 Int Pref Shs Series F,NYSE
-EROK,EagleRock Land LLC,NYSE
-HQL,abrdn Life Sciences Investors,NYSE
-CBAN,Colony Bankcorp  Inc.,NYSE
-EVH,Evolent Health  Inc.,NYSE
-DSU,BlackRock Debt Strategies Fund，Inc.,NYSE
-CIM,Chimera Investment Corporation,NYSE
-JXN PRA,Jackson Financial Depositary Shr each representg a 1 1000th int shr Fxd Rt Rst,NYSE
-IVR,Invesco Mortgage Capital Inc,NYSE
+BME,BlackRock Health Sciences Trust,NYSE
+MUX,McEwen Inc,NYSE
+GPRK,GeoPark Ltd,NYSE
+BOE,BlackRock Enhanced Global Dividend Closed End Fund,NYSE
+VMO,Invesco Municipal Opportunity Trust,NYSE
 AII,American Integrity Insurance Group Inc,NYSE
-MLR,Miller Industries Inc,NYSE
-UHT,Universal Health Realty Income Trust,NYSE
-IIIN,Insteel Industries Inc,NYSE
-ACP,abrdn Income Credit Strategies Mutual Fund,NYSE
-LDP,Cohen & Steers Ltd Dur Pref and Income Fund Inc,NYSE
+RNR PRF,Renaissancere Holdings Depositary Shares Rep 1/1000 Int Pref Shs Series F,NYSE
+NCDL,Nuveen Churchill Direct Lending Corp,NYSE
+KOP,Koppers Holdings Inc,NYSE
+DSU,BlackRock Debt Strategies Fund，Inc.,NYSE
+JXN PRA,Jackson Financial Depositary Shr each representg a 1 1000th int shr Fxd Rt Rst,NYSE
+WFC PRY,Wells Fargo DS Repstg 1000 Int Non Cumulative Perp Series Y Pref shs Class A,NYSE
 EQH PRA,Equitable Hldngs 1000 DRC Representing Pref Shs Series A,NYSE
-EBF,Ennis Inc,NYSE
-PKE,Park Aerospace Corp,NYSE
-NDMO,Nuveen Dynamic Municipal Opportunities Fund,NYSE
-EMD,Western Asset Emerging Markets Debt Fund,NYSE
-AEXA,American Exceptionalism Acquisition Corp A,NYSE
-NPB,Northpointe Bancshares Inc,NYSE
-GS PRA,Goldman Sachs Depository Shares Repstg 1/1000 Floating Rate Non Cumulative,NYSE
-THW,abrdn World Healthcare Fund,NYSE
-LNC PRD,Lincoln Natl Depositary Shs Representing 1/1000Th Class D Non Cumulative Pref,NYSE
-BAC PRP,Bank of America 1000 DS Representing Non-Cumulative Pref Shs Series PP,NYSE
-ETJ,Eaton Vance Risk Managed Diversified Equity Income Closed Fund,NYSE
-SUPV,Grupo Supervielle S.A. ADR,NYSE
-WTI,W&T Offshore  Inc.,NYSE
-BANC PRF,Banc of California Depositary Shs Each Repsntg 1 40th Interest 7 75 Non,NYSE
-BDN,Brandywine Realty Trust,NYSE
-IIM,Invesco Value Municipal Income Closed Fund,NYSE
-MTB PRL,M&T BK Depositary Shs Repstg 1 400th Perp Series L Prf Shs,NYSE
-OIS,Oil States International  Inc.,NYSE
-BK PR K,Bank New York Mellon Depositary Shs Repstg 1 4000Th Prf Shs Ser K,NYSE
-IGD,Voya Global Equity Dividend & Premium Opportunity Closed Fund,NYSE
-MMU,Western Asset Managed Municipals Fund,NYSE
-MFM,Aberdeen Municipal Income Fund,NYSE
-ALL PRB,Allstate 5.100% Fixed-To-Floating Rate Subordinated Debenture Exp 2053,NYSE
-MOV,Movado Group Inc,NYSE
-DPG,Duff & Phelps Utility and Infrastructure Fund Inc,NYSE
-OPFI,OppFi Inc,NYSE
-KEY PRI,Keycorp DS Representing 1 40 Non Cumulative Pref Shs Series E,NYSE
-FVR,FrontView REIT  Inc.,NYSE
-NWAX,New America Acquisition I Corp.,NYSE
-SYF PRB,Synchrony Finl Depositary Shs Each Rep 1 40Th Int In A Sh Of Fxd Rate Non Cum,NYSE
-BGB,Blackstone Strategic Credit 2027 Term Fund,NYSE
-OOMA,Ooma  Inc.,NYSE
-NMCO,Nuveen Municipal Credit Opportunities Fund,NYSE
-VKQ,Invesco Municipal Trust,NYSE
-IFN,Aberdeen India Fund,NYSE
-BXC,BlueLinx Holdings Inc.,NYSE
-JKS,Jinko Holdings Limited ADR,NYSE
-HUYA,HUYA Inc ADR,NYSE
-HY,Hyster-Yale Inc,NYSE
-ASPN,Aspen Aerogels  Inc.,NYSE
-BTGO,BitGo Holdings Inc,NYSE
-VGM,Invesco Trust For Inv Grade Munis,NYSE
-AAC,Ares Acquisition Corporation III,NYSE
-BGY,BlackRock Enhanced International Dividend Closed End Fund,NYSE
-TRTX,TPG RE Finance Trust Inc,NYSE
-ACCO,ACCO Brands Corp,NYSE
-ATH PRE,Athene Holding Ltd DRC,NYSE
-WIW,Western Asset Inflation Linked Opportunities Income Closed End Fund,NYSE
-EVAC U,EQV Ventures Acquisition II Units,NYSE
-MMT,Aberdeen Multimarket Income Fund,NYSE
-ETO,Eaton Vance Tax Advantaged Global Dividend Opportunities Closed Fund,NYSE
-VHI,Valhi Inc,NYSE
-KRSP,Rice Acquisition Corp 3,NYSE
-SD,SandRidge Energy Inc,NYSE
-BNY PRK,Bank New York Mellon Depositary Shs Repstg 1 4000Th Prf Shs Ser K,NYSE
-HOV,Hovnanian Enterprises  Inc.,NYSE
-GNE,Genie Energy Ltd,NYSE
-HPP,Hudson Pacific Properties  Inc.,NYSE
-MUA,BlackRock MuniAssets Fund，Inc.,NYSE
-FLG PRA,Flagstar Bank National Association DS Representing 1 40 Noncumulative Perp Pref,NYSE
-VCV,Invesco California Value Muni Inc Tr,NYSE
-RF PRC,Regions Financial DS Representing 1/40th 5.7% Fixed to Floating Rate Non Cum,NYSE
-GUT,Gabelli Utility Trust,NYSE
-IQI,Invesco Quality Municipal Income Closed Fund,NYSE
-AVK,Advent Convertible and Income Fund,NYSE
-WNC,Wabash National Corporation,NYSE
-SDHC,Smith Douglas Homes Corp,NYSE
-FTHY,First Trust High Yield Opportunities 2027 Term Closed End Fd,NYSE
-MET PRA,MetLife Floating Rate Non Cumulative Pref Shs Series A,NYSE
-RITM PRD,Rithm Capital 7 00 Fixed Rate Reset Cumulative Redeemable Pref Shs Series D,NYSE
-SCE PRM,SCE Trust VII 7 50 Pref Shs,NYSE
-JBI,Janus International Group  Inc.,NYSE
-TWN,Taiwan Fund Inc.,NYSE
-CMDB,Costamare Bulkers Holdings Ltd,NYSE
-FBRT,Franklin Bsp Realty Trust  Inc.,NYSE
-OLP,One Liberty Properties Inc,NYSE
-TRC,Tejon Ranch Co,NYSE
-LXFR,Luxfer Holdings PLC,NYSE
-CTEV,Claritev Corp,NYSE
-NMAI,Nuveen Multi-Asset Income Fund,NYSE
-CAL,Caleres Inc,NYSE
-FITB PRI,Fifth Third Bancorp Depositary Shares Representing 1/1000th Perp Pref Shs,NYSE
-NEE PRN,NextEra Energy Capital Holdings Junior Subordinated  Debentures Series N Exp 1,NYSE
-GUG,Guggenheim Active Allocation CEF,NYSE
-DIN,Dine Brands Global  Inc.,NYSE
-TDS PRV,Telephone And Data Sys Dep Shs Repstg 1 1000Th Perp Pref Shs Series VV,NYSE
-MAGN,Magnera Corporation,NYSE
-BAC PRS,Bank Amer Dep Shs Repstg 1 1000 Interest Share of 4 750 Non Cum Prf Shs Series,NYSE
-PCQ,PIMCO California Municipal Income Fund,NYSE
-ZIP,Ziprecruiter Inc,NYSE
-CWH,Camping World Holdings Inc,NYSE
-CSV,Carriage Services Inc,NYSE
-BLW,BlackRock Limited Duration Income Trust,NYSE
-NOAH,Noah Holdings Limited ADR,NYSE
-USB PRP,US DS Representing 1/1000 Perp Pref Shs Series K,NYSE
-ETB,Eaton Vance Tax Managed Buy Write Income Closed Fund,NYSE
-ETD,Ethan Allen Interiors Inc.,NYSE
-IPI,Intrepid Potash Inc,NYSE
-WLYB,John Wiley & Sons  Inc. Class B,NYSE
-MEI,Methode Electronics  Inc.,NYSE
+LDP,Cohen & Steers Ltd Dur Pref and Income Fund Inc,NYSE
+CIM,Chimera Investment Corporation,NYSE
+CBAN,Colony Bankcorp  Inc.,NYSE
+IGR,CBRE Global Real Estate Income Closed End Fund,NYSE
+EROK,EagleRock Land LLC,NYSE
+BW,Babcock & Wilcox Enterprises  Inc.,NYSE
+NRGV,Energy Vault Holdings  Inc.,NYSE
+VCX,Fundrise Innovation Fund  LLC,NYSE
+RVI,Robinhood Ventures Fund I,NYSE
+GOTU,Gaotu Techedu Inc. ADR,NYSE
 LUCK,Lucky Strike Entertainment Corp,NYSE
-UAMY,United States Antimony Corp,NYSE
-BNED,Barnes & Noble Education Inc,NYSE
-VVR,Invesco Senior Income Trust,NYSE
-BGR,BlackRock Energy and Resources Closed Fund,NYSE
-GHY,PGIM Global High Yield Fund，Inc,NYSE
-AVBC,Avidia Bancorp Inc,NYSE
-FFA,First Trust Enhanced Equity Income Closed Fund,NYSE
-HKD,AMTD Digital Inc ADR,NYSE
-SI,Shoulder Innovations  Inc.,NYSE
-LAW,CS Disco  Inc.,NYSE
-SGU,Star Group Units,NYSE
-NLY PRG,Annaly Capital Management Pref Shs Series G,NYSE
-ASIX,AdvanSix Inc.,NYSE
-CHCT,Community Healthcare Trust Inc,NYSE
-OXM,Oxford Industries Inc,NYSE
-HBB,Hamilton Beach Brands Holding Company,NYSE
-TROX,Tronox Holdings PLC,NYSE
-CLB,Core Laboratories Inc.,NYSE
-FCBM,First Carolina Financial Services Inc,NYSE
-NBB,Nuveen Taxable Municipal Income Fund,NYSE
-CINT,CI&T Inc.,NYSE
-TCI,Transcontinental Realty Investors Inc,NYSE
-JRI,Nuveen Real Asset Income and Growth Fund,NYSE
-TFC PRO,Truist Financial 1000 Depositary Shares Representing Perp Pref Shs Series O,NYSE
+GS PRA,Goldman Sachs Depository Shares Repstg 1/1000 Floating Rate Non Cumulative,NYSE
+VTEX,VTEX,NYSE
+MSIF,MSC Income Fund Inc,NYSE
+MLR,Miller Industries Inc,NYSE
+NDMO,Nuveen Dynamic Municipal Opportunities Fund,NYSE
+AEXA,American Exceptionalism Acquisition Corp A,NYSE
+UHT,Universal Health Realty Income Trust,NYSE
+ACP,abrdn Income Credit Strategies Mutual Fund,NYSE
+BAC PRP,Bank of America 1000 DS Representing Non-Cumulative Pref Shs Series PP,NYSE
+FOUR PRA,Shift4 Pmts Mandatory Pfd Stk Conv Prf Shs Ser A,NYSE
+LU,Lufax Holding Ltd ADR,NYSE
 OFRM,Once Upon A Farm PBC,NYSE
-MVF,BlackRock MuniVest Fund，Inc.,NYSE
-CLBR,Colombier Acquisition Corp III,NYSE
-KIO,KKR Income Opportunities Fund,NYSE
-BRSP,BrightSpire Capital  Inc.,NYSE
-NPFD,Nuveen Variable Rate Preferred Income Closed End Fund,NYSE
-FITB PRM,Fifth Third Bancorp Depositary Shares Representing a 1 40th Ownership Interest,NYSE
-NXRT,NexPoint Residential Trust Inc,NYSE
-AAC U,Ares Acquisition III Units,NYSE
-BH A,Biglari Holdings Inc Class A,NYSE
+BK PR K,Bank New York Mellon Depositary Shs Repstg 1 4000Th Prf Shs Ser K,NYSE
+BANC PRF,Banc of California Depositary Shs Each Repsntg 1 40th Interest 7 75 Non,NYSE
+EMD,Western Asset Emerging Markets Debt Fund,NYSE
+GTN,Gray Media Inc,NYSE
+MTB PRL,M&T BK Depositary Shs Repstg 1 400th Perp Series L Prf Shs,NYSE
+KEY PRI,Keycorp DS Representing 1 40 Non Cumulative Pref Shs Series E,NYSE
+ALL PRB,Allstate 5.100% Fixed-To-Floating Rate Subordinated Debenture Exp 2053,NYSE
+LNC PRD,Lincoln Natl Depositary Shs Representing 1/1000Th Class D Non Cumulative Pref,NYSE
+EBF,Ennis Inc,NYSE
+NPB,Northpointe Bancshares Inc,NYSE
+EGY,VAALCO Energy Inc,NYSE
+NWAX,New America Acquisition I Corp.,NYSE
+LAR,Lithium Argentina AG,NYSE
+ACCO,ACCO Brands Corp,NYSE
+IIIN,Insteel Industries Inc,NYSE
+SYF PRB,Synchrony Finl Depositary Shs Each Rep 1 40Th Int In A Sh Of Fxd Rate Non Cum,NYSE
+YSS,York Space Systems Inc,NYSE
+MFM,Aberdeen Municipal Income Fund,NYSE
+PKE,Park Aerospace Corp,NYSE
+BALY,Bally's Corporation,NYSE
+IIM,Invesco Value Municipal Income Closed Fund,NYSE
+AAC,Ares Acquisition Corporation III,NYSE
+BDN,Brandywine Realty Trust,NYSE
+ETJ,Eaton Vance Risk Managed Diversified Equity Income Closed Fund,NYSE
+ATH PRE,Athene Holding Ltd DRC,NYSE
+EVAC U,EQV Ventures Acquisition II Units,NYSE
+MMU,Western Asset Managed Municipals Fund,NYSE
+BGB,Blackstone Strategic Credit 2027 Term Fund,NYSE
+NMCO,Nuveen Municipal Credit Opportunities Fund,NYSE
+IFN,Aberdeen India Fund,NYSE
+TRTX,TPG RE Finance Trust Inc,NYSE
+DPG,Duff & Phelps Utility and Infrastructure Fund Inc,NYSE
+FVR,FrontView REIT  Inc.,NYSE
+BNY PRK,Bank New York Mellon Depositary Shs Repstg 1 4000Th Prf Shs Ser K,NYSE
+LAC,Lithium Americas Corp.,NYSE
+WIW,Western Asset Inflation Linked Opportunities Income Closed End Fund,NYSE
+THW,abrdn World Healthcare Fund,NYSE
+GNE,Genie Energy Ltd,NYSE
+KRSP,Rice Acquisition Corp 3,NYSE
+IGD,Voya Global Equity Dividend & Premium Opportunity Closed Fund,NYSE
+MMT,Aberdeen Multimarket Income Fund,NYSE
+ZIP,Ziprecruiter Inc,NYSE
+OPFI,OppFi Inc,NYSE
+MOV,Movado Group Inc,NYSE
+HQL,abrdn Life Sciences Investors,NYSE
+FLG PRA,Flagstar Bank National Association DS Representing 1 40 Noncumulative Perp Pref,NYSE
+DNA,Ginkgo Bioworks Holdings  Inc.,NYSE
+VGM,Invesco Trust For Inv Grade Munis,NYSE
+MUA,BlackRock MuniAssets Fund，Inc.,NYSE
+OOMA,Ooma  Inc.,NYSE
+SCE PRM,SCE Trust VII 7 50 Pref Shs,NYSE
+RF PRC,Regions Financial DS Representing 1/40th 5.7% Fixed to Floating Rate Non Cum,NYSE
+FTHY,First Trust High Yield Opportunities 2027 Term Closed End Fd,NYSE
+VCV,Invesco California Value Muni Inc Tr,NYSE
+VKQ,Invesco Municipal Trust,NYSE
+MAGN,Magnera Corporation,NYSE
+CSV,Carriage Services Inc,NYSE
+GUT,Gabelli Utility Trust,NYSE
+FBRT,Franklin Bsp Realty Trust  Inc.,NYSE
+HOV,Hovnanian Enterprises  Inc.,NYSE
+WTI,W&T Offshore  Inc.,NYSE
+FITB PRI,Fifth Third Bancorp Depositary Shares Representing 1/1000th Perp Pref Shs,NYSE
+RITM PRD,Rithm Capital 7 00 Fixed Rate Reset Cumulative Redeemable Pref Shs Series D,NYSE
+OLP,One Liberty Properties Inc,NYSE
+MET PRA,MetLife Floating Rate Non Cumulative Pref Shs Series A,NYSE
+WLYB,John Wiley & Sons  Inc. Class B,NYSE
+GUG,Guggenheim Active Allocation CEF,NYSE
+TRC,Tejon Ranch Co,NYSE
+NEE PRN,NextEra Energy Capital Holdings Junior Subordinated  Debentures Series N Exp 1,NYSE
+TDS PRV,Telephone And Data Sys Dep Shs Repstg 1 1000Th Perp Pref Shs Series VV,NYSE
+ETO,Eaton Vance Tax Advantaged Global Dividend Opportunities Closed Fund,NYSE
+BGY,BlackRock Enhanced International Dividend Closed End Fund,NYSE
+IQI,Invesco Quality Municipal Income Closed Fund,NYSE
+BAC PRS,Bank Amer Dep Shs Repstg 1 1000 Interest Share of 4 750 Non Cum Prf Shs Series,NYSE
+HUYA,HUYA Inc ADR,NYSE
+CWH,Camping World Holdings Inc,NYSE
+CMDB,Costamare Bulkers Holdings Ltd,NYSE
+OIS,Oil States International  Inc.,NYSE
+DIN,Dine Brands Global  Inc.,NYSE
+PCQ,PIMCO California Municipal Income Fund,NYSE
+BXC,BlueLinx Holdings Inc.,NYSE
+SGU,Star Group Units,NYSE
+USB PRP,US DS Representing 1/1000 Perp Pref Shs Series K,NYSE
+SD,SandRidge Energy Inc,NYSE
+BLW,BlackRock Limited Duration Income Trust,NYSE
+XTND,Xtend AI Robotics  Inc,NYSE
+VVR,Invesco Senior Income Trust,NYSE
+AVK,Advent Convertible and Income Fund,NYSE
+JBI,Janus International Group  Inc.,NYSE
+VHI,Valhi Inc,NYSE
+SDHC,Smith Douglas Homes Corp,NYSE
+NLY PRG,Annaly Capital Management Pref Shs Series G,NYSE
+BNED,Barnes & Noble Education Inc,NYSE
+SI,Shoulder Innovations  Inc.,NYSE
+GHY,PGIM Global High Yield Fund，Inc,NYSE
+NOAH,Noah Holdings Limited ADR,NYSE
 BOC,Boston Omaha Corp,NYSE
-FINS,Angel Oak Financial Strategies Income Term Trust,NYSE
-CFG PRH,Citizens Finl Group Dep Shs Repstg 1 40Th Perp Pfd Series H,NYSE
-QUAD,Quad/Graphics Inc,NYSE
-SOR,Source Capital Beneficial Interest,NYSE
-EQV.U,EQV Ventures Acquisition Units,NYSE
-CFG PRI,Citizens Finl Group Dep Shs Repstg 1 40Th Perp Pfd Ser I Depositary Share,NYSE
-GCO,Genesco Inc,NYSE
-DFP,Flaherty & Crumrine Dynamic Pfd and Inc Fd,NYSE
-DDL,Dingdong (Cayman) Ltd ADR,NYSE
-NGS,Natural Gas Services Group  Inc.,NYSE
-MNTN,MNTN  Inc.,NYSE
-EVN,Eaton Vance Municipal Income Trust,NYSE
-LZM,Lifezone Metals Ltd,NYSE
-ISD,PGIM High Yield Bond Fund，Inc,NYSE
-TBI,TrueBlue Inc,NYSE
-STT PRG,State Street DS Representing 1/4000th Perpetual Non Cumulative Pref Shs Series G,NYSE
+AVBC,Avidia Bancorp Inc,NYSE
+CAL,Caleres Inc,NYSE
+HPP,Hudson Pacific Properties  Inc.,NYSE
+WNC,Wabash National Corporation,NYSE
+FFA,First Trust Enhanced Equity Income Closed Fund,NYSE
+EVEX,Eve Holding  Inc.,NYSE
+BTGO,BitGo Holdings Inc,NYSE
+ETB,Eaton Vance Tax Managed Buy Write Income Closed Fund,NYSE
+NMAI,Nuveen Multi-Asset Income Fund,NYSE
+SUPV,Grupo Supervielle S.A. ADR,NYSE
+EVH,Evolent Health  Inc.,NYSE
+CHCT,Community Healthcare Trust Inc,NYSE
+NBB,Nuveen Taxable Municipal Income Fund,NYSE
+BGR,BlackRock Energy and Resources Closed Fund,NYSE
+MVF,BlackRock MuniVest Fund，Inc.,NYSE
+FITB PRM,Fifth Third Bancorp Depositary Shares Representing a 1 40th Ownership Interest,NYSE
+CLBR,Colombier Acquisition Corp III,NYSE
+FCBM,First Carolina Financial Services Inc,NYSE
+AAC U,Ares Acquisition III Units,NYSE
+BRSP,BrightSpire Capital  Inc.,NYSE
+TFC PRO,Truist Financial 1000 Depositary Shares Representing Perp Pref Shs Series O,NYSE
+BH A,Biglari Holdings Inc Class A,NYSE
+KIO,KKR Income Opportunities Fund,NYSE
+IPI,Intrepid Potash Inc,NYSE
+NPFD,Nuveen Variable Rate Preferred Income Closed End Fund,NYSE
 FPI,Farmland Partners Inc,NYSE
-COF PRL,Capital One FINL DRC Rep 1 40TH INT Pref Shs Series L,NYSE
-MZYX,Mozayyx Acquisition Corp,NYSE
-MTB PRK,M T Bk Dep Shs Repstg 1 400Th Int Perp Non Cum Pfd Ser K,NYSE
-SPIR,Spire Global  Inc.,NYSE
+TCI,Transcontinental Realty Investors Inc,NYSE
+HBB,Hamilton Beach Brands Holding Company,NYSE
+CFG PRI,Citizens Finl Group Dep Shs Repstg 1 40Th Perp Pfd Ser I Depositary Share,NYSE
+LAW,CS Disco  Inc.,NYSE
+EQV.U,EQV Ventures Acquisition Units,NYSE
+FINS,Angel Oak Financial Strategies Income Term Trust,NYSE
 QXO PRB,Qxo Depositary Shares Repstg 1 20Th Int Conv Pfd Ser B,NYSE
-CVEO,Civeo Corp,NYSE
-SPCE,Virgin Galactic Holdings Inc,NYSE
-RYAM,Rayonier Advanced Materials Inc.,NYSE
-MCI,Barings Corporate Investors,NYSE
-GOOS,Canada Goose Holdings Inc.,NYSE
+JRI,Nuveen Real Asset Income and Growth Fund,NYSE
+ETD,Ethan Allen Interiors Inc.,NYSE
+OXM,Oxford Industries Inc,NYSE
+CFG PRH,Citizens Finl Group Dep Shs Repstg 1 40Th Perp Pfd Series H,NYSE
+MZYX,Mozayyx Acquisition Corp,NYSE
+DFP,Flaherty & Crumrine Dynamic Pfd and Inc Fd,NYSE
+STT PRG,State Street DS Representing 1/4000th Perpetual Non Cumulative Pref Shs Series G,NYSE
+MTB PRK,M T Bk Dep Shs Repstg 1 400Th Int Perp Non Cum Pfd Ser K,NYSE
+SOR,Source Capital Beneficial Interest,NYSE
+COF PRL,Capital One FINL DRC Rep 1 40TH INT Pref Shs Series L,NYSE
+ASPN,Aspen Aerogels  Inc.,NYSE
 SDHY,PGIM Short Duration High Yield Opportunities Fund,NYSE
-AXS PRE,Axis Cap 100 DS Representing 1 Pref Shs Series E,NYSE
-SCHW PRJ,Charles Schwab DS Each Rep 1 40 Intrst of 4 450 Non Cumulative Perpetual Pref,NYSE
-HPS,John Hancock Preferred Income III Closed Fund,NYSE
+ISD,PGIM High Yield Bond Fund，Inc,NYSE
 FCRS,FutureCrest Acquisition Corp.,NYSE
+QUAD,Quad/Graphics Inc,NYSE
 ALUB,Alussa Energy Acquisition Corp. II,NYSE
-HVT,Haverty Furniture Companies Inc,NYSE
+JKS,Jinko Holdings Limited ADR,NYSE
+NXRT,NexPoint Residential Trust Inc,NYSE
 KRSP U,Rice Acquisition Redeemable Units,NYSE
-RITM PRC,Rithm Capital 6 375 Cumulative Redeemable Pref Shs Series C,NYSE
-LEO,BNY Mellon Strategic Municipals Inc,NYSE
-BBW,Build-A-Bear Workshop  Inc.,NYSE
-PSA PRL,Public Storage 1000 Depositary Shares Representing 4 625 Cumulative Pref Shs,NYSE
-FRA,BlackRock Floating Rate Income Strategies Fd，Inc.,NYSE
+EVN,Eaton Vance Municipal Income Trust,NYSE
+MEI,Methode Electronics  Inc.,NYSE
+AXS PRE,Axis Cap 100 DS Representing 1 Pref Shs Series E,NYSE
+NL,NLI Holdings Inc,NYSE
+CINT,CI&T Inc.,NYSE
+SCHW PRJ,Charles Schwab DS Each Rep 1 40 Intrst of 4 450 Non Cumulative Perpetual Pref,NYSE
 SOUL,Soulpower Acquisition Corp,NYSE
-ALIT,Alight Inc,NYSE
-PNFP PRB,Pinnacle Financial Partners Non Cumulative Prf Shs Series B,NYSE
+PSA PRL,Public Storage 1000 Depositary Shares Representing 4 625 Cumulative Pref Shs,NYSE
+CLB,Core Laboratories Inc.,NYSE
+LEO,BNY Mellon Strategic Municipals Inc,NYSE
+GCO,Genesco Inc,NYSE
+HPS,John Hancock Preferred Income III Closed Fund,NYSE
+NGS,Natural Gas Services Group  Inc.,NYSE
+TWN,Taiwan Fund Inc.,NYSE
+LZM,Lifezone Metals Ltd,NYSE
+ASIX,AdvanSix Inc.,NYSE
+TE,T1 Energy Inc.,NYSE
+HKD,AMTD Digital Inc ADR,NYSE
 NWAX U,New America Acquisition I Units,NYSE
-XRN,Chiron Real Estate Inc,NYSE
+PNFP PRB,Pinnacle Financial Partners Non Cumulative Prf Shs Series B,NYSE
 HYAC,Haymaker Acquisition Corp V,NYSE
 SBXE,SilverBox Corp V,NYSE
+FRA,BlackRock Floating Rate Income Strategies Fd，Inc.,NYSE
 FHN PRH,First Horizon Depositary Sh Repstg 1 4000 Int Sh Non Cum Perp Pfd Stk Ser H,NYSE
-ARL,American Realty Investors Inc,NYSE
-SCD,LMP Capital & Income Fund,NYSE
 MIY,BlackRock MuniYield Michigan Quality Fund，Inc.,NYSE
-XTND,Xtend AI Robotics  Inc,NYSE
-CBNA,Chain Bridge Bancorp Inc,NYSE
-NL,NLI Holdings Inc,NYSE
+HVT,Haverty Furniture Companies Inc,NYSE
+RITM PRC,Rithm Capital 6 375 Cumulative Redeemable Pref Shs Series C,NYSE
 GBAB,Guggenheim Taxable Muni Bd & Inv Grade Dbt Trust,NYSE
-HPI,John Hancock Preferred Income Closed Fund,NYSE
+TBI,TrueBlue Inc,NYSE
+CBNA,Chain Bridge Bancorp Inc,NYSE
+XRN,Chiron Real Estate Inc,NYSE
+MNTN,MNTN  Inc.,NYSE
+MCI,Barings Corporate Investors,NYSE
+BBW,Build-A-Bear Workshop  Inc.,NYSE
 CRD A,Crawford & Co Class A,NYSE
-AUNA,Auna SA,NYSE
-BMNP,Bitmine Immersion Technologies Perpetual 9 5 Prf Shs Ser A,NYSE
-RWT,Redwood Trust  Inc.,NYSE
+CVEO,Civeo Corp,NYSE
+UAMY,United States Antimony Corp,NYSE
 MS PRL,Morgan Stanley 1000 Depositary Share Representing Pref Shs Series L,NYSE
-COSO,CoastalSouth Bancshares Inc,NYSE
-EDD,Morgan Stanley Emerging Mrkt Domestic Debt Fd Inc,NYSE
-NXG,NXG NextGen Infrastructure Income Fund,NYSE
-FOF,Cohen & Steers Closed End Opportunity Closed Fund,NYSE
-CPS,Cooper-Standard Holdings Inc.,NYSE
-PFL,Pimco Income Strategy Closed Fund,NYSE
-JILL,JJill Inc,NYSE
-PSA PRP,PUBLIC STORAGE DS Representing 1 1000TH BEN Pref Shs Series P,NYSE
-NAN,Nuveen New York Quality Municipal Income Fund,NYSE
-TWI,Titan International Inc,NYSE
-FTW,Presidio Production Co,NYSE
 KEY PRK,Keycorp New Depository Shares Representing 1 40th Ownership Fixed Rate,NYSE
-MEC,Mayville Engineering Company Inc,NYSE
-DBI,Designer Brands Inc.,NYSE
-AWP,abrdn Global Premier Properties Mutual Fund,NYSE
+PSA PRP,PUBLIC STORAGE DS Representing 1 1000TH BEN Pref Shs Series P,NYSE
+PFL,Pimco Income Strategy Closed Fund,NYSE
+BMNP,Bitmine Immersion Technologies Perpetual 9 5 Prf Shs Ser A,NYSE
+SCD,LMP Capital & Income Fund,NYSE
+HPI,John Hancock Preferred Income Closed Fund,NYSE
 ATH PRD,Athene Holding DS Representing a 1 1 000 Non Cum Pref Shs Series D,NYSE
-NCV,Virtus Convertible And Income Fund,NYSE
 KTF,DWS Municipal Income Trust,NYSE
-FPH,Five Point Holdings  LLC,NYSE
-ZTR,Virtus Total Return Fund Inc.,NYSE
+ECC,Eagle Point Credit Company Inc,NYSE
 JACS,Jackson Acquisition Company II,NYSE
-EVMN,Evommune  Inc.,NYSE
-CHPT,ChargePoint Holdings Inc,NYSE
-JGH,Nuveen Global High Income Fund,NYSE
-RM,Regional Management Corp,NYSE
-SAC,Safeguard Acquisition Corp,NYSE
+COSO,CoastalSouth Bancshares Inc,NYSE
+GOOS,Canada Goose Holdings Inc.,NYSE
 NGL PRB,NGL Energy Partners 9 Cumulative Redeemable Perpetual Pref Shs Unit Class B,NYSE
-CYH,Community Health Systems Inc,NYSE
-BSRT,BSR Real Estate Investment Trust Units,NYSE
-PPT,Franklin Premier Income Trust,NYSE
-RLJ PRA,RLJ Lodging 1.95 Cumulative Convertible Pref Shs Series A,NYSE
-KEY PRJ,KeyCorp DS Rep 1/40th Fixed Rate Perpetual Non Cumulative PRF Shs Series F,NYSE
-LND,BrasilAgro - Companhia Brasileira de Propriedades Agricolas ADR,NYSE
+SAC,Safeguard Acquisition Corp,NYSE
+JMIA,Jumia Technologies AG ADR,NYSE
+NAN,Nuveen New York Quality Municipal Income Fund,NYSE
+FTW,Presidio Production Co,NYSE
+EDD,Morgan Stanley Emerging Mrkt Domestic Debt Fd Inc,NYSE
+JGH,Nuveen Global High Income Fund,NYSE
+FPH,Five Point Holdings  LLC,NYSE
+CTEV,Claritev Corp,NYSE
+ZTR,Virtus Total Return Fund Inc.,NYSE
+RYAM,Rayonier Advanced Materials Inc.,NYSE
 RAC,Rithm Acquisition Corp,NYSE
+RWT,Redwood Trust  Inc.,NYSE
+JILL,JJill Inc,NYSE
+CPS,Cooper-Standard Holdings Inc.,NYSE
+CLBR U,Colombier Acquisition III Units,NYSE
 BKT,BlackRock Income Trust，Inc.,NYSE
 MTAL,Metals Acquisition Corp II,NYSE
-EDN,Empresa Distribuidora y Comercializadora Norte SA ADR,NYSE
-KREF,KKR Real Estate Finance Trust Inc,NYSE
+KEY PRJ,KeyCorp DS Rep 1/40th Fixed Rate Perpetual Non Cumulative PRF Shs Series F,NYSE
+FOF,Cohen & Steers Closed End Opportunity Closed Fund,NYSE
+BSRT,BSR Real Estate Investment Trust Units,NYSE
+RLJ PRA,RLJ Lodging 1.95 Cumulative Convertible Pref Shs Series A,NYSE
+DDL,Dingdong (Cayman) Ltd ADR,NYSE
+DBI,Designer Brands Inc.,NYSE
+AWP,abrdn Global Premier Properties Mutual Fund,NYSE
+ARL,American Realty Investors Inc,NYSE
+SPIR,Spire Global  Inc.,NYSE
+MEC,Mayville Engineering Company Inc,NYSE
+ALUB U,Alussa Energy Acquisition Redeemable Units,NYSE
 VII,Viking Acquisition Corp II,NYSE
+PPT,Franklin Premier Income Trust,NYSE
+JENA,Jena Acquisition Corporation II,NYSE
+QLEP,Quantum Leap Acquisition Corp,NYSE
+MZYX U,MOZAYYX Acquisition Redeemable Units,NYSE
+NCV,Virtus Convertible And Income Fund,NYSE
+KREF,KKR Real Estate Finance Trust Inc,NYSE
+TDS PRU,TELEPHONE DATA SYS 1000 DRC Representing 6 625 Cumulative Redeemable Perp Pref,NYSE
 HIO,Western Asset High Income Opportunity Closed Fund,NYSE
-ORN,Orion Group Holdings Inc,NYSE
-ASG,Liberty All Star Growth Closed Fund,NYSE
-HIX,Western Asset High Income Fund II Inc,NYSE
+FCRS U,FutureCrest Acquisition Units,NYSE
+EFR,Eaton Vance Senior Floating Rate Closed Fund,NYSE
+CFG PRE,Citizens Financial Group DR Representing 1/40th Perpetual Preferred Series E,NYSE
+MTNE,CH4 Natural Solutions Corp,NYSE
+HIG PRG,Hartford Insurance Group Depositary Shares Representing  1 1000Th 6 000 Non,NYSE
+RM,Regional Management Corp,NYSE
+PINE,Alpine Income Property Trust Inc,NYSE
+JPI,Nuveen Preferred Securities and Income Opptys Fund,NYSE
+KPET,KPET Ultra Paceline Corp,NYSE
+EVMN,Evommune  Inc.,NYSE
