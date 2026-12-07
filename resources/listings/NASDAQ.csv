@@ -1,2001 +1,2001 @@
 ﻿Code,Name,Market
 AAPL,Apple Inc.,NASDAQ
-MSFT,Microsoft Corporation,NASDAQ
 NVDA,NVIDIA Corporation,NASDAQ
+MSFT,Microsoft Corporation,NASDAQ
 AMZN,Amazon.com Inc,NASDAQ
 GOOGL,Alphabet Inc. Class A,NASDAQ
 SPCX,Space Exploration Technologies Corp,NASDAQ
+ANT,Anthropic  PBC,NASDAQ
 META,Meta Platforms  Inc.,NASDAQ
 TSLA,Tesla Inc,NASDAQ
 GOOG,Alphabet Inc. Class C,NASDAQ
 AVGO,Broadcom Inc,NASDAQ
-ANT,Anthropic  PBC,NASDAQ
 WMT,Walmart Inc.,NASDAQ
 SKHY,SK hynix Inc. ADR,NASDAQ
 MU,Micron Technology  Inc.,NASDAQ
 AMD,Advanced Micro Devices  Inc.,NASDAQ
 ASML,ASML Holding N.V. ADR,NASDAQ
 COST,Costco Wholesale Corp,NASDAQ
-PLTR,Palantir Technologies Inc.,NASDAQ
 CSCO,Cisco Systems Inc,NASDAQ
-INTC,Intel Corp,NASDAQ
+PLTR,Palantir Technologies Inc.,NASDAQ
 PANW,Palo Alto Networks  Inc.,NASDAQ
-TXN,Texas Instruments Incorporated,NASDAQ
-AMGN,Amgen Inc,NASDAQ
-AMAT,Applied Materials  Inc.,NASDAQ
-NFLX,Netflix  Inc.,NASDAQ
-LIN,Linde PLC,NASDAQ
-LRCX,Lam Research Corporation,NASDAQ
+INTC,Intel Corp,NASDAQ
 CRWD,CrowdStrike Holdings  Inc.,NASDAQ
+AMGN,Amgen Inc,NASDAQ
+TXN,Texas Instruments Incorporated,NASDAQ
+AMAT,Applied Materials  Inc.,NASDAQ
+LRCX,Lam Research Corporation,NASDAQ
+LIN,Linde PLC,NASDAQ
+NFLX,Netflix  Inc.,NASDAQ
 GILD,Gilead Sciences  Inc.,NASDAQ
-PEP,PepsiCo  Inc.,NASDAQ
-QCOM,QUALCOMM Incorporated,NASDAQ
-ARM,ARM Holdings PLC ADR,NASDAQ
 KLAC,KLA Corporation,NASDAQ
+PEP,PepsiCo  Inc.,NASDAQ
 SHOP,Shopify Inc.,NASDAQ
 TMUS,T-Mobile US Inc,NASDAQ
+QCOM,QUALCOMM Incorporated,NASDAQ
+ARM,ARM Holdings PLC ADR,NASDAQ
 ADI,Analog Devices  Inc.,NASDAQ
 ISRG,Intuitive Surgical  Inc.,NASDAQ
 VRTX,Vertex Pharmaceuticals Incorporated,NASDAQ
-IBKR,Interactive Brokers Group Inc,NASDAQ
+MRVL,Marvell Technology  Inc.,NASDAQ
+FTNT,Fortinet  Inc.,NASDAQ
 APP,AppLovin Corporation,NASDAQ
 SNY,Sanofi SA ADR,NASDAQ
+IBKR,Interactive Brokers Group Inc,NASDAQ
 ADP,Automatic Data Processing  Inc.,NASDAQ
-PDD,PDD Holdings Inc. ADR,NASDAQ
 SBUX,Starbucks Corp,NASDAQ
-MRVL,Marvell Technology  Inc.,NASDAQ
 STX,Seagate Technology Holdings PLC,NASDAQ
+SNDK,SanDisk Corporation,NASDAQ
+PDD,PDD Holdings Inc. ADR,NASDAQ
+WDC,Western Digital Corp,NASDAQ
 CME,CME Group Inc.,NASDAQ
 BKNG,Booking Holdings Inc.,NASDAQ
-WDC,Western Digital Corp,NASDAQ
 MAR,Marriott International  Inc.,NASDAQ
 ABNB,Airbnb  Inc.,NASDAQ
 REGN,Regeneron Pharmaceuticals  Inc.,NASDAQ
-FTNT,Fortinet  Inc.,NASDAQ
-SNDK,SanDisk Corporation,NASDAQ
+MRNA,Moderna  Inc.,NASDAQ
 EQIX,Equinix  Inc.,NASDAQ
 CSX,CSX Corporation,NASDAQ
-CMCSA,Comcast Corporation,NASDAQ
-MRNA,Moderna  Inc.,NASDAQ
-ADBE,Adobe Inc,NASDAQ
-CTAS,Cintas Corporation,NASDAQ
-MDLZ,Mondelez International  Inc.,NASDAQ
-CEG,Constellation Energy Corp,NASDAQ
-CDNS,Cadence Design Systems  Inc.,NASDAQ
 MNST,Monster Beverage Corporation,NASDAQ
+CTAS,Cintas Corporation,NASDAQ
+CEG,Constellation Energy Corp,NASDAQ
+CMCSA,Comcast Corporation,NASDAQ
+ADBE,Adobe Inc,NASDAQ
+MDLZ,Mondelez International  Inc.,NASDAQ
 HLT,Hilton Worldwide Holdings Inc.,NASDAQ
+CDNS,Cadence Design Systems  Inc.,NASDAQ
 SNPS,Synopsys  Inc.,NASDAQ
 MELI,MercadoLibre  Inc.,NASDAQ
-ORLY,O'Reilly Automotive  Inc.,NASDAQ
 DASH,Doordash  Inc.,NASDAQ
-HON,Honeywell International Inc.,NASDAQ
-GM,General Motors Company,NASDAQ
-INTU,Intuit Inc.,NASDAQ
-ROST,Ross Stores Inc,NASDAQ
-AEP,American Electric Power Company Inc,NASDAQ
-NTES,NetEase  Inc. ADR,NASDAQ
-KMB,Kimberly-Clark Corporation,NASDAQ
-NXPI,NXP Semiconductors NV,NASDAQ
 ARGX,argenx SE ADR,NASDAQ
+HON,Honeywell International Inc.,NASDAQ
+ORLY,O'Reilly Automotive  Inc.,NASDAQ
+INTU,Intuit Inc.,NASDAQ
+GM,General Motors Company,NASDAQ
+AEP,American Electric Power Company Inc,NASDAQ
+NXPI,NXP Semiconductors NV,NASDAQ
+KMB,Kimberly-Clark Corporation,NASDAQ
+DDOG,Datadog Inc,NASDAQ
+NTES,NetEase  Inc. ADR,NASDAQ
+ROST,Ross Stores  Inc.,NASDAQ
 MPWR,Monolithic Power Systems  Inc.,NASDAQ
 FAST,Fastenal Company,NASDAQ
 HOOD,Robinhood Markets  Inc.,NASDAQ
 NDAQ,Nasdaq Inc,NASDAQ
-DDOG,Datadog Inc,NASDAQ
 PCAR,Paccar Inc,NASDAQ
 IDXX,IDEXX Laboratories  Inc.,NASDAQ
-MDLN,Medline Inc.,NASDAQ
-HONA,Honeywell Aerospace Inc,NASDAQ
-ADSK,Autodesk  Inc.,NASDAQ
-XEL,Xcel Energy Inc,NASDAQ
 CCEP,Coca-Cola Europacific Partners PLC,NASDAQ
-FANG,Diamondback Energy  Inc.,NASDAQ
-KDP,Keurig Dr Pepper Inc,NASDAQ
-EBAY,eBay Inc.,NASDAQ
-PYPL,PayPal Holdings  Inc.,NASDAQ
-TRI,Thomson Reuters Corp,NASDAQ
-EXC,Exelon Corp,NASDAQ
-ROP,Roper Technologies  Inc.,NASDAQ
-BKR,Baker Hughes Company,NASDAQ
+XEL,Xcel Energy Inc,NASDAQ
 LITE,Lumentum Holdings Inc.,NASDAQ
+HONA,Honeywell Aerospace Inc,NASDAQ
+MDLN,Medline Inc.,NASDAQ
+FANG,Diamondback Energy  Inc.,NASDAQ
+ADSK,Autodesk  Inc.,NASDAQ
+KDP,Keurig Dr Pepper Inc,NASDAQ
 ONC,BeOne Medicines AG ADR,NASDAQ
-NTRA,Natera  Inc.,NASDAQ
-FER,Ferrovial N.V.,NASDAQ
-WDAY,Workday  Inc.,NASDAQ
-TTWO,Take-Two Interactive Software  Inc.,NASDAQ
-PAYX,Paychex  Inc.,NASDAQ
-RPRX,Royalty Pharma PLC,NASDAQ
+ROP,Roper Technologies  Inc.,NASDAQ
 ZS,Zscaler  Inc.,NASDAQ
+BKR,Baker Hughes Company,NASDAQ
+TRI,Thomson Reuters Corp,NASDAQ
+PYPL,PayPal Holdings  Inc.,NASDAQ
+EXC,Exelon Corp,NASDAQ
+EBAY,eBay Inc.,NASDAQ
+FER,Ferrovial N.V.,NASDAQ
 BIIB,Biogen Inc.,NASDAQ
-GEHC,GE HealthCare Technologies Inc.,NASDAQ
+NTRA,Natera  Inc.,NASDAQ
+TTWO,Take-Two Interactive Software  Inc.,NASDAQ
+RPRX,Royalty Pharma PLC,NASDAQ
+PAYX,Paychex  Inc.,NASDAQ
+WDAY,Workday  Inc.,NASDAQ
 RVMD,Revolution Medicines  Inc.,NASDAQ
-INSM,Insmed Incorporated,NASDAQ
-TEAM,Atlassian Corp,NASDAQ
 OKTA,Okta  Inc.,NASDAQ
+GEHC,GE HealthCare Technologies Inc.,NASDAQ
 ODFL,Old Dominion Freight Line  Inc.,NASDAQ
+INSM,Insmed Incorporated,NASDAQ
+TER,Teradyne  Inc.,NASDAQ
+RKLB,Rocket Lab Corp,NASDAQ
 ALAB,Astera Labs  Inc.,NASDAQ
-ACGL,Arch Capital Group Ltd.,NASDAQ
 GMAB,Genmab A/S ADR,NASDAQ
 UAL,United Airlines Holdings  Inc.,NASDAQ
-TER,Teradyne  Inc.,NASDAQ
-MSTR,Strategy Inc,NASDAQ
-JD,JD.com  Inc. ADR,NASDAQ
-NTAP,NetApp Inc,NASDAQ
-WTW,Willis Towers Watson Public Limited Company,NASDAQ
-MCHP,Microchip Technology Inc,NASDAQ
-FISV,Fiserv Inc,NASDAQ
-RKLB,Rocket Lab Corp,NASDAQ
 ESLT,Elbit Systems Ltd.,NASDAQ
-DXCM,Dexcom Inc,NASDAQ
-STLD,Steel Dynamics Inc,NASDAQ
-VOD,Vodafone Group PLC ADR,NASDAQ
+TEAM,Atlassian Corp,NASDAQ
+ACGL,Arch Capital Group Ltd.,NASDAQ
 ROIV,Roivant Sciences Ltd,NASDAQ
-ERIC,Telefonaktiebolaget LM Ericsson ADR,NASDAQ
+MCHP,Microchip Technology Inc,NASDAQ
+NTAP,NetApp Inc,NASDAQ
+STLD,Steel Dynamics Inc,NASDAQ
+WTW,Willis Towers Watson Public Limited Company,NASDAQ
 ILMN,Illumina  Inc.,NASDAQ
-CPRT,Copart  Inc.,NASDAQ
-NTRS,Northern Trust Corporation,NASDAQ
-HBAN,Huntington Bancshares Inc,NASDAQ
-RYAAY,Ryanair Holdings PLC ADR,NASDAQ
-CINF,Cincinnati Financial Corporation,NASDAQ
-AXON,Axon Enterprise  Inc.,NASDAQ
-BSP,Bending Spoons SpA,NASDAQ
+VOD,Vodafone Group PLC ADR,NASDAQ
+JD,JD.com  Inc. ADR,NASDAQ
+ERIC,Telefonaktiebolaget LM Ericsson ADR,NASDAQ
 EXPE,Expedia Group  Inc.,NASDAQ
+NTRS,Northern Trust Corporation,NASDAQ
 VRSN,VeriSign  Inc.,NASDAQ
+AXON,Axon Enterprise  Inc.,NASDAQ
+NBIS,Nebius Group NV,NASDAQ
 CTSH,Cognizant Technology Solutions Corporation,NASDAQ
-COIN,Coinbase Global  Inc.,NASDAQ
+CINF,Cincinnati Financial Corporation,NASDAQ
+RYAAY,Ryanair Holdings PLC ADR,NASDAQ
+HBAN,Huntington Bancshares Inc,NASDAQ
+FISV,Fiserv  Inc.,NASDAQ
 DLTR,Dollar Tree Inc,NASDAQ
 ULTA,Ulta Beauty Inc,NASDAQ
 TW,Tradeweb Markets Inc,NASDAQ
-TCOM,Trip.com Group Limited ADR,NASDAQ
-CASY,Casey's General Stores  Inc.,NASDAQ
-NBIS,Nebius Group NV,NASDAQ
-VRSK,Verisk Analytics  Inc.,NASDAQ
-ZM,Zoom Communications  Inc.,NASDAQ
-ECHO,EchoStar Corporation,NASDAQ
-MDB,MongoDB  Inc.,NASDAQ
-ON,ON Semiconductor Corp,NASDAQ
 FLEX,Flex Ltd,NASDAQ
-UTHR,United Therapeutics Corporation,NASDAQ
-INCY,Incyte Corp,NASDAQ
-FWONK,Liberty Media Formula One Ord Shs Series C,NASDAQ
+BSP,Bending Spoons SpA,NASDAQ
+MSTR,Strategy Inc,NASDAQ
+DXCM,Dexcom Inc,NASDAQ
+CASY,Casey's General Stores  Inc.,NASDAQ
 CRWV,CoreWeave  Inc.,NASDAQ
-PFG,Principal Financial Group Inc,NASDAQ
-SYM,Symbotic Inc.,NASDAQ
-VTRS,Viatris Inc.,NASDAQ
+ECHO,EchoStar Corporation,NASDAQ
+CPRT,Copart  Inc.,NASDAQ
+ZM,Zoom Communications  Inc.,NASDAQ
+VRSK,Verisk Analytics  Inc.,NASDAQ
+ON,ON Semiconductor Corp,NASDAQ
+TCOM,Trip.com Group Limited ADR,NASDAQ
 CBRS,Cerebras Systems Inc,NASDAQ
-TROW,T. Rowe Price Group  Inc.,NASDAQ
-FOXA,Fox Corporation Class A,NASDAQ
-ARXS,Arxis  Inc.,NASDAQ
-CDW,CDW Corporation,NASDAQ
-BNTX,Biontech SE ADR,NASDAQ
-FCNCA,First Citizens BancShares  Inc.,NASDAQ
-ALNY,Alnylam Pharmaceuticals  Inc.,NASDAQ
-CRDO,Credo Technology Group Holding Ltd,NASDAQ
-BIDU,Baidu  Inc. ADR,NASDAQ
-LPLA,LPL Financial Holdings Inc.,NASDAQ
-JBHT,J.B. Hunt Transport Services  Inc.,NASDAQ
-PTC,PTC Inc.,NASDAQ
-RGLD,Royal Gold  Inc.,NASDAQ
-GH,Guardant Health  Inc.,NASDAQ
-GFS,GLOBALFOUNDRIES Inc.,NASDAQ
-AFRM,Affirm Holdings  Inc.,NASDAQ
+FWONK,Liberty Media Formula One Ord Shs Series C,NASDAQ
+INCY,Incyte Corp,NASDAQ
 ENTG,Entegris Inc,NASDAQ
-TSCO,Tractor Supply Company,NASDAQ
-EVRG,Evergy  Inc.,NASDAQ
-WWD,Woodward  Inc.,NASDAQ
-SWKS,Skyworks Solutions  Inc.,NASDAQ
-EXE,Expand Energy Corporation,NASDAQ
-LNT,Alliant Energy Corp,NASDAQ
-ASND,Ascendis Pharma A/S,NASDAQ
-SBAC,SBA Communications Corp,NASDAQ
-SSNC,SS&C Technologies Holdings  Inc.,NASDAQ
+BNTX,Biontech SE ADR,NASDAQ
+COIN,Coinbase Global  Inc.,NASDAQ
+UTHR,United Therapeutics Corporation,NASDAQ
+ARXS,Arxis  Inc.,NASDAQ
+SYM,Symbotic Inc.,NASDAQ
+ALNY,Alnylam Pharmaceuticals  Inc.,NASDAQ
+FOXA,Fox Corporation Class A,NASDAQ
+VTRS,Viatris Inc.,NASDAQ
+PFG,Principal Financial Group Inc,NASDAQ
+SMMT,Summit Therapeutics Inc.,NASDAQ
+CDW,CDW Corporation,NASDAQ
+RGLD,Royal Gold  Inc.,NASDAQ
 FFIV,F5  Inc.,NASDAQ
-TPG,TPG Inc,NASDAQ
+TROW,T. Rowe Price Group  Inc.,NASDAQ
+GH,Guardant Health  Inc.,NASDAQ
+JBHT,J.B. Hunt Transport Services  Inc.,NASDAQ
+GFS,GLOBALFOUNDRIES Inc.,NASDAQ
+PTC,PTC Inc.,NASDAQ
+BIDU,Baidu  Inc. ADR,NASDAQ
+WWD,Woodward  Inc.,NASDAQ
+AFRM,Affirm Holdings  Inc.,NASDAQ
+LPLA,LPL Financial Holdings Inc.,NASDAQ
+FCNCA,First Citizens BancShares  Inc.,NASDAQ
+MDB,MongoDB  Inc.,NASDAQ
+EVRG,Evergy  Inc.,NASDAQ
+LSCC,Lattice Semiconductor Corporation,NASDAQ
+EXE,Expand Energy Corporation,NASDAQ
+TSCO,Tractor Supply Company,NASDAQ
+CRDO,Credo Technology Group Holding Ltd,NASDAQ
+SWKS,Skyworks Solutions  Inc.,NASDAQ
 GEN,Gen Digital Inc.,NASDAQ
+LNT,Alliant Energy Corp,NASDAQ
+SBAC,SBA Communications Corp,NASDAQ
 NDSN,Nordson Corporation,NASDAQ
-RIVN,Rivian Automotive  Inc.,NASDAQ
-BBIO,BridgeBio Pharma  Inc.,NASDAQ
-CHTR,Charter Communications  Inc.,NASDAQ
-SOFI,SoFi Technologies  Inc.,NASDAQ
-KYMR,Kymera Therapeutics  Inc.,NASDAQ
+ASND,Ascendis Pharma A/S,NASDAQ
 CHKP,Check Point Software Technologies Ltd.,NASDAQ
-KSPI,Kaspi.kz AO ADR,NASDAQ
-EWBC,East West Bancorp  Inc.,NASDAQ
+TPG,TPG Inc,NASDAQ
+FTAI,FTAI Aviation Ltd.,NASDAQ
+SSNC,SS&C Technologies Holdings  Inc.,NASDAQ
+RIVN,Rivian Automotive  Inc.,NASDAQ
+MEDP,Medpace Holdings  Inc.,NASDAQ
+NBIX,Neurocrine Biosciences  Inc.,NASDAQ
+BBIO,BridgeBio Pharma  Inc.,NASDAQ
 HST,Host Hotels & Resorts  Inc.,NASDAQ
 WMG,Warner Music Group Corp.,NASDAQ
-CHRW,C.H. Robinson Worldwide  Inc.,NASDAQ
-FTAI,FTAI Aviation Ltd.,NASDAQ
-MEDP,Medpace Holdings  Inc.,NASDAQ
-PAA,Plains All American Pipeline Units,NASDAQ
-NBIX,Neurocrine Biosciences  Inc.,NASDAQ
-HTHT,H World Group Limited ADR,NASDAQ
-EXEL,Exelixis  Inc.,NASDAQ
-LOGI,Logitech international S.A.,NASDAQ
-FSLR,First Solar  Inc.,NASDAQ
 MTSI,MACOM Technology Solutions Holdings  Inc.,NASDAQ
-LAMR,Lamar Advertising Co,NASDAQ
+CHTR,Charter Communications  Inc.,NASDAQ
+EXEL,Exelixis  Inc.,NASDAQ
+CHRW,C.H. Robinson Worldwide  Inc.,NASDAQ
+KSPI,Kaspi.kz AO ADR,NASDAQ
+KYMR,Kymera Therapeutics  Inc.,NASDAQ
+PAA,Plains All American Pipeline Units,NASDAQ
+SOFI,SoFi Technologies  Inc.,NASDAQ
+HTHT,H World Group Limited ADR,NASDAQ
 JAZZ,Jazz Pharmaceuticals PLC,NASDAQ
-SMCI,Super Micro Computer Inc,NASDAQ
 TLN,Talen Energy Corporation,NASDAQ
-ZBRA,Zebra Technologies Corp,NASDAQ
-APA,APA Corporation,NASDAQ
-HAS,Hasbro  Inc.,NASDAQ
-ICLR,ICON PLC,NASDAQ
 DOCU,Docusign  Inc.,NASDAQ
+EWBC,East West Bancorp  Inc.,NASDAQ
+SMCI,Super Micro Computer Inc,NASDAQ
+ICLR,ICON PLC,NASDAQ
+FSLR,First Solar  Inc.,NASDAQ
+LAMR,Lamar Advertising Co,NASDAQ
+HAS,Hasbro  Inc.,NASDAQ
+AKAM,Akamai Technologies  Inc.,NASDAQ
+ZBRA,Zebra Technologies Corp,NASDAQ
+LOGI,Logitech international S.A.,NASDAQ
+NTSK,Netskope  Inc.,NASDAQ
 VNOM,Viper Energy Inc,NASDAQ
+APA,APA Corporation,NASDAQ
 TSEM,Tower Semiconductor Ltd.,NASDAQ
-LSCC,Lattice Semiconductor Corporation,NASDAQ
+SAIL,SailPoint  Inc.,NASDAQ
+FROG,JFrog Ltd.,NASDAQ
 MANH,Manhattan Associates  Inc.,NASDAQ
-ERIE,Erie Indemnity Co,NASDAQ
 COKE,Coca-Cola Consolidated  Inc.,NASDAQ
+LECO,Lincoln Electric Holdings  Inc.,NASDAQ
+ERIE,Erie Indemnity Co,NASDAQ
 CG,Carlyle Group Inc,NASDAQ
 REG,Regency Centers Corp,NASDAQ
-CSGP,CoStar Group  Inc.,NASDAQ
-LECO,Lincoln Electric Holdings  Inc.,NASDAQ
-FROG,JFrog Ltd.,NASDAQ
-ARCC,Ares Capital Corp,NASDAQ
-CART,Maplebear Inc.,NASDAQ
-SAIL,SailPoint  Inc.,NASDAQ
-TIGO,Millicom International Cellular S.A.,NASDAQ
-BMRN,BioMarin Pharmaceutical Inc.,NASDAQ
-BSY,Bentley Systems  Incorporated,NASDAQ
-AKAM,Akamai Technologies Inc,NASDAQ
-FOX,Fox Corporation Class B,NASDAQ
-BTSG,Brightspring Health Services Inc,NASDAQ
-CHYM,Chime Financial  Inc.,NASDAQ
-FUTU,Futu Holdings Limited ADR,NASDAQ
 MKSI,MKS Incorporated,NASDAQ
-TRMB,Trimble Inc,NASDAQ
-METAM,Meta Platforms Depositary Shs Repstg 1 20 Int Mandatory Conv Prf Shs Series A,NASDAQ
+BTSG,Brightspring Health Services Inc,NASDAQ
+ARCC,Ares Capital Corp,NASDAQ
+QNT,Quantinuum Inc,NASDAQ
+TIGO,Millicom International Cellular S.A.,NASDAQ
+CHYM,Chime Financial  Inc.,NASDAQ
+FOX,Fox Corporation Class B,NASDAQ
+CSGP,CoStar Group  Inc.,NASDAQ
+CART,Maplebear Inc.,NASDAQ
+TEM,Tempus AI  Inc.,NASDAQ
 NTNX,Nutanix  Inc.,NASDAQ
-JKHY,Jack Henry & Associates  Inc.,NASDAQ
-SITM,SiTime Corporation,NASDAQ
+BSY,Bentley Systems  Incorporated,NASDAQ
+BMRN,BioMarin Pharmaceutical Inc.,NASDAQ
 SEIC,SEI Investments Company,NASDAQ
 TXRH,Texas Roadhouse  Inc.,NASDAQ
+METAM,Meta Platforms Depositary Shs Repstg 1 20 Int Mandatory Conv Prf Shs Series A,NASDAQ
+FUTU,Futu Holdings Limited ADR,NASDAQ
+TRMB,Trimble Inc,NASDAQ
+JKHY,Jack Henry & Associates  Inc.,NASDAQ
 WSE,Wise Group PLC,NASDAQ
-LULU,lululemon athletica inc.,NASDAQ
-FIVE,Five Below  Inc.,NASDAQ
-COO,The Cooper Companies  Inc.,NASDAQ
 DPZ,Domino's Pizza  Inc.,NASDAQ
-ALGN,Align Technology  Inc.,NASDAQ
-NTSK,Netskope  Inc.,NASDAQ
-GRAB,Grab Holdings Limited,NASDAQ
-TECH,Bio-Techne Corporation,NASDAQ
-GLPI,Gaming and Leisure Properties  Inc.,NASDAQ
-GSAT,Globalstar  Inc.,NASDAQ
-NXT,Nextpower Inc,NASDAQ
+COO,The Cooper Companies  Inc.,NASDAQ
+LULU,lululemon athletica inc.,NASDAQ
 SIRI,Sirius XM Holdings Inc.,NASDAQ
 HALO,Halozyme Therapeutics  Inc.,NASDAQ
 ENSG,The Ensign Group  Inc.,NASDAQ
-RGEN,Repligen Corporation,NASDAQ
-FRHC,Freedom Holding Corp,NASDAQ
-ASTS,AST SpaceMobile  Inc.,NASDAQ
-LI,Li Auto Inc. ADR,NASDAQ
-TGTX,TG Therapeutics  Inc.,NASDAQ
-AGNC,AGNC Investment Corp.,NASDAQ
-KRYS,Krystal Biotech  Inc.,NASDAQ
-TEM,Tempus AI  Inc.,NASDAQ
-WTFC,Wintrust Financial Corporation,NASDAQ
+GRAB,Grab Holdings Limited,NASDAQ
+FIVE,Five Below  Inc.,NASDAQ
 SOLS,Solstice Advanced Materials Inc,NASDAQ
-PRAX,Praxis Precision Medicines  Inc.,NASDAQ
-PCVX,Vaxcyte  Inc.,NASDAQ
-MDGL,Madrigal Pharmaceuticals  Inc.,NASDAQ
-SYRE,Spyre Therapeutics Inc,NASDAQ
-UMBF,UMB Financial Corporation,NASDAQ
-HSIC,Henry Schein  Inc.,NASDAQ
+ASTS,AST SpaceMobile  Inc.,NASDAQ
+GSAT,Globalstar  Inc.,NASDAQ
 INIO,Innio NV,NASDAQ
-NVMI,Nova Ltd.,NASDAQ
-MTCH,Match Group  Inc.,NASDAQ
-LFUS,Littelfuse  Inc.,NASDAQ
-PODD,Insulet Corporation,NASDAQ
-TTEK,Tetra Tech  Inc.,NASDAQ
-NWSA,News Corporation Class A,NASDAQ
-PCTY,Paylocity Holding Corp,NASDAQ
-STRC,Strategy Variable Rate Perpetual Stretch Prf Shs Series A,NASDAQ
-BPOP,Popular  Inc.,NASDAQ
-WYNN,Wynn Resorts  Limited,NASDAQ
-ONB,Old National Bancorp,NASDAQ
-ZION,Zions Bancorporation  National Association,NASDAQ
-SMTC,Semtech Corporation,NASDAQ
+NXT,Nextpower Inc,NASDAQ
+RGEN,Repligen Corporation,NASDAQ
+PRAX,Praxis Precision Medicines  Inc.,NASDAQ
+ALGN,Align Technology  Inc.,NASDAQ
 ENLT,Enlight Renewable Energy Ltd.,NASDAQ
-PAYP,PayPay Corp ADR,NASDAQ
-QNT,Quantinuum Inc,NASDAQ
-DRS,Leonardo DRS Inc,NASDAQ
-CBC,Central Bancompany  Inc.,NASDAQ
+GLPI,Gaming and Leisure Properties  Inc.,NASDAQ
+KRYS,Krystal Biotech  Inc.,NASDAQ
+TGTX,TG Therapeutics  Inc.,NASDAQ
+MDGL,Madrigal Pharmaceuticals  Inc.,NASDAQ
+NVMI,Nova Ltd.,NASDAQ
+AGNC,AGNC Investment Corp.,NASDAQ
+LFUS,Littelfuse  Inc.,NASDAQ
 VSAT,Viasat Inc,NASDAQ
-CAE,CAE Inc.,NASDAQ
-DKNG,DraftKings Inc.,NASDAQ
+SMTC,Semtech Corporation,NASDAQ
+TTEK,Tetra Tech  Inc.,NASDAQ
+SYRE,Spyre Therapeutics Inc,NASDAQ
+LI,Li Auto Inc. ADR,NASDAQ
+PCTY,Paylocity Holding Corp,NASDAQ
+WTFC,Wintrust Financial Corporation,NASDAQ
+MTCH,Match Group  Inc.,NASDAQ
 PTGX,Protagonist Therapeutics  Inc.,NASDAQ
+DRS,Leonardo DRS Inc,NASDAQ
+UMBF,UMB Financial Corporation,NASDAQ
+NWSA,News Corporation Class A,NASDAQ
+HSIC,Henry Schein  Inc.,NASDAQ
 BRKR,Bruker Corporation,NASDAQ
-SAIA,Saia Inc,NASDAQ
-MORN,Morningstar  Inc.,NASDAQ
-XP,XP Inc,NASDAQ
-ALKS,Alkermes Plc,NASDAQ
-AMKR,Amkor Technology  Inc.,NASDAQ
-SMMT,Summit Therapeutics Inc.,NASDAQ
-AAL,American Airlines Group Inc.,NASDAQ
-CYTK,Cytokinetics  Incorporated,NASDAQ
-AEIS,Advanced Energy Industries  Inc.,NASDAQ
-RYTM,Rhythm Pharmaceuticals  Inc.,NASDAQ
+PODD,Insulet Corporation,NASDAQ
+CAE,CAE Inc.,NASDAQ
 STRL,Sterling Infrastructure  Inc.,NASDAQ
+SAIA,Saia  Inc.,NASDAQ
+AEIS,Advanced Energy Industries  Inc.,NASDAQ
+ALKS,Alkermes Plc,NASDAQ
+BPOP,Popular  Inc.,NASDAQ
+GTLB,GitLab Inc.,NASDAQ
+PAYP,PayPay Corp ADR,NASDAQ
+DKNG,DraftKings Inc.,NASDAQ
+CBC,Central Bancompany  Inc.,NASDAQ
+MORN,Morningstar  Inc.,NASDAQ
+CYTK,Cytokinetics  Incorporated,NASDAQ
+ZION,Zions Bancorporation  National Association,NASDAQ
+ONB,Old National Bancorp,NASDAQ
+KNSA,Kiniksa Pharmaceuticals International  PLC,NASDAQ
+QLYS,Qualys  Inc.,NASDAQ
+WYNN,Wynn Resorts  Limited,NASDAQ
+CELH,Celsius Holdings  Inc.,NASDAQ
 DBX,Dropbox Inc,NASDAQ
 CGNX,Cognex Corporation,NASDAQ
-AUR,Aurora Innovation  Inc.,NASDAQ
-KNSA,Kiniksa Pharmaceuticals International  PLC,NASDAQ
-COLB,Columbia Banking System Inc,NASDAQ
+RYTM,Rhythm Pharmaceuticals  Inc.,NASDAQ
+FRHC,Freedom Holding Corp,NASDAQ
+RMBS,Rambus Inc.,NASDAQ
+PCVX,Vaxcyte  Inc.,NASDAQ
 HQY,HealthEquity  Inc.,NASDAQ
+AMKR,Amkor Technology  Inc.,NASDAQ
+STRC,Strategy Variable Rate Perpetual Stretch Prf Shs Series A,NASDAQ
+SANM,Sanmina Corporation,NASDAQ
+AAL,American Airlines Group Inc.,NASDAQ
+GOOGM,Alphabet Dep Shs Repstg 1 20Th Int Mandatory Conv Prf Shs Ser A,NASDAQ
+CORT,Corcept Therapeutics Incorporated,NASDAQ
+AUR,Aurora Innovation  Inc.,NASDAQ
+GOOGN,Alphabet Dep Shs Repstg 1 20Th Int Mandatory Conv Prf Shs Ser B,NASDAQ
+AMRX,Amneal Pharmaceuticals  Inc,NASDAQ
+TXG,10x Genomics  Inc.,NASDAQ
+VCTR,Victory Capital Holdings  Inc.,NASDAQ
+AXSM,Axsome Therapeutics  Inc.,NASDAQ
+XP,XP Inc,NASDAQ
+POOL,Pool Corporation,NASDAQ
+IMVT,Immunovant  Inc.,NASDAQ
+KOD,Kodiak Sciences Inc.,NASDAQ
+APPF,AppFolio  Inc.,NASDAQ
+NAVN,Navan  Inc.,NASDAQ
+IESC,IES Holdings  Inc.,NASDAQ
+FCFS,Firstcash Holdings Inc (Texas),NASDAQ
+COLB,Columbia Banking System Inc,NASDAQ
+VIAV,Viavi Solutions Inc.,NASDAQ
+DUOL,Duolingo  Inc.,NASDAQ
+SFD,Smithfield Foods  Inc.,NASDAQ
 CGON,CG Oncology  Inc.,NASDAQ
 DSGX,The Descartes Systems Group Inc.,NASDAQ
-RMBS,Rambus Inc.,NASDAQ
-GOOGN,Alphabet Dep Shs Repstg 1 20Th Int Mandatory Conv Prf Shs Ser B,NASDAQ
-GOOGM,Alphabet Dep Shs Repstg 1 20Th Int Mandatory Conv Prf Shs Ser A,NASDAQ
-VLY,Valley National Bancorp,NASDAQ
-POOL,Pool Corporation,NASDAQ
-AXSM,Axsome Therapeutics  Inc.,NASDAQ
-FCFS,Firstcash Holdings Inc (Texas),NASDAQ
-CBSH,Commerce Bancshares  Inc.,NASDAQ
-SANM,Sanmina Corporation,NASDAQ
-IMVT,Immunovant  Inc.,NASDAQ
-APPF,AppFolio  Inc.,NASDAQ
-BOKF,BOK Financial Corp,NASDAQ
-AMRX,Amneal Pharmaceuticals  Inc,NASDAQ
-GTLB,GitLab Inc.,NASDAQ
-VCTR,Victory Capital Holdings  Inc.,NASDAQ
-CELH,Celsius Holdings  Inc.,NASDAQ
-TTAN,ServiceTitan  Inc.,NASDAQ
-SFD,Smithfield Foods  Inc.,NASDAQ
 TWST,Twist Bioscience Corporation,NASDAQ
-LINE,Lineage  Inc.,NASDAQ
-TXG,10x Genomics  Inc.,NASDAQ
-ORKA,Oruka Therapeutics  Inc.,NASDAQ
-CROX,Crocs  Inc.,NASDAQ
+TTAN,ServiceTitan  Inc.,NASDAQ
 SLAB,Silicon Laboratories Inc.,NASDAQ
-NAVN,Navan  Inc.,NASDAQ
-DUOL,Duolingo  Inc.,NASDAQ
-KOD,Kodiak Sciences Inc.,NASDAQ
-CORT,Corcept Therapeutics Incorporated,NASDAQ
-CPB,Campbell's Co,NASDAQ
-QLYS,Qualys  Inc.,NASDAQ
-BZ,KANZHUN LIMITED ADR,NASDAQ
-MIRM,Mirum Pharmaceuticals  Inc.,NASDAQ
-LNW,Light & Wonder Inc,NASDAQ
-IESC,IES Holdings  Inc.,NASDAQ
-CHRD,Chord Energy Corporation,NASDAQ
-ARWR,Arrowhead Pharmaceuticals  Inc.,NASDAQ
-PPC,Pilgrims Pride Corp,NASDAQ
-LLYVK,Liberty Live Holdings Inc Series C,NASDAQ
-VIAV,Viavi Solutions Inc.,NASDAQ
-EXLS,ExlService Holdings  Inc.,NASDAQ
-TTD,The Trade Desk  Inc.,NASDAQ
-URBN,Urban Outfitters  Inc.,NASDAQ
-FSV,FirstService Corporation,NASDAQ
-LYFT,Lyft  Inc.,NASDAQ
 CVLT,Commvault Systems  Inc.,NASDAQ
-IDCC,InterDigital Inc,NASDAQ
-LNTH,Lantheus Holdings  Inc.,NASDAQ
-CHDN,Churchill Downs Incorporated,NASDAQ
-TTMI,TTM Technologies Inc,NASDAQ
-RIOT,Riot Platforms  Inc.,NASDAQ
-ABVX,Abivax SA ADR,NASDAQ
-SRRK,Scholar Rock Holding Corporation,NASDAQ
-NXST,Nexstar Media Group Inc,NASDAQ
+CROX,Crocs  Inc.,NASDAQ
+ARWR,Arrowhead Pharmaceuticals  Inc.,NASDAQ
+LINE,Lineage  Inc.,NASDAQ
+LLYVK,Liberty Live Holdings Inc Series C,NASDAQ
+VLY,Valley National Bancorp,NASDAQ
+CBSH,Commerce Bancshares  Inc.,NASDAQ
 HUT,Hut 8 Corp,NASDAQ
-GLBE,Global-E Online Ltd.,NASDAQ
-VFS,VinFast Auto Ltd,NASDAQ
-XMTR,Xometry  Inc.,NASDAQ
-SUPN,Supernus  Inc.,NASDAQ
-CWST,Casella Waste Systems  Inc.,NASDAQ
-FTDR,Frontdoor Inc,NASDAQ
+PPC,Pilgrims Pride Corp,NASDAQ
+LNW,Light & Wonder Inc,NASDAQ
+BOKF,BOK Financial Corp,NASDAQ
+ORKA,Oruka Therapeutics  Inc.,NASDAQ
 SAIC,Science Applications International Corp,NASDAQ
-AVT,Avnet  Inc.,NASDAQ
-LGND,Ligand Pharmaceuticals Incorporated,NASDAQ
-UBSI,United Bankshares  Inc.,NASDAQ
-AAON,AAON  Inc.,NASDAQ
+MIRM,Mirum Pharmaceuticals  Inc.,NASDAQ
+TTD,The Trade Desk  Inc.,NASDAQ
+RIOT,Riot Platforms  Inc.,NASDAQ
+CPB,Campbell's Co,NASDAQ
 COGT,Cogent Biosciences  Inc.,NASDAQ
-SIGI,Selective Insurance Group  Inc.,NASDAQ
-ACT,Enact Holdings Inc,NASDAQ
-VICR,Vicor Corporation,NASDAQ
-CRUS,Cirrus Logic  Inc.,NASDAQ
-CZR,Caesars Entertainment Inc,NASDAQ
-IBRX,ImmunityBio  Inc.,NASDAQ
-FIGR,Figure Technology Solutions  Inc.,NASDAQ
-OCTV,Octave Intelligence PLC,NASDAQ
-STEP,Stepstone Group Inc,NASDAQ
-MIDD,The Middleby Corporation,NASDAQ
+EXLS,ExlService Holdings  Inc.,NASDAQ
+IDCC,InterDigital Inc,NASDAQ
+TTMI,TTM Technologies Inc,NASDAQ
+VFS,VinFast Auto Ltd,NASDAQ
+CHRD,Chord Energy Corporation,NASDAQ
+FSV,FirstService Corporation,NASDAQ
 ERAS,Erasca  Inc.,NASDAQ
-WFRD,Weatherford International Corp,NASDAQ
+LNTH,Lantheus Holdings  Inc.,NASDAQ
+SRRK,Scholar Rock Holding Corporation,NASDAQ
+XMTR,Xometry  Inc.,NASDAQ
+CHDN,Churchill Downs Incorporated,NASDAQ
+BZ,KANZHUN LIMITED ADR,NASDAQ
+SUPN,Supernus  Inc.,NASDAQ
+VICR,Vicor Corporation,NASDAQ
+AAON,AAON  Inc.,NASDAQ
+FTDR,Frontdoor Inc,NASDAQ
+NXST,Nexstar Media Group  Inc.,NASDAQ
+MWH,Solv Energy Inc,NASDAQ
+LYFT,Lyft  Inc.,NASDAQ
+AVT,Avnet  Inc.,NASDAQ
+ABVX,Abivax SA ADR,NASDAQ
+CWST,Casella Waste Systems  Inc.,NASDAQ
+GLBE,Global-E Online Ltd.,NASDAQ
 FORM,FormFactor Inc,NASDAQ
-MKTX,MarketAxess Holdings Inc.,NASDAQ
-OTEX,Open Text Corporation,NASDAQ
+MAAS,Maase Inc.,NASDAQ
 POWL,Powell Industries Inc,NASDAQ
 IREN,IREN Limited,NASDAQ
-RDNT,RadNet  Inc.,NASDAQ
-KTOS,Kratos Defense & Security Solutions  Inc.,NASDAQ
-VRNS,Varonis Systems  Inc.,NASDAQ
+LGND,Ligand Pharmaceuticals Incorporated,NASDAQ
+SIGI,Selective Insurance Group  Inc.,NASDAQ
+OCTV,Octave Intelligence PLC,NASDAQ
+URBN,Urban Outfitters  Inc.,NASDAQ
+UBSI,United Bankshares  Inc.,NASDAQ
 AUGO,Aura Minerals Inc,NASDAQ
-DNTH,Dianthus Therapeutics  Inc.,NASDAQ
-BLTE,Belite Bio  Inc ADR,NASDAQ
-VEON,VEON Ltd ADR,NASDAQ
-SBRA,Sabra Health Care REIT  Inc.,NASDAQ
-ATAT,Atour Lifestyle Holdings Limited ADR,NASDAQ
-CAKE,Cheesecake Factory Inc,NASDAQ
-LFST,LifeStance Health Group  Inc.,NASDAQ
-MWH,Solv Energy Inc,NASDAQ
-BGC,Bgc Group Inc,NASDAQ
-Z,Zillow Group  Inc. Class C,NASDAQ
-OLLI,Ollie's Bargain Outlet Holdings  Inc.,NASDAQ
-REYN,Reynolds Consumer Products Inc,NASDAQ
-PSMT,PriceSmart  Inc.,NASDAQ
-CVCO,Cavco Industries  Inc.,NASDAQ
-WULF,TeraWulf Inc.,NASDAQ
-MMED,MiniMed Group Inc,NASDAQ
-WAY,Waystar Holding Corp.,NASDAQ
-OZK,Bank Ozk,NASDAQ
-BCPC,Balchem Corporation,NASDAQ
-PECO,Phillips Edison & Company  Inc.,NASDAQ
-ALGM,Allegro Microsystems Inc,NASDAQ
-EWTX,Edgewise Therapeutics  Inc.,NASDAQ
-TVTX,Travere Therapeutics  Inc.,NASDAQ
-LIVN,LivaNova PLC,NASDAQ
-ACIW,ACI Worldwide  Inc.,NASDAQ
-NWS,News Corporation Class B,NASDAQ
-BRZE,Braze  Inc.,NASDAQ
-MMSI,Merit Medical Systems Inc,NASDAQ
-LQDA,Liquidia Corporation,NASDAQ
-PTCT,PTC Therapeutics  Inc.,NASDAQ
-LSTR,Landstar System  Inc.,NASDAQ
-NICE,NICE Ltd. ADR,NASDAQ
-PLXS,Plexus Corp,NASDAQ
-CAI,Caris Life Sciences  Inc.,NASDAQ
-CAR,Avis Budget Group  Inc.,NASDAQ
-VSEC,VSE Corp,NASDAQ
-SIMO,Silicon Motion Technology Corporation ADR,NASDAQ
-PAGP,Plains GP Holdings Limited Partner Interests Units Class A,NASDAQ
-CACC,Credit Acceptance Corp,NASDAQ
-SEZL,Sezzle Inc,NASDAQ
-LKQ,LKQ Corp,NASDAQ
-PI,Impinj  Inc.,NASDAQ
-RRR,Red Rock Resorts  Inc.,NASDAQ
-SSRM,SSR Mining Inc.,NASDAQ
-EBC,Eastern Bankshares Inc,NASDAQ
-PEGA,Pegasystems Inc.,NASDAQ
-MMYT,MakeMyTrip Limited,NASDAQ
+ACT,Enact Holdings Inc,NASDAQ
+CZR,Caesars Entertainment Inc,NASDAQ
+MIDD,The Middleby Corporation,NASDAQ
+FIGR,Figure Technology Solutions  Inc.,NASDAQ
 TENB,Tenable Holdings  Inc,NASDAQ
-MAAS,Maase Inc.,NASDAQ
-VSNT,Versant Media Group Inc,NASDAQ
-BILI,Bilibili Inc ADR,NASDAQ
-HLNE,Hamilton Lane Incorporated,NASDAQ
+MKTX,MarketAxess Holdings Inc.,NASDAQ
+BLTE,Belite Bio  Inc ADR,NASDAQ
+KTOS,Kratos Defense & Security Solutions  Inc.,NASDAQ
+SBRA,Sabra Health Care REIT  Inc.,NASDAQ
+STEP,Stepstone Group Inc,NASDAQ
+VRNS,Varonis Systems  Inc.,NASDAQ
+IBRX,ImmunityBio  Inc.,NASDAQ
+RDNT,RadNet  Inc.,NASDAQ
+ALGM,Allegro Microsystems Inc,NASDAQ
+PI,Impinj  Inc.,NASDAQ
+WFRD,Weatherford International Corp,NASDAQ
+CRUS,Cirrus Logic  Inc.,NASDAQ
+OLLI,Ollie's Bargain Outlet Holdings  Inc.,NASDAQ
+LQDA,Liquidia Corporation,NASDAQ
+WULF,TeraWulf Inc.,NASDAQ
+REYN,Reynolds Consumer Products Inc,NASDAQ
+LFST,LifeStance Health Group  Inc.,NASDAQ
+TVTX,Travere Therapeutics  Inc.,NASDAQ
+OTEX,Open Text Corporation,NASDAQ
+ATAT,Atour Lifestyle Holdings Limited ADR,NASDAQ
+VSEC,VSE Corp,NASDAQ
+WAY,Waystar Holding Corp.,NASDAQ
+CAKE,Cheesecake Factory Inc,NASDAQ
+LIVN,LivaNova PLC,NASDAQ
+PSMT,PriceSmart  Inc.,NASDAQ
+LSTR,Landstar System  Inc.,NASDAQ
+SIMO,Silicon Motion Technology Corporation ADR,NASDAQ
+BRZE,Braze  Inc.,NASDAQ
+PLXS,Plexus Corp,NASDAQ
+CVCO,Cavco Industries  Inc.,NASDAQ
+EWTX,Edgewise Therapeutics  Inc.,NASDAQ
+Z,Zillow Group  Inc. Class C,NASDAQ
 AVAV,AeroVironment  Inc.,NASDAQ
-MEOH,Methanex Corporation,NASDAQ
-IONS,Ionis Pharmaceuticals  Inc.,NASDAQ
-HWC,Hancock Whitney Corporation,NASDAQ
-CIGI,Colliers International Group Inc.,NASDAQ
-GRAL,Grail Inc,NASDAQ
-OPCH,Option Care Health  Inc.,NASDAQ
-SFM,Sprouts Farmers Market Inc,NASDAQ
-UFPI,UFP Industries  Inc.,NASDAQ
-CRVL,CorVel Corporation,NASDAQ
-IRDM,Iridium Communications Inc.,NASDAQ
-RELY,Remitly Global  Inc.,NASDAQ
-ADPT,Adaptive Biotechnologies Corporation,NASDAQ
-SHC,Sotera Health Company,NASDAQ
-NSIT,Insight Enterprises Inc,NASDAQ
-SYNA,Synaptics Incorporated,NASDAQ
-CAMT,Camtek Ltd.,NASDAQ
-SNEX,StoneX Group Inc,NASDAQ
-BLLN,Billiontoone  Inc,NASDAQ
 MRCY,Mercury Systems Inc,NASDAQ
-OMAB,Grupo Aeroportuario del Centro Norte  S.A.B. de C.V. ADR,NASDAQ
-CCC,CCC Intelligent Solutions Holdings Inc.,NASDAQ
-IPAR,Interparfums Inc,NASDAQ
+NWS,News Corporation Class B,NASDAQ
+BGC,Bgc Group Inc,NASDAQ
+PTCT,PTC Therapeutics  Inc.,NASDAQ
+VEON,VEON Ltd ADR,NASDAQ
+PECO,Phillips Edison & Company  Inc.,NASDAQ
+BCPC,Balchem Corporation,NASDAQ
+MMED,MiniMed Group Inc,NASDAQ
+PBLS,Parabilis Medicines Inc,NASDAQ
+RELY,Remitly Global  Inc.,NASDAQ
+MEOH,Methanex Corporation,NASDAQ
+CAR,Avis Budget Group  Inc.,NASDAQ
+PAGP,Plains GP Holdings Limited Partner Interests Units Class A,NASDAQ
+SEZL,Sezzle Inc,NASDAQ
+CAI,Caris Life Sciences  Inc.,NASDAQ
+IONS,Ionis Pharmaceuticals  Inc.,NASDAQ
+OZK,Bank Ozk,NASDAQ
+ADPT,Adaptive Biotechnologies Corporation,NASDAQ
+SSRM,SSR Mining Inc.,NASDAQ
+BLLN,Billiontoone  Inc,NASDAQ
+MMSI,Merit Medical Systems Inc,NASDAQ
+CACC,Credit Acceptance Corp,NASDAQ
+NSIT,Insight Enterprises Inc,NASDAQ
 DFTX,Definium Therapeutics Inc,NASDAQ
-LAUR,Laureate Education  Inc.,NASDAQ
-DOX,Amdocs Limited,NASDAQ
-ASO,Academy Sports and Outdoors  Inc.,NASDAQ
-BWIN,The Baldwin Insurance Group  Inc.,NASDAQ
-ITRI,Itron  Inc.,NASDAQ
-GLXY,Galaxy Digital Inc,NASDAQ
-MRX,Marex Group Ltd,NASDAQ
-ICUI,ICU Medical  Inc.,NASDAQ
-TFSL,TFS Financial Corp,NASDAQ
-LFTO,Liftoff Mobile Inc,NASDAQ
-CHEF,The Chefs' Warehouse  Inc.,NASDAQ
+HLNE,Hamilton Lane Incorporated,NASDAQ
+NICE,NICE Ltd. ADR,NASDAQ
+DNTH,Dianthus Therapeutics  Inc.,NASDAQ
+GRAL,Grail Inc,NASDAQ
+LKQ,LKQ Corp,NASDAQ
+IRDM,Iridium Communications Inc.,NASDAQ
+VSNT,Versant Media Group Inc,NASDAQ
+MMYT,MakeMyTrip Limited,NASDAQ
+RRR,Red Rock Resorts  Inc.,NASDAQ
+ACIW,ACI Worldwide  Inc.,NASDAQ
+PEGA,Pegasystems Inc.,NASDAQ
+SHC,Sotera Health Company,NASDAQ
+SFM,Sprouts Farmers Market Inc,NASDAQ
+CIGI,Colliers International Group Inc.,NASDAQ
+OPCH,Option Care Health  Inc.,NASDAQ
+TNGX,Tango Therapeutics  Inc.,NASDAQ
 NOVT,Novanta Inc.,NASDAQ
-VRDN,Viridian Therapeutics  Inc.,NASDAQ
-PLMR,Palomar Holdings  Inc.,NASDAQ
-FELE,Franklin Electric Co.  Inc.,NASDAQ
+CHEF,The Chefs' Warehouse  Inc.,NASDAQ
+DOX,Amdocs Limited,NASDAQ
+CRVL,CorVel Corporation,NASDAQ
+EBC,Eastern Bankshares Inc,NASDAQ
+CAMT,Camtek Ltd.,NASDAQ
+BILI,Bilibili Inc ADR,NASDAQ
+LAUR,Laureate Education  Inc.,NASDAQ
+MYRG,MYR Group Inc,NASDAQ
+SYNA,Synaptics Incorporated,NASDAQ
+ITRI,Itron  Inc.,NASDAQ
+CCC,CCC Intelligent Solutions Holdings Inc.,NASDAQ
+HWC,Hancock Whitney Corporation,NASDAQ
+MRX,Marex Group Ltd,NASDAQ
+BWIN,The Baldwin Insurance Group  Inc.,NASDAQ
+OMAB,Grupo Aeroportuario del Centro Norte  S.A.B. de C.V. ADR,NASDAQ
+IPAR,Interparfums Inc,NASDAQ
+EQPT,Equipmentshare.Com Inc,NASDAQ
+SNEX,StoneX Group Inc,NASDAQ
+CRSP,CRISPR Therapeutics AG,NASDAQ
 EXPO,Exponent  Inc.,NASDAQ
-FULT,Fulton Financial Corporation,NASDAQ
+FELE,Franklin Electric Co.  Inc.,NASDAQ
+PLMR,Palomar Holdings  Inc.,NASDAQ
+UFPI,UFP Industries  Inc.,NASDAQ
+RLAY,Relay Therapeutics  Inc.,NASDAQ
+VKTX,Viking Therapeutics  Inc.,NASDAQ
+APLD,Applied Digital Corporation,NASDAQ
+VRDN,Viridian Therapeutics  Inc.,NASDAQ
+CDNA,CareDx  Inc.,NASDAQ
+RUSHA,Rush Enterprises  Inc. Class A,NASDAQ
 ROAD,Construction Partners  Inc.,NASDAQ
 WING,Wingstop Inc.,NASDAQ
-MYRG,MYR Group Inc,NASDAQ
-TNGX,Tango Therapeutics  Inc.,NASDAQ
-HTFL,Heartflow  Inc,NASDAQ
-FFIN,First Financial Bankshares Inc,NASDAQ
-RUSHA,Rush Enterprises  Inc. Class A,NASDAQ
-CATY,Cathay General Bancorp,NASDAQ
-EQPT,Equipmentshare.Com Inc,NASDAQ
-RLAY,Relay Therapeutics  Inc.,NASDAQ
-CRSP,CRISPR Therapeutics AG,NASDAQ
-GLNG,Golar LNG Limited,NASDAQ
-IRON,Disc Medicine  Inc.,NASDAQ
-BANF,BancFirst Corp,NASDAQ
-PBLS,Parabilis Medicines Inc,NASDAQ
-COLM,Columbia Sportswear Company,NASDAQ
-GNTX,Gentex Corporation,NASDAQ
+TFSL,TFS Financial Corp,NASDAQ
 MXL,MaxLinear  Inc.,NASDAQ
-AMLX,Amylyx Pharmaceuticals  Inc.,NASDAQ
-DORM,Dorman Products  Inc.,NASDAQ
-CDNA,CareDx  Inc.,NASDAQ
-APPN,Appian Corp,NASDAQ
-MAT,Mattel  Inc.,NASDAQ
-VKTX,Viking Therapeutics  Inc.,NASDAQ
-XENE,Xenon Pharmaceuticals Inc.,NASDAQ
+ICUI,ICU Medical  Inc.,NASDAQ
 PTEN,Patterson-UTI Energy  Inc.,NASDAQ
-APLD,Applied Digital Corporation,NASDAQ
-TARS,Tarsus Pharmaceuticals  Inc.,NASDAQ
-WSFS,WSFS Financial Corporation,NASDAQ
-LUMN,Lumen Technologies  Inc.,NASDAQ
-OLED,Universal Display Corp,NASDAQ
+GNTX,Gentex Corporation,NASDAQ
+AMLX,Amylyx Pharmaceuticals  Inc.,NASDAQ
+GLNG,Golar LNG Limited,NASDAQ
 MGNI,Magnite  Inc.,NASDAQ
-GTX,Garrett Motion Inc.,NASDAQ
-ARQT,Arcutis Biotherapeutics  Inc.,NASDAQ
-CVBF,CVB Financial Corp,NASDAQ
-MBLY,Mobileye Global Inc,NASDAQ
-INDB,Independent Bank Corp (Massachusetts),NASDAQ
-FA,First Advantage Corporation,NASDAQ
-LGN,Legence Corp.,NASDAQ
-SRAD,Sportradar Group AG,NASDAQ
-ELVN,Enliven Therapeutics  Inc.,NASDAQ
-AVPT,AvePoint  Inc.,NASDAQ
-GGAL,Grupo Financiero Galicia S.A. ADR,NASDAQ
-AAOI,Applied Optoelectronics  Inc.,NASDAQ
-JOYY,Joyy Inc ADR,NASDAQ
-DLO,DLocal Limited,NASDAQ
-CORZ,Core Scientific Inc,NASDAQ
-DIOD,Diodes Incorporated,NASDAQ
-AXGN,AxoGen  Inc.,NASDAQ
-WSBC,Wesbanco  Inc.,NASDAQ
-PLSE,Pulse Biosciences  Inc.,NASDAQ
-COCO,The Vita Coco Company  Inc.,NASDAQ
+TARS,Tarsus Pharmaceuticals  Inc.,NASDAQ
+LFTO,Liftoff Mobile Inc,NASDAQ
+FULT,Fulton Financial Corporation,NASDAQ
+DORM,Dorman Products  Inc.,NASDAQ
+ASO,Academy Sports and Outdoors  Inc.,NASDAQ
+XENE,Xenon Pharmaceuticals Inc.,NASDAQ
 ABCL,AbCellera Biologics Inc.,NASDAQ
-INTA,Intapp  Inc.,NASDAQ
-LEGN,Legend Biotech Corporation ADR,NASDAQ
-FIZZ,National Beverage Corp.,NASDAQ
-SGRY,Surgery Partners  Inc.,NASDAQ
-CELC,Celcuity Inc.,NASDAQ
-TRMD,Torm PLC,NASDAQ
-XE,X-Energy Inc,NASDAQ
+FFIN,First Financial Bankshares Inc,NASDAQ
 PTRN,Pattern Group Inc.,NASDAQ
-AGYS,Agilysys Inc,NASDAQ
-FRSH,Freshworks Inc.,NASDAQ
-FIBK,First Interstate BancSystem  Inc.,NASDAQ
-EXTR,Extreme Networks  Inc.,NASDAQ
-DNLI,Denali Therapeutics Inc.,NASDAQ
-DYN,Dyne Therapeutics  Inc.,NASDAQ
-ACHC,Acadia Healthcare Company  Inc.,NASDAQ
-OTTR,Otter Tail Corporation,NASDAQ
-TMDX,TransMedics Group  Inc.,NASDAQ
-FLY,Firefly Aerospace Inc.,NASDAQ
-PPLI,People Incorporated,NASDAQ
-IRTC,iRhythm Holdings  Inc,NASDAQ
-FFBC,First Financial Bancorp.,NASDAQ
-TOWN,TowneBank,NASDAQ
-PRVA,Privia Health Group Inc,NASDAQ
-ALRM,Alarm.com Holdings  Inc.,NASDAQ
-IOVA,Iovance Biotherapeutics Inc,NASDAQ
-AYA,Aya Gold & Silver Inc (Quebec),NASDAQ
-GBDC,Golub Capital BDC Inc,NASDAQ
-XERS,Xeris Biopharma Holdings  Inc.,NASDAQ
-HWKN,Hawkins Inc,NASDAQ
-MCHB,Mechanics Bancorp,NASDAQ
-SBLK,Star Bulk Carriers Corp.,NASDAQ
-MNDY,monday.com Ltd.,NASDAQ
-CALM,Cal-Maine Foods  Inc.,NASDAQ
-SKYW,SkyWest  Inc.,NASDAQ
-WSC,WillScot Holdings Corporation,NASDAQ
-ACLS,Axcelis Technologies  Inc.,NASDAQ
-ACAD,Acadia Pharmaceuticals Inc.,NASDAQ
-SLM,SLM Corp,NASDAQ
-LIF,Life360  Inc.,NASDAQ
-OSIS,OSI Systems  Inc.,NASDAQ
-ADMA,ADMA Biologics  Inc.,NASDAQ
-DAVE,Dave Inc.,NASDAQ
-KLIC,Kulicke and Soffa Industries Inc,NASDAQ
-SFNC,Simmons First National Corporation,NASDAQ
-OSW,OneSpaWorld Holdings Ltd,NASDAQ
-VCEL,Vericel Corporation,NASDAQ
-MZTI,The Marzetti Company,NASDAQ
-SBCF,Seacoast Banking Corporation of Florida,NASDAQ
-FRPT,Freshpet  Inc.,NASDAQ
-CENX,Century Aluminum Company,NASDAQ
-VERX,Vertex  Inc.,NASDAQ
-WDFC,WD-40 Company,NASDAQ
-CLBT,Cellebrite DI Ltd,NASDAQ
-TLX,Telix Pharmaceuticals Limited ADR,NASDAQ
-ACMR,ACM Research  Inc.,NASDAQ
-USLM,United States Lime & Minerals Inc,NASDAQ
-MGEE,MGE Energy  Inc.,NASDAQ
-FRVO,Fervo Energy Co,NASDAQ
-PLBL,Polibeli Group Ltd,NASDAQ
-ZLAB,Zai Lab Ltd ADR,NASDAQ
-SHOO,Steven Madden  Ltd.,NASDAQ
-ARLP,Alliance Resource Partners Units,NASDAQ
-MBX,MBX Biosciences  Inc.,NASDAQ
-CSQ,Calamos Strategic Total Return Closed Fund,NASDAQ
-DRH,Diamondrock Hospitality Co.,NASDAQ
-CLBK,Columbia Financial Inc,NASDAQ
-CARG,CarGurus  Inc.,NASDAQ
-LOPE,Grand Canyon Education  Inc.,NASDAQ
+GTX,Garrett Motion Inc.,NASDAQ
+APPN,Appian Corp,NASDAQ
+GLXY,Galaxy Digital Inc,NASDAQ
+LUMN,Lumen Technologies  Inc.,NASDAQ
+BANF,BancFirst Corp,NASDAQ
+ELVN,Enliven Therapeutics  Inc.,NASDAQ
+FA,First Advantage Corporation,NASDAQ
+IRON,Disc Medicine  Inc.,NASDAQ
+HTFL,Heartflow  Inc,NASDAQ
+AVPT,AvePoint  Inc.,NASDAQ
+MAT,Mattel  Inc.,NASDAQ
+MBLY,Mobileye Global Inc,NASDAQ
 SLS,Sellas Life Sciences Group Inc,NASDAQ
-BATRK,Liberty Media Liberty Braves Ord Shs Series C,NASDAQ
+CATY,Cathay General Bancorp,NASDAQ
+DIOD,Diodes Incorporated,NASDAQ
+SRAD,Sportradar Group AG,NASDAQ
+LGN,Legence Corp.,NASDAQ
+COLM,Columbia Sportswear Company,NASDAQ
+AXGN,AxoGen  Inc.,NASDAQ
+ARQT,Arcutis Biotherapeutics  Inc.,NASDAQ
+CORZ,Core Scientific Inc,NASDAQ
+EXTR,Extreme Networks  Inc.,NASDAQ
+WSFS,WSFS Financial Corporation,NASDAQ
+JOYY,Joyy Inc ADR,NASDAQ
+LEGN,Legend Biotech Corporation ADR,NASDAQ
+PLSE,Pulse Biosciences  Inc.,NASDAQ
+DNLI,Denali Therapeutics Inc.,NASDAQ
+TRMD,Torm PLC,NASDAQ
+FLY,Firefly Aerospace Inc.,NASDAQ
+CELC,Celcuity Inc.,NASDAQ
+FIZZ,National Beverage Corp.,NASDAQ
+FRVO,Fervo Energy Co,NASDAQ
 RGTI,Rigetti Computing  Inc.,NASDAQ
-NMIH,NMI Holdings  Inc.,NASDAQ
-MGRC,McGrath RentCorp,NASDAQ
-FLYW,Flywire Corporation,NASDAQ
-XNCR,Xencor  Inc.,NASDAQ
-SPSC,SPS Commerce  Inc.,NASDAQ
-NAMS,NewAmsterdam Pharma Company N.V.,NASDAQ
-ARCB,ArcBest Corporation,NASDAQ
-HTO,H2O America,NASDAQ
+INTA,Intapp  Inc.,NASDAQ
+GGAL,Grupo Financiero Galicia S.A. ADR,NASDAQ
 QBTS,D-Wave Quantum Inc.,NASDAQ
-ENPH,Enphase Energy  Inc.,NASDAQ
-SLDE,Slide Insurance Holdings  Inc.,NASDAQ
-SKWD,Skyward Specialty Insurance Group Inc,NASDAQ
-IDYA,IDEAYA Biosciences  Inc.,NASDAQ
-FHB,First Hawaiian  Inc.,NASDAQ
-STGW,Stagwell Inc.,NASDAQ
+OLED,Universal Display Corp,NASDAQ
+CVBF,CVB Financial Corp,NASDAQ
+INDB,Independent Bank Corp (Massachusetts),NASDAQ
+AAOI,Applied Optoelectronics  Inc.,NASDAQ
+ACHC,Acadia Healthcare Company  Inc.,NASDAQ
+XE,X-Energy Inc,NASDAQ
+COCO,The Vita Coco Company  Inc.,NASDAQ
+DLO,DLocal Limited,NASDAQ
+DYN,Dyne Therapeutics  Inc.,NASDAQ
+SGRY,Surgery Partners  Inc.,NASDAQ
+XERS,Xeris Biopharma Holdings  Inc.,NASDAQ
+TMDX,TransMedics Group  Inc.,NASDAQ
+PRVA,Privia Health Group Inc,NASDAQ
+IRTC,iRhythm Holdings  Inc,NASDAQ
+WSC,WillScot Holdings Corporation,NASDAQ
 ATRC,AtriCure  Inc.,NASDAQ
-HURN,Huron Consulting Group Inc.,NASDAQ
-WIX,Wix.com Ltd.,NASDAQ
-RNW,Renew Energy Global PLC,NASDAQ
-PATK,Patrick Industries  Inc.,NASDAQ
-GDS,GDS Holdings Limited ADR,NASDAQ
-LLYVA,Liberty Live Holdings Inc Series A,NASDAQ
-IPGP,IPG Photonics Corp,NASDAQ
-GCMG,GCM Grosvenor Inc.,NASDAQ
-KYIV,Kyivstar Group Ltd,NASDAQ
-PGNY,Progyny  Inc.,NASDAQ
-NBTB,NBT Bancorp Inc.,NASDAQ
+ALRM,Alarm.com Holdings  Inc.,NASDAQ
+WSBC,Wesbanco  Inc.,NASDAQ
+AYA,Aya Gold & Silver Inc (Quebec),NASDAQ
+FRSH,Freshworks Inc.,NASDAQ
+AGYS,Agilysys Inc,NASDAQ
+HWKN,Hawkins Inc,NASDAQ
+IOVA,Iovance Biotherapeutics Inc,NASDAQ
+USLM,United States Lime & Minerals Inc,NASDAQ
+OSW,OneSpaWorld Holdings Ltd,NASDAQ
+SBLK,Star Bulk Carriers Corp.,NASDAQ
+LIF,Life360  Inc.,NASDAQ
+ACLS,Axcelis Technologies  Inc.,NASDAQ
+OTTR,Otter Tail Corporation,NASDAQ
+PPLI,People Incorporated,NASDAQ
+MZTI,The Marzetti Company,NASDAQ
+VCEL,Vericel Corporation,NASDAQ
+OSIS,OSI Systems  Inc.,NASDAQ
+GBDC,Golub Capital BDC Inc,NASDAQ
 FSLY,Fastly  Inc.,NASDAQ
-BELFB,Bel Fuse Inc. Class B,NASDAQ
-AVAH,Aveanna Healthcare Holdings Inc,NASDAQ
-EEFT,Euronet Worldwide  Inc.,NASDAQ
-FBNC,First Bancorp (North Carolina),NASDAQ
-PENN,PENN Entertainment  Inc.,NASDAQ
-ALGT,Allegiant Travel Company,NASDAQ
 CIFR,Cipher Digital Inc,NASDAQ
-TRMK,Trustmark Corporation,NASDAQ
+KLIC,Kulicke and Soffa Industries Inc,NASDAQ
+FIBK,First Interstate BancSystem  Inc.,NASDAQ
+FRPT,Freshpet  Inc.,NASDAQ
+CALM,Cal-Maine Foods  Inc.,NASDAQ
+TLX,Telix Pharmaceuticals Limited ADR,NASDAQ
+TOWN,TowneBank,NASDAQ
+WDFC,WD-40 Company,NASDAQ
+FFBC,First Financial Bancorp.,NASDAQ
+MCHB,Mechanics Bancorp,NASDAQ
+MGRC,McGrath RentCorp,NASDAQ
+ACAD,Acadia Pharmaceuticals Inc.,NASDAQ
+DRH,Diamondrock Hospitality Co.,NASDAQ
+PLBL,Polibeli Group Ltd,NASDAQ
+SKYW,SkyWest  Inc.,NASDAQ
+XNCR,Xencor  Inc.,NASDAQ
+CENX,Century Aluminum Company,NASDAQ
+ARCB,ArcBest Corporation,NASDAQ
+NAMS,NewAmsterdam Pharma Company N.V.,NASDAQ
+VERX,Vertex  Inc.,NASDAQ
+MBX,MBX Biosciences  Inc.,NASDAQ
+MGEE,MGE Energy  Inc.,NASDAQ
+CSQ,Calamos Strategic Total Return Closed Fund,NASDAQ
+CLBT,Cellebrite DI Ltd,NASDAQ
+ZLAB,Zai Lab Ltd ADR,NASDAQ
+FLYW,Flywire Corporation,NASDAQ
+SFNC,Simmons First National Corporation,NASDAQ
+SLM,SLM Corp,NASDAQ
+ARLP,Alliance Resource Partners Units,NASDAQ
+HURN,Huron Consulting Group Inc.,NASDAQ
+MNDY,monday.com Ltd.,NASDAQ
+CARG,CarGurus  Inc.,NASDAQ
+HTO,H2O America,NASDAQ
+ACMR,ACM Research  Inc.,NASDAQ
+SBCF,Seacoast Banking Corporation of Florida,NASDAQ
+DAVE,Dave Inc.,NASDAQ
+ENPH,Enphase Energy  Inc.,NASDAQ
+IPGP,IPG Photonics Corp,NASDAQ
+CLBK,Columbia Financial Inc,NASDAQ
+ADMA,ADMA Biologics  Inc.,NASDAQ
+LOPE,Grand Canyon Education  Inc.,NASDAQ
+SLDE,Slide Insurance Holdings  Inc.,NASDAQ
+BEAM,Beam Therapeutics Inc.,NASDAQ
+LLYVA,Liberty Live Holdings Inc Series A,NASDAQ
+BATRK,Liberty Media Liberty Braves Ord Shs Series C,NASDAQ
+STGW,Stagwell Inc.,NASDAQ
+SPSC,SPS Commerce  Inc.,NASDAQ
+CLMT,Calumet  Inc,NASDAQ
+IDYA,IDEAYA Biosciences  Inc.,NASDAQ
+NMIH,NMI Holdings  Inc.,NASDAQ
+USAR,USA Rare Earth  Inc.,NASDAQ
+AVAH,Aveanna Healthcare Holdings Inc,NASDAQ
+SKWD,Skyward Specialty Insurance Group Inc,NASDAQ
+RNW,Renew Energy Global PLC,NASDAQ
+PGNY,Progyny  Inc.,NASDAQ
 ATRO,Astronics Corporation,NASDAQ
 NWL,Newell Brands Inc,NASDAQ
+PATK,Patrick Industries  Inc.,NASDAQ
+FHB,First Hawaiian  Inc.,NASDAQ
+WIX,Wix.com Ltd.,NASDAQ
+BELFB,Bel Fuse Inc. Class B,NASDAQ
+GCMG,GCM Grosvenor Inc.,NASDAQ
 PLUS,ePlus inc.,NASDAQ
-BANR,Banner Corp,NASDAQ
-FWONA,Liberty Media Formula One Ord Shs Series A,NASDAQ
-PRCH,Porch Group  Inc.,NASDAQ
-USAR,USA Rare Earth  Inc.,NASDAQ
-HCM,HUTCHMED (China) Ltd ADR,NASDAQ
-PTON,Peloton Interactive  Inc.,NASDAQ
-BEAM,Beam Therapeutics Inc.,NASDAQ
-IOND,Ionic Digital Inc,NASDAQ
-VERA,Vera Therapeutics  Inc.,NASDAQ
-RGC,Regencell Bioscience Holdings Limited,NASDAQ
-CLDX,Celldex Therapeutics  Inc.,NASDAQ
-FRME,First Merchants Corporation,NASDAQ
-PAYO,Payoneer Global Inc,NASDAQ
-BLKB,Blackbaud  Inc.,NASDAQ
-PHVS,Pharvaris N.V.,NASDAQ
-ONDS,Ondas Inc,NASDAQ
-CLMT,Calumet  Inc,NASDAQ
-UFPT,UFP Technologies Inc,NASDAQ
-STOK,Stoke Therapeutics  Inc.,NASDAQ
-POWI,Power Integrations  Inc.,NASDAQ
-AXTI,AXT  Inc.,NASDAQ
-BHF,Brighthouse Financial  Inc.,NASDAQ
 PENG,Penguin Solutions Inc,NASDAQ
-PVLA,Palvella Therapeutics Inc,NASDAQ
-DXPE,DXP Enterprises  Inc.,NASDAQ
-SYBT,Stock Yards Bancorp Inc,NASDAQ
-NTCT,NetScout Systems  Inc.,NASDAQ
-GCT,Gigacloud Technology Inc,NASDAQ
-ACCV,Accelevation Holdings Corp,NASDAQ
-VECO,Veeco Instruments Inc.,NASDAQ
-LUNR,Intuitive Machines Inc,NASDAQ
-LKFT,Lakefront Biotherapeutics NV ADR,NASDAQ
-NCNO,nCino  Inc.,NASDAQ
-ADUS,Addus Homecare Corp,NASDAQ
-MBIN,Merchants Bancorp,NASDAQ
-NEOG,Neogen Corporation,NASDAQ
-TSAT,Telesat Corp,NASDAQ
-BUSE,First Busey Corporation,NASDAQ
-AMPL,Amplitude  Inc.,NASDAQ
-DOO,BRP Inc.,NASDAQ
-BULL,Webull Corp,NASDAQ
-IMNM,Immunome  Inc.,NASDAQ
-GRFS,Grifols  S.A. ADR,NASDAQ
-TRVI,Trevi Therapeutics  Inc.,NASDAQ
-SEPN,Septerna  Inc.,NASDAQ
-MARA,MARA Holdings  Inc.,NASDAQ
-LIFE,Ethos Technologies Inc,NASDAQ
-ECPG,Encore Capital Group  Inc.,NASDAQ
-CNXC,Concentrix Corporation,NASDAQ
-PURR,Hyperliquid Strategies Inc,NASDAQ
-NWBI,Northwest Bancshares Inc,NASDAQ
-LASR,nLIGHT  Inc.,NASDAQ
-BRVE,Braveheart Bio  Inc.,NASDAQ
-TOP,TOP Financial Group Limited,NASDAQ
 LIND,Lindblad Expeditions Holdings  Inc.,NASDAQ
-REPL,Replimune Group  Inc.,NASDAQ
-ESTA,Establishment Labs Holdings Inc.,NASDAQ
-EFSC,Enterprise Financial Services Corp,NASDAQ
-MGRT,Mega Fortune Co Ltd,NASDAQ
-TRAX,First Tracks Biotherapeutics Inc,NASDAQ
-DGII,Digi International Inc.,NASDAQ
-MFP,Midera Food Processing Inc,NASDAQ
-INTR,Inter & Co Inc,NASDAQ
-SONO,Sonos  Inc.,NASDAQ
-VCYT,Veracyte  Inc.,NASDAQ
-CNXN,PC Connection  Inc.,NASDAQ
-SRCE,1st Source Corporation,NASDAQ
-PPTA,Perpetua Resources Corp.,NASDAQ
-ALM,Almonty Industries Inc.,NASDAQ
-HRMY,Harmony Biosciences Holdings  Inc.,NASDAQ
-OUST,Ouster  Inc.,NASDAQ
-VC,Visteon Corporation,NASDAQ
+PTON,Peloton Interactive  Inc.,NASDAQ
+RGC,Regencell Bioscience Holdings Limited,NASDAQ
+FWONA,Liberty Media Formula One Ord Shs Series A,NASDAQ
+NTCT,NetScout Systems  Inc.,NASDAQ
+GDS,GDS Holdings Limited ADR,NASDAQ
+HCM,HUTCHMED (China) Ltd ADR,NASDAQ
+EEFT,Euronet Worldwide  Inc.,NASDAQ
+ONDS,Ondas Inc,NASDAQ
+GCT,Gigacloud Technology Inc,NASDAQ
+KYIV,Kyivstar Group Ltd,NASDAQ
+ACCV,Accelevation Holdings Corp,NASDAQ
+NBTB,NBT Bancorp Inc.,NASDAQ
+VERA,Vera Therapeutics  Inc.,NASDAQ
+SHOO,Steven Madden  Ltd.,NASDAQ
+ALGT,Allegiant Travel Company,NASDAQ
 CHA,Chagee Holdings Ltd ADR,NASDAQ
-COAG,HEMAB THERAPEUTICS HOLDINGS  INC.,NASDAQ
-AZTA,Azenta  Inc.,NASDAQ
-KC,Kingsoft Cloud Holdings Ltd ADR,NASDAQ
-ZYME,Zymeworks Inc.,NASDAQ
-NESR,National Energy Services Reunited Corp.,NASDAQ
-MAZE,Maze Therapeutics  Inc.,NASDAQ
-WAFD,WaFd Inc,NASDAQ
-CLOV,Clover Health Investments  Corp.,NASDAQ
-FTRE,Fortrea Holdings Inc,NASDAQ
-ASST,Strive Inc,NASDAQ
-ALMR,Alamar Biosciences Inc,NASDAQ
-AUPH,Aurinia Pharmaceuticals Inc.,NASDAQ
-CHCO,City Holding Co,NASDAQ
-IOSP,Innospec Inc,NASDAQ
-NVTS,Navitas Semiconductor Corporation,NASDAQ
-XRAY,DENTSPLY SIRONA Inc.,NASDAQ
-IEP,Icahn Enterprises Units,NASDAQ
-BCRX,BioCryst Pharmaceuticals  Inc.,NASDAQ
-NMRK,Newmark Group Inc,NASDAQ
-NYAX,Nayax Ltd.,NASDAQ
-ETON,Eton Pharmaceuticals Inc,NASDAQ
-NEO,NeoGenomics  Inc.,NASDAQ
-AGIO,Agios Pharmaceuticals  Inc.,NASDAQ
-KARO,Karooooo Ltd,NASDAQ
-MCRI,Monarch Casino & Resort  Inc.,NASDAQ
-TILE,Interface  Inc.,NASDAQ
-TBBK,Bancorp Inc,NASDAQ
-ULCC,Frontier Group Holdings  Inc.,NASDAQ
-ARHS,Arhaus  Inc.,NASDAQ
-ZBIO,Zenas BioPharma  Inc.,NASDAQ
-CRCT,Cricut  Inc.,NASDAQ
-RARE,Ultragenyx Pharmaceutical Inc.,NASDAQ
-QS,QuantumScape Corporation,NASDAQ
-COHU,Cohu  Inc.,NASDAQ
-DRVN,Driven Brands Holdings Inc.,NASDAQ
-SDGR,Schrodinger Inc,NASDAQ
-STNE,StoneCo Ltd.,NASDAQ
-KRSA,Korsana Biosciences  Inc.,NASDAQ
-VIR,Vir Biotechnology  Inc.,NASDAQ
-GABC,German American Bancorp Inc,NASDAQ
-LBTYA,Liberty Global Ltd Class A,NASDAQ
-MRVI,Maravai Lifesciences Holdings  Inc.,NASDAQ
-RBCAA,Republic Bancorp Inc,NASDAQ
-DHC,Diversified Healthcare Trust,NASDAQ
-FORTY,Formula Systems 1985 Ltd ADR,NASDAQ
-BLBD,Blue Bird Corporation,NASDAQ
-JJSF,J&J Snack Foods Corp,NASDAQ
+REPL,Replimune Group  Inc.,NASDAQ
+BHF,Brighthouse Financial  Inc.,NASDAQ
+DXPE,DXP Enterprises  Inc.,NASDAQ
+IOND,Ionic Digital Inc,NASDAQ
+PENN,PENN Entertainment  Inc.,NASDAQ
+LKFT,Lakefront Biotherapeutics NV ADR,NASDAQ
+AMPL,Amplitude  Inc.,NASDAQ
+PRCH,Porch Group  Inc.,NASDAQ
 LYCA,Lycia Therapeutics  Inc.,NASDAQ
+PAYO,Payoneer Global Inc,NASDAQ
+BANR,Banner Corp,NASDAQ
+TRMK,Trustmark Corporation,NASDAQ
+LIFE,Ethos Technologies Inc,NASDAQ
+BRVE,Braveheart Bio  Inc.,NASDAQ
+VCYT,Veracyte  Inc.,NASDAQ
+LUNR,Intuitive Machines Inc,NASDAQ
+VECO,Veeco Instruments Inc.,NASDAQ
+NEOG,Neogen Corporation,NASDAQ
+FBNC,First Bancorp (North Carolina),NASDAQ
+AXTI,AXT  Inc.,NASDAQ
+PVLA,Palvella Therapeutics Inc,NASDAQ
+PHVS,Pharvaris N.V.,NASDAQ
+POWI,Power Integrations  Inc.,NASDAQ
+STOK,Stoke Therapeutics  Inc.,NASDAQ
+UFPT,UFP Technologies Inc,NASDAQ
+CLDX,Celldex Therapeutics  Inc.,NASDAQ
+VC,Visteon Corporation,NASDAQ
+SEPN,Septerna  Inc.,NASDAQ
+IMNM,Immunome  Inc.,NASDAQ
+LASR,nLIGHT  Inc.,NASDAQ
+OUST,Ouster  Inc.,NASDAQ
+NEO,NeoGenomics  Inc.,NASDAQ
+FRME,First Merchants Corporation,NASDAQ
+ADUS,Addus Homecare Corp,NASDAQ
+TSAT,Telesat Corp,NASDAQ
+ATEX,Anterix Inc.,NASDAQ
+DGII,Digi International Inc.,NASDAQ
+SYBT,Stock Yards Bancorp Inc,NASDAQ
+ALMR,Alamar Biosciences Inc,NASDAQ
+PPTA,Perpetua Resources Corp.,NASDAQ
+NLST,Netlist Inc,NASDAQ
+MFP,Midera Food Processing Inc,NASDAQ
+NVTS,Navitas Semiconductor Corporation,NASDAQ
+SONO,Sonos  Inc.,NASDAQ
+CLOV,Clover Health Investments  Corp.,NASDAQ
+TRVI,Trevi Therapeutics  Inc.,NASDAQ
+MBIN,Merchants Bancorp,NASDAQ
+BUSE,First Busey Corporation,NASDAQ
+ECPG,Encore Capital Group  Inc.,NASDAQ
+HRMY,Harmony Biosciences Holdings  Inc.,NASDAQ
+FTRE,Fortrea Holdings Inc,NASDAQ
+DOO,BRP Inc.,NASDAQ
+CNXN,PC Connection  Inc.,NASDAQ
+ESTA,Establishment Labs Holdings Inc.,NASDAQ
+COHU,Cohu  Inc.,NASDAQ
+COAG,HEMAB THERAPEUTICS HOLDINGS  INC.,NASDAQ
+BULL,Webull Corp,NASDAQ
+TRAX,First Tracks Biotherapeutics Inc,NASDAQ
+TOP,TOP Financial Group Limited,NASDAQ
+ALM,Almonty Industries Inc.,NASDAQ
+ETON,Eton Pharmaceuticals Inc,NASDAQ
+AZTA,Azenta  Inc.,NASDAQ
+NCNO,nCino  Inc.,NASDAQ
+KC,Kingsoft Cloud Holdings Ltd ADR,NASDAQ
+AGLT,Agility Robotics  Inc.,NASDAQ
+PURR,Hyperliquid Strategies Inc,NASDAQ
+KRSA,Korsana Biosciences  Inc.,NASDAQ
+SRCE,1st Source Corporation,NASDAQ
+CHRN,Chronoscale Corp,NASDAQ
+ZYME,Zymeworks Inc.,NASDAQ
+NWBI,Northwest Bancshares Inc,NASDAQ
+EFSC,Enterprise Financial Services Corp,NASDAQ
+NESR,National Energy Services Reunited Corp.,NASDAQ
+RXRX,Recursion Pharmaceuticals  Inc.,NASDAQ
+QS,QuantumScape Corporation,NASDAQ
+MRVI,Maravai Lifesciences Holdings  Inc.,NASDAQ
+CNXC,Concentrix Corporation,NASDAQ
+FORTY,Formula Systems 1985 Ltd ADR,NASDAQ
+AUPH,Aurinia Pharmaceuticals Inc.,NASDAQ
+AGIO,Agios Pharmaceuticals  Inc.,NASDAQ
 FIVN,Five9  Inc.,NASDAQ
-PRGS,Progress Software Corp,NASDAQ
-MQ,Marqeta  Inc.,NASDAQ
-STBA,S&T Bancorp Inc,NASDAQ
-HAPN,Happen  Inc.,NASDAQ
-PRDO,Perdoceo Education Corporation,NASDAQ
+ULCC,Frontier Group Holdings  Inc.,NASDAQ
+MARA,MARA Holdings  Inc.,NASDAQ
+MAZE,Maze Therapeutics  Inc.,NASDAQ
+IOSP,Innospec Inc,NASDAQ
+NYAX,Nayax Ltd.,NASDAQ
+NMRK,Newmark Group Inc,NASDAQ
+KARO,Karooooo Ltd,NASDAQ
+CRCT,Cricut  Inc.,NASDAQ
+BCRX,BioCryst Pharmaceuticals  Inc.,NASDAQ
+ABSI,Absci Corp,NASDAQ
+RARE,Ultragenyx Pharmaceutical Inc.,NASDAQ
+SDGR,Schrodinger Inc,NASDAQ
+INTR,Inter & Co Inc,NASDAQ
+DHC,Diversified Healthcare Trust,NASDAQ
+CHCO,City Holding Co,NASDAQ
+BLKB,Blackbaud  Inc.,NASDAQ
+WAFD,WaFd Inc,NASDAQ
+MCRI,Monarch Casino & Resort  Inc.,NASDAQ
+KLRA,Kailera Therapeutics Inc,NASDAQ
+VIR,Vir Biotechnology  Inc.,NASDAQ
+TYRA,Tyra Biosciences  Inc.,NASDAQ
+WEN,Wendy's Co,NASDAQ
+ADRX,ADARx Pharmaceuticals  Inc.,NASDAQ
+BTSGU,BrightSpring Health Services Units,NASDAQ
+TBBK,Bancorp Inc,NASDAQ
+MGRT,Mega Fortune Co Ltd,NASDAQ
+DRVN,Driven Brands Holdings Inc.,NASDAQ
+TILE,Interface  Inc.,NASDAQ
+WGS,Genedx Holdings Corp,NASDAQ
+LBTYA,Liberty Global Ltd Class A,NASDAQ
+NN,NextNav Inc.,NASDAQ
+RDWR,Radware Ltd.,NASDAQ
+ZBIO,Zenas BioPharma  Inc.,NASDAQ
+GRFS,Grifols  S.A. ADR,NASDAQ
 UCTT,Ultra Clean Holdings Inc,NASDAQ
+UPBD,Upbound Group  Inc.,NASDAQ
+IEP,Icahn Enterprises Units,NASDAQ
+HCSG,Healthcare Services Group  Inc.,NASDAQ
+GABC,German American Bancorp Inc,NASDAQ
+JJSF,J&J Snack Foods Corp,NASDAQ
+ZD,Ziff Davis Inc,NASDAQ
+RBCAA,Republic Bancorp Inc,NASDAQ
+PRDO,Perdoceo Education Corporation,NASDAQ
+ADEA,Adeia Inc.,NASDAQ
+RUN,Sunrun Inc,NASDAQ
+IQMX,Iqm Quantum Computers Oyj ADR,NASDAQ
+GENB,Generate Biomedicines Inc,NASDAQ
+STBA,S&T Bancorp Inc,NASDAQ
+IMCR,Immunocore Holdings PLC ADR,NASDAQ
+CERT,Certara  Inc.,NASDAQ
+PLUG,Plug Power Inc.,NASDAQ
+MQ,Marqeta  Inc.,NASDAQ
+HSAI,Hesai Group ADR,NASDAQ
+KALU,Kaiser Aluminum Corporation,NASDAQ
+AEHR,Aehr Test Systems,NASDAQ
+CBRL,Cracker Barrel Old Country Store Inc,NASDAQ
 UPST,Upstart Holdings  Inc.,NASDAQ
 LMAT,LeMaitre Vascular  Inc.,NASDAQ
-OCFC,OceanFirst Financial Corp.,NASDAQ
-HSAI,Hesai Group ADR,NASDAQ
-HCSG,Healthcare Services Group  Inc.,NASDAQ
-PGEN,Precigen  Inc.,NASDAQ
-CBRL,Cracker Barrel Old Country Store Inc,NASDAQ
 NEXT,NextDecade Corporation,NASDAQ
-BTSGU,BrightSpring Health Services Units,NASDAQ
-CENTA,Central Garden & Pet Company Class A,NASDAQ
-RXRX,Recursion Pharmaceuticals  Inc.,NASDAQ
-RUN,Sunrun Inc,NASDAQ
-UPBD,Upbound Group  Inc.,NASDAQ
-FSUN,Firstsun Capital Bancorp,NASDAQ
-TRUP,Trupanion  Inc.,NASDAQ
-WEN,Wendy's Co,NASDAQ
-CERT,Certara  Inc.,NASDAQ
-ZD,Ziff Davis Inc,NASDAQ
-KLRA,Kailera Therapeutics Inc,NASDAQ
-GSHD,Goosehead Insurance  Inc.,NASDAQ
-ADEA,Adeia Inc.,NASDAQ
-ABSI,Absci Corp,NASDAQ
-BL,BlackLine  Inc.,NASDAQ
-ATEX,Anterix Inc.,NASDAQ
-CHRN,Chronoscale Corp,NASDAQ
-ESQ,Esquire Financial Holdings Inc,NASDAQ
-OMCL,Omnicell Inc,NASDAQ
-THRM,Gentherm Incorporated,NASDAQ
-DSGR,Distribution Solutions Group  Inc.,NASDAQ
-PAX,Patria Investments Ltd,NASDAQ
-KMTS,Kestra Medical Technologies  Ltd.,NASDAQ
-PLUG,Plug Power Inc.,NASDAQ
-DMRA,Damora Therapeutics Inc,NASDAQ
-AGLT,Agility Robotics  Inc.,NASDAQ
-NN,NextNav Inc.,NASDAQ
-NRIX,Nurix Therapeutics  Inc.,NASDAQ
-QCRH,QCR Holdings Inc,NASDAQ
-WERN,Werner Enterprises  Inc.,NASDAQ
 ANIP,ANI Pharmaceuticals  Inc.,NASDAQ
-MLCO,Melco Resorts & Entertainment Ltd ADR,NASDAQ
-SRPT,Sarepta Therapeutics  Inc.,NASDAQ
-KALU,Kaiser Aluminum Corporation,NASDAQ
-BFC,Bank First Corp,NASDAQ
-HLMN,Hillman Solutions Corp.,NASDAQ
-PSNL,Personalis  Inc.,NASDAQ
-MCHPP,Microchip Technology Dep Shs Repstg 1 20Th Pfd Conv Ser A,NASDAQ
-ETOR,eToro Group Ltd.,NASDAQ
-HOPE,Hope Bancorp Inc,NASDAQ
-PLAB,Photronics  Inc.,NASDAQ
-CNOB,ConnectOne Bancorp  Inc.,NASDAQ
-CSWC,Capital Southwest Corporation,NASDAQ
-RDWR,Radware Ltd.,NASDAQ
-QURE,uniQure N.V.,NASDAQ
-TCBK,Trico Bancshares,NASDAQ
-ADRX,ADARx Pharmaceuticals  Inc.,NASDAQ
-AMBA,Ambarella  Inc.,NASDAQ
-TYRA,Tyra Biosciences  Inc.,NASDAQ
-WWB,Windward Bio AG,NASDAQ
-WLTH,Wealthfront Corporation,NASDAQ
-MESO,Mesoblast Limited ADR,NASDAQ
-LBTYK,Liberty Global Ltd Class C,NASDAQ
-IMCR,Immunocore Holdings PLC ADR,NASDAQ
-SAFT,Safety Insurance Group Inc,NASDAQ
-EZPW,EZCORP  Inc.,NASDAQ
-RAPP,Rapport Therapeutics  Inc.,NASDAQ
-ANAB,AnaptysBio  Inc.,NASDAQ
-LKFN,Lakeland Financial Corp,NASDAQ
-RUSHB,Rush Enterprises  Inc. Class B,NASDAQ
-RUM,RUM Group Inc.,NASDAQ
-ASTH,Astrana Health  Inc.,NASDAQ
-CASH,Pathward Financial Inc,NASDAQ
-ALKT,Alkami Technology  Inc.,NASDAQ
-GENB,Generate Biomedicines Inc,NASDAQ
-ZG,Zillow Group  Inc. Class A,NASDAQ
-ICFI,ICF International  Inc.,NASDAQ
-IQMX,Iqm Quantum Computers Oyj ADR,NASDAQ
-WGS,Genedx Holdings Corp,NASDAQ
+HAPN,Happen  Inc.,NASDAQ
+NRIX,Nurix Therapeutics  Inc.,NASDAQ
+PGEN,Precigen  Inc.,NASDAQ
+CENTA,Central Garden & Pet Company Class A,NASDAQ
+ARHS,Arhaus  Inc.,NASDAQ
 HYMC,Hycroft Mining Holding Corp,NASDAQ
-PDFS,PDF Solutions  Inc.,NASDAQ
-ANDE,Andersons Inc,NASDAQ
+WWB,Windward Bio AG,NASDAQ
+TRUP,Trupanion  Inc.,NASDAQ
+STNE,StoneCo Ltd.,NASDAQ
+SRPT,Sarepta Therapeutics  Inc.,NASDAQ
+KMTS,Kestra Medical Technologies  Ltd.,NASDAQ
+DMRA,Damora Therapeutics Inc,NASDAQ
+HLMN,Hillman Solutions Corp.,NASDAQ
+QURE,uniQure N.V.,NASDAQ
+ASTH,Astrana Health  Inc.,NASDAQ
+OCFC,OceanFirst Financial Corp.,NASDAQ
+MCHPP,Microchip Technology Dep Shs Repstg 1 20Th Pfd Conv Ser A,NASDAQ
+THRM,Gentherm Incorporated,NASDAQ
+WERN,Werner Enterprises  Inc.,NASDAQ
+FSUN,Firstsun Capital Bancorp,NASDAQ
+PAX,Patria Investments Ltd,NASDAQ
+WLTH,Wealthfront Corporation,NASDAQ
+XRAY,DENTSPLY SIRONA Inc.,NASDAQ
+CTY,City Therapeutics  Inc.,NASDAQ
+GSHD,Goosehead Insurance  Inc.,NASDAQ
+ESQ,Esquire Financial Holdings Inc,NASDAQ
 PRCT,PROCEPT BioRobotics Corporation,NASDAQ
-NBTX,Nanobiotix SA ADR,NASDAQ
-IMOS,ChipMOS Technologies Inc ADR,NASDAQ
-URGN,UroGen Pharma Ltd.,NASDAQ
+RUM,RUM Group Inc.,NASDAQ
+CSWC,Capital Southwest Corporation,NASDAQ
+AMBA,Ambarella  Inc.,NASDAQ
+OMCL,Omnicell Inc,NASDAQ
 NTLA,Intellia Therapeutics  Inc.,NASDAQ
-REAL,The RealReal  Inc.,NASDAQ
-CRAI,CRA International Inc,NASDAQ
-JBLU,JetBlue Airways Corporation,NASDAQ
-AMAL,Amalgamated Financial Corp,NASDAQ
-LILAK,Liberty Latin America Ltd. Class C,NASDAQ
-AEHR,Aehr Test Systems,NASDAQ
-PEBO,Peoples Bancorp Inc,NASDAQ
-MLKN,MillerKnoll  Inc.,NASDAQ
-LMRI,Lumexa Imaging Holdings  Inc.,NASDAQ
-CMPR,Cimpress PLC,NASDAQ
-GHRS,GH Research PLC,NASDAQ
-IMKTA,Ingles Markets  Incorporated,NASDAQ
-BHRB,Burke & Herbert Financial Services Corp,NASDAQ
-HUBG,Hub Group  Inc.,NASDAQ
-HIMX,Himax Technologies  Inc. ADR,NASDAQ
-PAHC,Phibro Animal Health Corp,NASDAQ
-ALHC,Alignment Healthcare  Inc.,NASDAQ
-BJRI,BJ's Restaurants Inc,NASDAQ
+LBTYK,Liberty Global Ltd Class C,NASDAQ
+PRGS,Progress Software Corp,NASDAQ
+PLAB,Photronics  Inc.,NASDAQ
 AVLN,Avalyn Pharma Inc,NASDAQ
+BFC,Bank First Corp,NASDAQ
+IMOS,ChipMOS Technologies Inc ADR,NASDAQ
+MESO,Mesoblast Limited ADR,NASDAQ
+ANAB,AnaptysBio  Inc.,NASDAQ
+ICFI,ICF International  Inc.,NASDAQ
+AAPG,Ascentage Pharma Group International ADR,NASDAQ
+SAFT,Safety Insurance Group Inc,NASDAQ
+FRMI,Fermi Inc,NASDAQ
+NBTX,Nanobiotix SA ADR,NASDAQ
+TCBK,Trico Bancshares,NASDAQ
+QCRH,QCR Holdings Inc,NASDAQ
+RAPP,Rapport Therapeutics  Inc.,NASDAQ
+ALVO,Alvotech SA,NASDAQ
+EZPW,EZCORP  Inc.,NASDAQ
+BL,BlackLine  Inc.,NASDAQ
+ANDE,Andersons Inc,NASDAQ
+HOPE,Hope Bancorp Inc,NASDAQ
+CNOB,ConnectOne Bancorp  Inc.,NASDAQ
+YSWY,Yesway Inc,NASDAQ
+CRAI,CRA International Inc,NASDAQ
+PDFS,PDF Solutions  Inc.,NASDAQ
+JBLU,JetBlue Airways Corporation,NASDAQ
+REAL,The RealReal  Inc.,NASDAQ
+BJRI,BJ's Restaurants Inc,NASDAQ
+EYE,National Vision Holdings  Inc.,NASDAQ
+CASH,Pathward Financial Inc,NASDAQ
+MLCO,Melco Resorts & Entertainment Ltd ADR,NASDAQ
+ETOR,eToro Group Ltd.,NASDAQ
+SOUN,SoundHound AI  Inc.,NASDAQ
+URGN,UroGen Pharma Ltd.,NASDAQ
+RUSHB,Rush Enterprises  Inc. Class B,NASDAQ
+LMRI,Lumexa Imaging Holdings  Inc.,NASDAQ
+ZG,Zillow Group  Inc. Class A,NASDAQ
+LILAK,Liberty Latin America Ltd. Class C,NASDAQ
+GPCR,Structure Therapeutics Inc. ADR,NASDAQ
+LKFN,Lakeland Financial Corp,NASDAQ
+LBRX,LB Pharmaceuticals Inc,NASDAQ
+VOR,Vor Biopharma Inc.,NASDAQ
+MNKD,MannKind Corporation,NASDAQ
+BHRB,Burke & Herbert Financial Services Corp,NASDAQ
+ALNT,Allient Inc,NASDAQ
+HROW,Harrow  Inc.,NASDAQ
+CMPS,Compass Pathways PLC ADR,NASDAQ
+ALHC,Alignment Healthcare  Inc.,NASDAQ
+TSHA,Taysha Gene Therapies  Inc.,NASDAQ
+GHRS,GH Research PLC,NASDAQ
+CMPR,Cimpress PLC,NASDAQ
+INNV,InnovAge Holding Corp,NASDAQ
+HIMX,Himax Technologies  Inc. ADR,NASDAQ
+NVCR,NovoCure Limited,NASDAQ
+IMKTA,Ingles Markets  Incorporated,NASDAQ
+PAHC,Phibro Animal Health Corp,NASDAQ
+AMAL,Amalgamated Financial Corp,NASDAQ
+PEBO,Peoples Bancorp Inc,NASDAQ
+PLPC,Preformed Line Products Co,NASDAQ
+PONY,Pony AI Inc ADR,NASDAQ
+INVA,Innoviva  Inc.,NASDAQ
+QQQX,Nuveen Nasdaq 100 Dynamic Overwrite Fund,NASDAQ
+NVAX,Novavax  Inc.,NASDAQ
+BLBD,Blue Bird Corporation,NASDAQ
+TRS,TriMas Corporation,NASDAQ
+ALKT,Alkami Technology  Inc.,NASDAQ
+CRSR,Corsair Gaming Inc,NASDAQ
+ASST,Strive Inc,NASDAQ
+HUBG,Hub Group  Inc.,NASDAQ
+MLKN,MillerKnoll  Inc.,NASDAQ
+STAA,STAAR Surgical Company,NASDAQ
+JBIO,Jade Biosciences  Inc.,NASDAQ
+SEDG,SolarEdge Technologies  Inc.,NASDAQ
+WABC,Westamerica Bancorp,NASDAQ
+MLYS,Mineralys Therapeutics  Inc.,NASDAQ
+MLTX,MoonLake Immunotherapeutics,NASDAQ
+DMLP,Dorchester Minerals Units,NASDAQ
+CLSK,CleanSpark  Inc.,NASDAQ
+LIME,Neutron Holdings Inc,NASDAQ
 OPK,OPKO Health  Inc.,NASDAQ
 GIII,G-III Apparel Group  Ltd.,NASDAQ
-SOUN,SoundHound AI  Inc.,NASDAQ
-CMPS,Compass Pathways PLC ADR,NASDAQ
-MLYS,Mineralys Therapeutics  Inc.,NASDAQ
-WABC,Westamerica Bancorp,NASDAQ
-TSHA,Taysha Gene Therapies  Inc.,NASDAQ
-TNDM,Tandem Diabetes Care  Inc.,NASDAQ
-LBRX,LB Pharmaceuticals Inc,NASDAQ
-EYE,National Vision Holdings  Inc.,NASDAQ
-TRS,TriMas Corporation,NASDAQ
-CLSK,CleanSpark  Inc.,NASDAQ
-CRSR,Corsair Gaming Inc,NASDAQ
-YSWY,Yesway Inc,NASDAQ
-QQQX,Nuveen Nasdaq 100 Dynamic Overwrite Fund,NASDAQ
-INVA,Innoviva  Inc.,NASDAQ
-DMLP,Dorchester Minerals Units,NASDAQ
-NVCR,NovoCure Limited,NASDAQ
-ALVO,Alvotech SA,NASDAQ
-PLPC,Preformed Line Products Co,NASDAQ
-NVAX,Novavax  Inc.,NASDAQ
-FRMI,Fermi Inc,NASDAQ
-HBT,HBT Financial Inc,NASDAQ
-FMBH,First Mid Bancshares Inc,NASDAQ
-VOR,Vor Biopharma Inc.,NASDAQ
-ALNT,Allient Inc,NASDAQ
-GPCR,Structure Therapeutics Inc. ADR,NASDAQ
-SEDG,SolarEdge Technologies  Inc.,NASDAQ
-MNKD,MannKind Corporation,NASDAQ
-OCUL,Ocular Therapeutix  Inc.,NASDAQ
-SATA,Strive Perp Var Rate Pref Shs Series A,NASDAQ
-AMPH,Amphastar Pharmaceuticals  Inc.,NASDAQ
-INNV,InnovAge Holding Corp,NASDAQ
-KARD,Kardigan Inc,NASDAQ
-AAPG,Ascentage Pharma Group International ADR,NASDAQ
-UFCS,United Fire Group Inc,NASDAQ
-SHLS,Shoals Technologies Group  Inc.,NASDAQ
-STRF,Strategy 10 00 Perpetual Strife Prf Shs Series A,NASDAQ
-WB,Weibo Corp ADR,NASDAQ
-PGY,Pagaya Technologies Ltd.,NASDAQ
-LIME,Neutron Holdings Inc,NASDAQ
-SLN,Silence Therapeutics PLC ADR,NASDAQ
-CTBI,Community Trust Bancorp  Inc.,NASDAQ
-BAND,Bandwidth Inc.,NASDAQ
-STAA,STAAR Surgical Company,NASDAQ
-PNTG,The Pennant Group  Inc.,NASDAQ
-JBIO,Jade Biosciences  Inc.,NASDAQ
-JCAP,Jefferson Capital Inc,NASDAQ
-OSBC,Old Second Bancorp  Inc,NASDAQ
-ATLC,Atlanticus Holdings Corp,NASDAQ
-PONY,Pony AI Inc ADR,NASDAQ
-HROW,Harrow  Inc.,NASDAQ
-OPRA,Opera Ltd ADR,NASDAQ
-TH,Target Hospitality Corp.,NASDAQ
-PWP,Perella Weinberg Partners,NASDAQ
-BITF,Bitfarms Ltd,NASDAQ
-CRON,Cronos Group Inc.,NASDAQ
-OPEN,Opendoor Technologies Inc.,NASDAQ
-PFBC,Preferred Bank,NASDAQ
-WBTN,Webtoon Entertainment Inc,NASDAQ
-INBX,Inhibrx Biosciences Inc,NASDAQ
-STRA,Strategic Education  Inc.,NASDAQ
-RPD,Rapid7  Inc.,NASDAQ
-GO,Grocery Outlet Holding Corp.,NASDAQ
-CBLL,CeriBell  Inc.,NASDAQ
-GDYN,Grid Dynamics Holdings  Inc.,NASDAQ
-BRKRP,Bruker 6 375 Mandatory Convertible Preference Shares Ser A,NASDAQ
-MLTX,MoonLake Immunotherapeutics,NASDAQ
-NUTX,Nutex Health Inc,NASDAQ
-NHP,National Healthcare Properties  Inc.,NASDAQ
-SBGI,Sinclair  Inc.,NASDAQ
-EVCM,EverCommerce Inc,NASDAQ
-RDVT,Red Violet Inc,NASDAQ
-CCEC,Capital Clean Energy Carriers Corp,NASDAQ
-SIBN,SI-BONE  Inc.,NASDAQ
-ATEC,Alphatec Holdings  Inc.,NASDAQ
-CTY,City Therapeutics  Inc.,NASDAQ
-SGP,SpyGlass Pharma  Inc.,NASDAQ
-INOD,Innodata Inc.,NASDAQ
-DRTS,Alpha Tau Medical Ltd,NASDAQ
-NKTR,Nektar Therapeutics,NASDAQ
-MSEX,Middlesex Water Company,NASDAQ
-AMSC,American Superconductor Corp,NASDAQ
-HFWA,Heritage Financial Corp,NASDAQ
-IART,Integra LifeSciences Holdings Corporation,NASDAQ
-LQDT,Liquidity Services Inc,NASDAQ
-NSSC,NAPCO Security Technologies  Inc.,NASDAQ
-DJT,Trump Media & Technology Group Corp.,NASDAQ
-NBN,Northeast Bank,NASDAQ
-SPTX,Seaport Therapeutics Inc,NASDAQ
 QUBT,Quantum Computing Inc.,NASDAQ
-OMER,Omeros Corporation,NASDAQ
-IRMD,IRADIMED CORPORATION,NASDAQ
-SMPL,The Simply Good Foods Company,NASDAQ
-QNST,QuinStreet Inc,NASDAQ
-HLIT,Harmonic Inc.,NASDAQ
-XPEL,XPEL  Inc.,NASDAQ
-OCSL,Oaktree Specialty Lending Corp,NASDAQ
-FRNM,Freenome  Inc.,NASDAQ
-AIIR,Air Global PLC,NASDAQ
-WLDN,Willdan Group  Inc.,NASDAQ
-UVSP,Univest Financial Corp,NASDAQ
-HBNB,Hotel101 Global Holdings Corp,NASDAQ
-AHG,Akso Health Group ADR,NASDAQ
-AFYA,Afya Limited,NASDAQ
-UPWK,Upwork Inc.,NASDAQ
-HBNC,Horizon Bancorp Inc,NASDAQ
-AHCO,AdaptHealth Corp.,NASDAQ
-WRD,WeRide Inc ADR,NASDAQ
-FSBC,Five Star Bancorp,NASDAQ
-IMTX,Immatics N.V.,NASDAQ
-LCID,Lucid Group  Inc.,NASDAQ
-MBWM,Mercantile Bank Corporation,NASDAQ
-SVRA,Savara Inc.,NASDAQ
-SBET,Sharplink Inc,NASDAQ
-IGIC,International General Insurance Holdings Ltd,NASDAQ
-LGIH,LGI Homes  Inc.,NASDAQ
-EGBN,Eagle Bancorp  Inc.,NASDAQ
-OIG,Orion180 Insurance Group Inc.,NASDAQ
-CSTL,Castle Biosciences  Inc.,NASDAQ
-MCBS,Metrocity Bankshares Inc,NASDAQ
-BFST,Business First Bancshares Inc,NASDAQ
-APOG,Apogee Enterprises  Inc.,NASDAQ
-CCNE,CNB Financial Corp,NASDAQ
-GT,Goodyear Tire & Rubber Co,NASDAQ
-ELE,Elemental Royalty Corp,NASDAQ
-FVNNU,Future Vision II Acquisition Units,NASDAQ
-CFFN,Capitol Federal Financial Inc,NASDAQ
-SWIM,Latham Group Inc,NASDAQ
-EVER,EverQuote  Inc.,NASDAQ
-ICHR,Ichor Holdings  Ltd.,NASDAQ
-GLIBK,Liberty Capital Corporation Series C,NASDAQ
-CAC,Camden National Corp,NASDAQ
-RJET,Republic Airways Holdings Inc.,NASDAQ
+RPD,Rapid7  Inc.,NASDAQ
+OCUL,Ocular Therapeutix  Inc.,NASDAQ
+PNTG,The Pennant Group  Inc.,NASDAQ
+HBT,HBT Financial Inc,NASDAQ
+PGY,Pagaya Technologies Ltd.,NASDAQ
+UFCS,United Fire Group Inc,NASDAQ
+KARD,Kardigan Inc,NASDAQ
+FMBH,First Mid Bancshares Inc,NASDAQ
+TH,Target Hospitality Corp.,NASDAQ
+SLN,Silence Therapeutics PLC ADR,NASDAQ
+BAND,Bandwidth Inc.,NASDAQ
+AMPH,Amphastar Pharmaceuticals  Inc.,NASDAQ
+INBX,Inhibrx Biosciences Inc,NASDAQ
+AMSC,American Superconductor Corp,NASDAQ
+BRKRP,Bruker 6 375 Mandatory Convertible Preference Shares Ser A,NASDAQ
+WBTN,Webtoon Entertainment Inc.,NASDAQ
+CCEC,Capital Clean Energy Carriers Corp,NASDAQ
+WB,Weibo Corp ADR,NASDAQ
+CTBI,Community Trust Bancorp  Inc.,NASDAQ
+BITF,Bitfarms Ltd,NASDAQ
+PWP,Perella Weinberg Partners,NASDAQ
+SHLS,Shoals Technologies Group  Inc.,NASDAQ
+CRON,Cronos Group Inc.,NASDAQ
+NUTX,Nutex Health Inc,NASDAQ
+GDYN,Grid Dynamics Holdings  Inc.,NASDAQ
+CBIO,Crescent Biopharma  Inc.,NASDAQ
+RDVT,Red Violet Inc,NASDAQ
+SGP,SpyGlass Pharma  Inc.,NASDAQ
+STRF,Strategy 10 00 Perpetual Strife Prf Shs Series A,NASDAQ
+NHP,National Healthcare Properties  Inc.,NASDAQ
+SPTX,Seaport Therapeutics Inc,NASDAQ
+SIBN,SI-BONE  Inc.,NASDAQ
+SBGI,Sinclair  Inc.,NASDAQ
+OSBC,Old Second Bancorp  Inc,NASDAQ
+CBLL,CeriBell  Inc.,NASDAQ
 VSTM,Verastem Inc,NASDAQ
-UNIT,Uniti Group Inc (Delaware),NASDAQ
-CRVS,Corvus Pharmaceuticals  Inc.,NASDAQ
-CNL,Collective Mining Ltd.,NASDAQ
-CYRX,Cryoport  Inc.,NASDAQ
-CRTO,Criteo SA,NASDAQ
-MRTN,Marten Transport  Ltd.,NASDAQ
-AVO,Mission Produce Inc,NASDAQ
-FLNC,Fluence Energy Inc,NASDAQ
-TRNS,Transcat  Inc.,NASDAQ
-TRST,TrustCo Bank Corp NY,NASDAQ
-ROCK,Gibraltar Industries  Inc.,NASDAQ
-AKTS,Aktis Oncology Inc,NASDAQ
-NBBK,NB Bancorp Inc,NASDAQ
-WINA,Winmark Corporation,NASDAQ
-BMBL,Bumble Inc.,NASDAQ
-HPK,Highpeak Energy Inc,NASDAQ
-BLMN,Bloomin' Brands  Inc.,NASDAQ
-TMC,TMC the metals company Inc.,NASDAQ
-ODTX,Odyssey Therapeutics Inc,NASDAQ
-WLFC,Willis Lease Finance Corporation,NASDAQ
-HAFC,Hanmi Financial Corp,NASDAQ
-SENEA,Seneca Foods Corporation Class A,NASDAQ
-PUBM,PubMatic  Inc.,NASDAQ
-SCSC,ScanSource  Inc.,NASDAQ
-PLTK,Playtika Holding Corp,NASDAQ
-HEPS,D-Market Elektronik Hizmetler ve Ticaret A.S. ADR,NASDAQ
-ITRN,Ituran Location and Control Ltd,NASDAQ
-BVS,Bioventus Inc.,NASDAQ
+DRTS,Alpha Tau Medical Ltd,NASDAQ
+NSSC,NAPCO Security Technologies  Inc.,NASDAQ
+ATLC,Atlanticus Holdings Corp,NASDAQ
+HLIT,Harmonic Inc.,NASDAQ
+WLDN,Willdan Group  Inc.,NASDAQ
+CSTL,Castle Biosciences  Inc.,NASDAQ
+STRA,Strategic Education  Inc.,NASDAQ
+JCAP,Jefferson Capital Inc,NASDAQ
+MSEX,Middlesex Water Company,NASDAQ
+QNST,QuinStreet Inc,NASDAQ
+NKTR,Nektar Therapeutics,NASDAQ
+SMPL,The Simply Good Foods Company,NASDAQ
+OMER,Omeros Corporation,NASDAQ
+PFBC,Preferred Bank,NASDAQ
+ATEC,Alphatec Holdings  Inc.,NASDAQ
 OBX,Obsidian Therapeutics  Inc,NASDAQ
-DAKT,Daktronics Inc,NASDAQ
-SNDX,Syndax Pharmaceuticals  Inc.,NASDAQ
-LTGO,Latigo Biotherapeutics  Inc.,NASDAQ
-BBNX,Beta Bionics  Inc.,NASDAQ
-GTM,ZoomInfo Technologies Inc.,NASDAQ
+DJT,Trump Media & Technology Group Corp.,NASDAQ
+ELE,Elemental Royalty Corp,NASDAQ
+LCID,Lucid Group  Inc.,NASDAQ
+TNDM,Tandem Diabetes Care  Inc.,NASDAQ
+GO,Grocery Outlet Holding Corp.,NASDAQ
+XPEL,XPEL  Inc.,NASDAQ
+ODTX,Odyssey Therapeutics Inc,NASDAQ
+INOD,Innodata Inc.,NASDAQ
+AHCO,AdaptHealth Corp.,NASDAQ
+FRNM,Freenome  Inc.,NASDAQ
+HBNB,Hotel101 Global Holdings Corp,NASDAQ
+LQDT,Liquidity Services Inc,NASDAQ
+SATA,Strive Perp Var Rate Pref Shs Series A,NASDAQ
+NBN,Northeast Bank,NASDAQ
+SWIM,Latham Group Inc,NASDAQ
+AIIR,Air Global PLC,NASDAQ
+HFWA,Heritage Financial Corp,NASDAQ
+WRD,WeRide Inc ADR,NASDAQ
+CRVS,Corvus Pharmaceuticals  Inc.,NASDAQ
+IRMD,IRADIMED CORPORATION,NASDAQ
 PRME,Prime Medicine  Inc.,NASDAQ
-ASTE,Astec Industries  Inc.,NASDAQ
-AIP,Arteris Inc,NASDAQ
-OSPN,OneSpan Inc.,NASDAQ
-STRD,Strategy 10 00 Perpetual Stride Prf Shs Series A,NASDAQ
-FRBT,Forbright Inc,NASDAQ
-FMNB,Farmers National Banc Corp,NASDAQ
-HELE,Helen of Troy Ltd,NASDAQ
-THFF,First Financial Corp,NASDAQ
-KIDS,OrthoPediatrics Corp,NASDAQ
+EVCM,EverCommerce Inc,NASDAQ
+AHG,Akso Health Group ADR,NASDAQ
+IMTX,Immatics N.V.,NASDAQ
+OCSL,Oaktree Specialty Lending Corp,NASDAQ
+OPEN,Opendoor Technologies Inc.,NASDAQ
+TRNS,Transcat  Inc.,NASDAQ
+RJET,Republic Airways Holdings Inc.,NASDAQ
+EVER,EverQuote  Inc.,NASDAQ
+CYRX,Cryoport  Inc.,NASDAQ
+UVSP,Univest Financial Corp,NASDAQ
+ICHR,Ichor Holdings  Ltd.,NASDAQ
+IART,Integra LifeSciences Holdings Corporation,NASDAQ
+TMC,TMC the metals company Inc.,NASDAQ
+OIG,Orion180 Insurance Group Inc.,NASDAQ
+AKTS,Aktis Oncology Inc,NASDAQ
+AVO,Mission Produce Inc,NASDAQ
+LTGO,Latigo Biotherapeutics  Inc.,NASDAQ
+GT,Goodyear Tire & Rubber Co,NASDAQ
 IRWD,Ironwood Pharmaceuticals  Inc.,NASDAQ
-VERB,Verb Technology Company Inc,NASDAQ
-MGTX,MeiraGTx Holdings PLC,NASDAQ
-NANO,Forge Nano Holdings  Inc,NASDAQ
-UROY,Uranium Royalty Corp,NASDAQ
-KEEL,Keel Infrastructure Corp,NASDAQ
-SIFY,Sify Technologies Ltd ADR,NASDAQ
-ORIC,ORIC Pharmaceuticals  Inc.,NASDAQ
-TASK,Taskus Inc,NASDAQ
-MPB,Mid Penn Bancorp Inc,NASDAQ
-TRIP,TripAdvisor  Inc.,NASDAQ
-STRK,Strategy 8 00 Perpetual Strike Prf Shs Series A,NASDAQ
-CCBG,Capital City Bank Group Inc,NASDAQ
-RIGL,Rigel Pharmaceuticals  Inc.,NASDAQ
-BTDR,Bitdeer Technologies Group,NASDAQ
-NWCL,newcleo plc,NASDAQ
-IVA,Inventiva SA ADR,NASDAQ
-NWPX,NWPX Infrastructure  Inc.,NASDAQ
-MTRI,Mentari Therapeutics  Inc.,NASDAQ
 BBTX,Bambusa Therapeutics  Inc.,NASDAQ
-CHY,Calamos Convertible and High Income Closed Fund,NASDAQ
-FCBC,First Community Bankshares Inc,NASDAQ
-CTKB,Cytek Biosciences  Inc.,NASDAQ
-MFIC,MidCap Financial Investment Corp,NASDAQ
-GSBC,Great Southern Bancorp Inc,NASDAQ
-PHAR,Pharming Group N.V. ADR,NASDAQ
-VISN,Vistance Networks Inc,NASDAQ
-WEST,Westrock Coffee Co,NASDAQ
-HTBK,Heritage Commerce Corp,NASDAQ
-ORRF,Orrstown Financial Services Inc,NASDAQ
-VMET,Versamet Royalties Corporation,NASDAQ
-GDRX,GoodRx Holdings  Inc.,NASDAQ
-HSTM,HealthStream  Inc.,NASDAQ
+APOG,Apogee Enterprises  Inc.,NASDAQ
+IGIC,International General Insurance Holdings Ltd,NASDAQ
+MRTN,Marten Transport  Ltd.,NASDAQ
+FVNNU,Future Vision II Acquisition Units,NASDAQ
+HBNC,Horizon Bancorp Inc,NASDAQ
+CNL,Collective Mining Ltd.,NASDAQ
+ITRN,Ituran Location and Control Ltd,NASDAQ
+FSBC,Five Star Bancorp,NASDAQ
+HPK,Highpeak Energy Inc,NASDAQ
+SVRA,Savara Inc.,NASDAQ
+PUBM,PubMatic  Inc.,NASDAQ
+MBWM,Mercantile Bank Corporation,NASDAQ
+BLMN,Bloomin' Brands  Inc.,NASDAQ
+CRTO,Criteo SA,NASDAQ
+MCBS,Metrocity Bankshares Inc,NASDAQ
+AFYA,Afya Limited,NASDAQ
+BFST,Business First Bancshares Inc,NASDAQ
+UPWK,Upwork Inc.,NASDAQ
+EGBN,Eagle Bancorp  Inc.,NASDAQ
+FLNC,Fluence Energy Inc,NASDAQ
+SENEA,Seneca Foods Corporation Class A,NASDAQ
+CCNE,CNB Financial Corp,NASDAQ
+GTM,ZoomInfo Technologies Inc.,NASDAQ
+UROY,Uranium Royalty Corp,NASDAQ
+UNIT,Uniti Group Inc (Delaware),NASDAQ
 LXRX,Lexicon Pharmaceuticals  Inc.,NASDAQ
-CLMB,Climb Global Solutions Inc,NASDAQ
-DCBO,Docebo Inc.,NASDAQ
-MITK,Mitek Systems Inc,NASDAQ
-ALRS,Alerus Financial Corp,NASDAQ
-AURA,Aura Biosciences  Inc.,NASDAQ
-SLDB,Solid Biosciences Inc,NASDAQ
-SWBI,Smith & Wesson Brands Inc,NASDAQ
-WOOF,Petco Health and Wellness Company Inc,NASDAQ
-CHI,Calamos Convertible Opportunities and Income Closed Fund,NASDAQ
-APPS,Digital Turbine  Inc.,NASDAQ
+SBET,Sharplink Inc,NASDAQ
+CFFN,Capitol Federal Financial Inc,NASDAQ
 PSQL,Pasqal Holding SA,NASDAQ
-EVLV,Evolv Technologies Holdings  Inc.,NASDAQ
-RCBC,River City Bank,NASDAQ
-ADSE,ADS-TEC Energy PLC,NASDAQ
-LZ,LegalZoom.com  Inc.,NASDAQ
-NXDR,Nextdoor Holdings  Inc.,NASDAQ
-FWRG,First Watch Restaurant Group  Inc.,NASDAQ
-PGC,Peapack-Gladstone Financial Corp,NASDAQ
-IBCP,Independent Bank Corp,NASDAQ
-IBEX,Ibex Ltd,NASDAQ
-APEI,American Public Education  Inc.,NASDAQ
-TIGR,UP Fintech Holding Limited ADR,NASDAQ
-PSEC,Prospect Capital Corporation,NASDAQ
-HTLD,Heartland Express Inc,NASDAQ
-SCZM,Santacruz Silver Mining Ltd.,NASDAQ
-PSIX,Power Solutions International  Inc.,NASDAQ
-ARDX,Ardelyx  Inc.,NASDAQ
-SPFI,South Plains Financial Inc,NASDAQ
-KURA,Kura Oncology  Inc.,NASDAQ
-FISI,Financial Institutions Inc,NASDAQ
-DDI,DoubleDown Interactive Co Ltd ADR,NASDAQ
-MLAB,Mesa Laboratories  Inc.,NASDAQ
-GLUE,Monte Rosa Therapeutics  Inc.,NASDAQ
-DSP,Viant Technology Inc,NASDAQ
-GPRE,Green Plains Inc.,NASDAQ
-COLL,Collegium Pharmaceutical  Inc.,NASDAQ
-AEBI,Aebi Schmidt Holding AG,NASDAQ
-FDUS,Fidus Investment Corp,NASDAQ
-OMDA,Omada Health  Inc.,NASDAQ
-OABI,OmniAb Inc,NASDAQ
-ATTO,Attovia Therapeutics Inc,NASDAQ
-AOSL,Alpha and Omega Semiconductor Limited,NASDAQ
+CAC,Camden National Corp,NASDAQ
+OSPN,OneSpan Inc.,NASDAQ
+GLIBK,Liberty Capital Corporation Series C,NASDAQ
+ORIC,ORIC Pharmaceuticals  Inc.,NASDAQ
+SNDX,Syndax Pharmaceuticals  Inc.,NASDAQ
+MTRI,Mentari Therapeutics  Inc.,NASDAQ
+BMBL,Bumble Inc.,NASDAQ
+WLFC,Willis Lease Finance Corporation,NASDAQ
+HEPS,D-Market Elektronik Hizmetler ve Ticaret A.S. ADR,NASDAQ
+DAKT,Daktronics Inc,NASDAQ
+ROCK,Gibraltar Industries  Inc.,NASDAQ
+LGIH,LGI Homes  Inc.,NASDAQ
+TASK,Taskus Inc,NASDAQ
+NBBK,NB Bancorp Inc,NASDAQ
 IAM,Iambic Therapeutics  Inc.,NASDAQ
-ULH,Universal Logistics Holdings  Inc. (Nevada),NASDAQ
-VREX,Varex Imaging Corporation,NASDAQ
-KPLT,Katapult Holdings  Inc.,NASDAQ
-NVCT,Nuvectis Pharma Inc,NASDAQ
-DJCO,Daily Journal Corp,NASDAQ
-INMD,InMode Ltd.,NASDAQ
-SMBC,Southern Missouri Bancorp Inc,NASDAQ
-OLMA,Olema Oncology  Inc.,NASDAQ
-CCSI,Consensus Cloud Solutions Inc,NASDAQ
-CGBD,Carlyle Secured Lending Inc,NASDAQ
-FOXF,Fox Factory Holding Corp.,NASDAQ
-BBSI,Barrett Business Services Inc,NASDAQ
-SGMT,Sagimet Biosciences Inc.,NASDAQ
-NFEGP,New Fortress Energy Mandatorily Convertible Prf Shs Series A,NASDAQ
-SVC,Service Properties Trust,NASDAQ
-HELP,Helus Pharma Inc.,NASDAQ
-SHBI,Shore Bancshares Inc,NASDAQ
-SABR,Sabre Corporation,NASDAQ
-PICS,Pics NV,NASDAQ
-WASH,Washington Trust Bancorp Inc,NASDAQ
-JBSS,John B. Sanfilippo & Son  Inc.,NASDAQ
-LEGH,Legacy Housing Corp (Texas),NASDAQ
-VNET,VNET Group  Inc. ADR,NASDAQ
-SCHL,Scholastic Corporation,NASDAQ
-VRSA,Versa Bancorp,NASDAQ
-TRON,TRON Inc,NASDAQ
-PFIS,Peoples Financial Services Corp,NASDAQ
-RIBBU,Ribbon Acquisition Units,NASDAQ
-ANNX,Annexon  Inc.,NASDAQ
-NUAI,New Era Energy & Digital Inc,NASDAQ
-AROW,Arrow Financial Corp,NASDAQ
-APC,Arko Petroleum Corp,NASDAQ
-CASS,Cass Information Systems Inc,NASDAQ
-PZZA,Papa John's International  Inc.,NASDAQ
-JANX,Janux Therapeutics  Inc.,NASDAQ
-ARRY,Array Technologies Inc,NASDAQ
-RRBI,Red River Bancshares Inc,NASDAQ
-LINC,Lincoln Educational Services Corp,NASDAQ
-DCTH,Delcath Systems Inc,NASDAQ
-BCAL,California Bancorp,NASDAQ
-POET,POET Technologies Inc,NASDAQ
-CD,Chaince Digital Holdings Inc,NASDAQ
-ACNB,ACNB Corp,NASDAQ
-CBNK,Capital Bancorp Inc,NASDAQ
-BUUU,BUUU Group Ltd,NASDAQ
-DMIIU,Drugs Made In America Acquisition II Units,NASDAQ
-QUIT,Achieve Life Sciences  Inc.,NASDAQ
-CEVA,Ceva  Inc.,NASDAQ
-RSVR,Reservoir Media Inc,NASDAQ
-SRZN,Surrozen  Inc.,NASDAQ
+GLUE,Monte Rosa Therapeutics  Inc.,NASDAQ
+BVS,Bioventus Inc.,NASDAQ
+SIFY,Sify Technologies Ltd ADR,NASDAQ
+TRST,TrustCo Bank Corp NY,NASDAQ
+BBNX,Beta Bionics  Inc.,NASDAQ
+TRIP,TripAdvisor  Inc.,NASDAQ
+MGTX,MeiraGTx Holdings PLC,NASDAQ
+AIP,Arteris Inc,NASDAQ
+EVLV,Evolv Technologies Holdings  Inc.,NASDAQ
+WINA,Winmark Corporation,NASDAQ
+KIDS,OrthoPediatrics Corp,NASDAQ
+FRBT,Forbright Inc,NASDAQ
+SWBI,Smith & Wesson Brands Inc,NASDAQ
+BTDR,Bitdeer Technologies Group,NASDAQ
 SHAZ,SharonAI Holdings Inc,NASDAQ
-CGEM,Cullinan Therapeutics  Inc.,NASDAQ
-BCAX,Bicara Therapeutics Inc,NASDAQ
-CWBC,Community West Bancshares,NASDAQ
-FEIM,Frequency Electronics Inc,NASDAQ
-KRT,Karat Packaging Inc,NASDAQ
-FWRD,Forward Air Corporation,NASDAQ
-IMMX,Immix Biopharma  Inc.,NASDAQ
-FLGT,Fulgent Genetics  Inc.,NASDAQ
-AVBP,ArriVent BioPharma  Inc.,NASDAQ
-PRTH,Priority Technology Holdings Inc,NASDAQ
-DBVT,Dbv Technologies SA ADR,NASDAQ
-DSGN,Design Therapeutics  Inc.,NASDAQ
-DMII,Drugs Made In America Acquisition II Corp.,NASDAQ
-ANL,Adlai Nortye Group Ltd. ADR,NASDAQ
-KRNT,Kornit Digital Ltd.,NASDAQ
-NMFC,New Mountain Finance Corp,NASDAQ
-ABUS,Arbutus Biopharma Corporation,NASDAQ
-AIFU,AIFU Inc.,NASDAQ
-LMB,Limbach Holdings Inc,NASDAQ
-FDMT,4D Molecular Therapeutics Inc,NASDAQ
-WCCB,West Coast Community Bancorp,NASDAQ
-SATS,Strive 15 Perp Sats Series A Pref Shs,NASDAQ
-SPT,Sprout Social  Inc.,NASDAQ
-NOVTU,Novanta Tangible Equity Units,NASDAQ
-HIFS,Hingham Institution For Savings,NASDAQ
-FCEL,Fuelcell Energy Inc,NASDAQ
-TBLD,Thornburg Income Builder Opportunities Trust,NASDAQ
+SCSC,ScanSource  Inc.,NASDAQ
+CTKB,Cytek Biosciences  Inc.,NASDAQ
+GPRE,Green Plains Inc.,NASDAQ
+VERB,Verb Technology Company Inc,NASDAQ
+APPS,Digital Turbine  Inc.,NASDAQ
+KEEL,Keel Infrastructure Corp,NASDAQ
+HAFC,Hanmi Financial Corp,NASDAQ
+WEST,Westrock Coffee Co,NASDAQ
+PHAR,Pharming Group N.V. ADR,NASDAQ
+CHY,Calamos Convertible and High Income Closed Fund,NASDAQ
+NWPX,NWPX Infrastructure  Inc.,NASDAQ
+ARDX,Ardelyx  Inc.,NASDAQ
+MITK,Mitek Systems Inc,NASDAQ
+VMET,Versamet Royalties Corporation,NASDAQ
+NANO,Forge Nano Holdings  Inc,NASDAQ
+NFEGP,New Fortress Energy Mandatorily Convertible Prf Shs Series A,NASDAQ
+NXDR,Nextdoor Holdings  Inc.,NASDAQ
+VISN,Vistance Networks Inc,NASDAQ
+ASTE,Astec Industries  Inc.,NASDAQ
 APMD,Apnimed Inc,NASDAQ
-BGIN,BGIN Blockchain Ltd,NASDAQ
-CARE,Carter Bankshares Inc,NASDAQ
-PAYS,Paysign Inc,NASDAQ
-TIPT,Tiptree Inc,NASDAQ
-HDL,Super Hi International Holding Ltd. ADR,NASDAQ
-SGHT,Sight Sciences  Inc.,NASDAQ
-TLS,Telos Corp,NASDAQ
-TCMD,Tactile Systems Technology  Inc.,NASDAQ
-MATW,Matthews International Corp,NASDAQ
+CLMB,Climb Global Solutions Inc,NASDAQ
+FWRG,First Watch Restaurant Group  Inc.,NASDAQ
+PSIX,Power Solutions International  Inc.,NASDAQ
+DCBO,Docebo Inc.,NASDAQ
+THFF,First Financial Corp,NASDAQ
+ADSE,ADS-TEC Energy PLC,NASDAQ
+FMNB,Farmers National Banc Corp,NASDAQ
+MFIC,MidCap Financial Investment Corp,NASDAQ
+OLMA,Olema Oncology  Inc.,NASDAQ
+HELP,Helus Pharma Inc.,NASDAQ
+AIFU,AIFU Inc.,NASDAQ
+HELE,Helen of Troy Ltd,NASDAQ
+AURA,Aura Biosciences  Inc.,NASDAQ
+VNET,VNET Group  Inc. ADR,NASDAQ
+HTBK,Heritage Commerce Corp,NASDAQ
+IVA,Inventiva SA ADR,NASDAQ
+MPB,Mid Penn Bancorp Inc,NASDAQ
+FCEL,Fuelcell Energy Inc,NASDAQ
+IBEX,Ibex Ltd,NASDAQ
+CHI,Calamos Convertible Opportunities and Income Closed Fund,NASDAQ
+CCBG,Capital City Bank Group Inc,NASDAQ
+NVCT,Nuvectis Pharma Inc,NASDAQ
+SANA,Sana Biotechnology  Inc.,NASDAQ
+GSBC,Great Southern Bancorp Inc,NASDAQ
+HSTM,HealthStream  Inc.,NASDAQ
+FCBC,First Community Bankshares Inc,NASDAQ
+ANL,Adlai Nortye Group Ltd. ADR,NASDAQ
+ATTO,Attovia Therapeutics Inc,NASDAQ
+HTLD,Heartland Express  Inc.,NASDAQ
+MLAB,Mesa Laboratories  Inc.,NASDAQ
+STRD,Strategy 10 00 Perpetual Stride Prf Shs Series A,NASDAQ
+BUUU,BUUU Group Ltd,NASDAQ
+FWRD,Forward Air Corporation,NASDAQ
+APEI,American Public Education  Inc.,NASDAQ
+RIGL,Rigel Pharmaceuticals  Inc.,NASDAQ
+RCBC,River City Bank,NASDAQ
+OMDA,Omada Health  Inc.,NASDAQ
+WOOF,Petco Health and Wellness Company Inc,NASDAQ
+SCZM,Santacruz Silver Mining Ltd.,NASDAQ
+ORRF,Orrstown Financial Services Inc,NASDAQ
+SLDB,Solid Biosciences Inc,NASDAQ
+VREX,Varex Imaging Corporation,NASDAQ
+DDI,DoubleDown Interactive Co Ltd ADR,NASDAQ
+ALRS,Alerus Financial Corp,NASDAQ
+AOSL,Alpha and Omega Semiconductor Limited,NASDAQ
+NUAI,New Era Energy & Digital Inc,NASDAQ
+APC,Arko Petroleum Corp,NASDAQ
+IBCP,Independent Bank Corp,NASDAQ
+FDUS,Fidus Investment Corp,NASDAQ
+CCSI,Consensus Cloud Solutions Inc,NASDAQ
+KURA,Kura Oncology  Inc.,NASDAQ
+NWCL,newcleo plc,NASDAQ
+TIGR,UP Fintech Holding Limited ADR,NASDAQ
+LAES,Sealsq Corp,NASDAQ
 AEVA,Aeva Technologies  Inc.,NASDAQ
-NAVI,Navient Holdings  Inc.,NASDAQ
-ROOT,Root Inc,NASDAQ
-ODD,ODDITY Tech Ltd.,NASDAQ
+OABI,OmniAb Inc,NASDAQ
+COLL,Collegium Pharmaceutical  Inc.,NASDAQ
+GDRX,GoodRx Holdings  Inc.,NASDAQ
+DSP,Viant Technology Inc,NASDAQ
+POET,POET Technologies Inc,NASDAQ
+ULH,Universal Logistics Holdings  Inc. (Nevada),NASDAQ
+STRK,Strategy 8 00 Perpetual Strike Prf Shs Series A,NASDAQ
+SABR,Sabre Corporation,NASDAQ
+SGMT,Sagimet Biosciences Inc.,NASDAQ
+FISI,Financial Institutions Inc,NASDAQ
+SPFI,South Plains Financial Inc,NASDAQ
+PLTK,Playtika Holding Corp,NASDAQ
+PGC,Peapack-Gladstone Financial Corp,NASDAQ
+CGBD,Carlyle Secured Lending Inc,NASDAQ
+RSVR,Reservoir Media Inc,NASDAQ
+TLS,Telos Corp,NASDAQ
+AEBI,Aebi Schmidt Holding AG,NASDAQ
+KRT,Karat Packaging Inc,NASDAQ
+LINC,Lincoln Educational Services Corp,NASDAQ
+FOXF,Fox Factory Holding Corp.,NASDAQ
+INMD,InMode Ltd.,NASDAQ
+DCTH,Delcath Systems Inc,NASDAQ
+CLYM,Climb Bio Inc,NASDAQ
+AVZO,Avenzo Therapeutics  Inc.,NASDAQ
+PAYS,Paysign Inc,NASDAQ
+CEVA,Ceva  Inc.,NASDAQ
+CGEM,Cullinan Therapeutics  Inc.,NASDAQ
+SGHT,Sight Sciences  Inc.,NASDAQ
+SCHL,Scholastic Corporation,NASDAQ
+LEGH,Legacy Housing Corp (Texas),NASDAQ
+BBSI,Barrett Business Services Inc,NASDAQ
+KPLT,Katapult Holdings  Inc.,NASDAQ
+TRON,TRON Inc,NASDAQ
+LZ,LegalZoom.com  Inc.,NASDAQ
+SRZN,Surrozen  Inc.,NASDAQ
+SLGL,SOL-GEL TECHNOLOGIES LTD.,NASDAQ
+DJCO,Daily Journal Corp,NASDAQ
+BCAX,Bicara Therapeutics Inc,NASDAQ
+PSEC,Prospect Capital Corporation,NASDAQ
+CARL,Carlsmed  Inc.,NASDAQ
+SMBC,Southern Missouri Bancorp Inc,NASDAQ
+SHBI,Shore Bancshares Inc,NASDAQ
+OBIO,Orchestra Biomed Holdings Inc,NASDAQ
+JBSS,John B. Sanfilippo & Son  Inc.,NASDAQ
+FEIM,Frequency Electronics Inc,NASDAQ
+QUIT,Achieve Life Sciences  Inc.,NASDAQ
+FLGT,Fulgent Genetics  Inc.,NASDAQ
+WASH,Washington Trust Bancorp Inc,NASDAQ
+SBC,SBC Medical Group Holdings Inc,NASDAQ
+NOVTU,Novanta Tangible Equity Units,NASDAQ
+LMB,Limbach Holdings Inc,NASDAQ
+DMIIU,Drugs Made In America Acquisition II Units,NASDAQ
+BCAL,California Bancorp,NASDAQ
+PICS,Pics NV,NASDAQ
+SVC,Service Properties Trust,NASDAQ
+ABUS,Arbutus Biopharma Corporation,NASDAQ
+ANNX,Annexon  Inc.,NASDAQ
+AROW,Arrow Financial Corp,NASDAQ
+PFIS,Peoples Financial Services Corp,NASDAQ
+ACDC,ProFrac Holding Corp.,NASDAQ
+FBYD,Falcon's Beyond Global Inc,NASDAQ
 MAKO,Mako Mining Corp,NASDAQ
-MOMO,Hello Group Inc. ADR,NASDAQ
+ENTX,Entera Bio Ltd,NASDAQ
+AVBP,ArriVent BioPharma  Inc.,NASDAQ
+QFIN,Qfin Holdings  Inc. ADR,NASDAQ
+VRSA,Versa Bancorp,NASDAQ
+DMII,Drugs Made In America Acquisition II Corp.,NASDAQ
+CASS,Cass Information Systems Inc,NASDAQ
+PRTH,Priority Technology Holdings Inc,NASDAQ
+JANX,Janux Therapeutics  Inc.,NASDAQ
+RRBI,Red River Bancshares Inc,NASDAQ
 PKOH,Park Ohio Holdings Corp,NASDAQ
+FDMT,4D Molecular Therapeutics Inc,NASDAQ
+KRNT,Kornit Digital Ltd.,NASDAQ
+TBLD,Thornburg Income Builder Opportunities Trust,NASDAQ
+ACNB,ACNB Corp,NASDAQ
+ROOT,Root Inc,NASDAQ
+CBNK,Capital Bancorp Inc,NASDAQ
 GERN,Geron Corporation,NASDAQ
-VINP,Vinci Compass Investments Ltd,NASDAQ
-MSBI,Midland States Bancorp Inc,NASDAQ
+ARRY,Array Technologies Inc,NASDAQ
+IMMX,Immix Biopharma  Inc.,NASDAQ
+SPT,Sprout Social  Inc.,NASDAQ
+CWBC,Community West Bancshares,NASDAQ
+ETRA,Electra Therapeutics  Inc.,NASDAQ
+HDL,Super Hi International Holding Ltd. ADR,NASDAQ
+DSGN,Design Therapeutics  Inc.,NASDAQ
+NMFC,New Mountain Finance Corp,NASDAQ
+WCCB,West Coast Community Bancorp,NASDAQ
+DMAC,DiaMedica Therapeutics Inc,NASDAQ
+TIPT,Tiptree Inc.,NASDAQ
+TCMD,Tactile Systems Technology  Inc.,NASDAQ
 ACRS,Aclaris Therapeutics  Inc.,NASDAQ
+PZZA,Papa John's International  Inc.,NASDAQ
+BGIN,BGIN Blockchain Ltd,NASDAQ
+WVE,Wave Life Sciences  Inc.,NASDAQ
+EOSE,Eos Energy Enterprises  Inc.,NASDAQ
+TVGN,Tevogen Inc,NASDAQ
+CARE,Carter Bankshares Inc,NASDAQ
+QDEL,QuidelOrtho Corp,NASDAQ
+HIFS,Hingham Institution For Savings,NASDAQ
+MOBI,Mobia Medical Inc,NASDAQ
+AGXI,Ace Green Holdings Inc,NASDAQ
+CMCO,Columbus McKinnon Corp,NASDAQ
+BLZE,Backblaze Inc,NASDAQ
+ODD,ODDITY Tech Ltd.,NASDAQ
+CGNT,COGNYTE SOFTWARE LTD.,NASDAQ
+PANL,Pangaea Logistics Solutions Ltd.,NASDAQ
+FBIZ,First Business Financial Services Inc,NASDAQ
+VINP,Vinci Compass Investments Ltd,NASDAQ
+EMAT,Evolution Metals & Technologies Corp,NASDAQ
+OIO,Oio Group,NASDAQ
+CEPF,Cantor Equity Partners IV  Inc.,NASDAQ
+CCD,Calamos Dynamic Convertible And Income Closed Fund,NASDAQ
+MSBI,Midland States Bancorp Inc,NASDAQ
 BATRA,Liberty Media Liberty Braves Ord Shs  Series A,NASDAQ
 BSVN,Bank7 Corp,NASDAQ
-WVE,Wave Life Sciences  Inc.,NASDAQ
-DMAC,DiaMedica Therapeutics Inc,NASDAQ
-CGNT,COGNYTE SOFTWARE LTD.,NASDAQ
-CCB,Coastal Financial Corp (EVERETT),NASDAQ
-FBIZ,First Business Financial Services Inc,NASDAQ
-SBC,SBC Medical Group Holdings Inc,NASDAQ
-AVR,Anteris Technologies Global Corp,NASDAQ
-DGICA,Donegal Group Inc Class A,NASDAQ
-SLRC,SLR Investment Corp,NASDAQ
-VLGEA,Village Super Market Inc,NASDAQ
-GCBC,Greene Bancorp  Inc.,NASDAQ
-QFIN,Qfin Holdings  Inc. ADR,NASDAQ
-CLYM,Climb Bio Inc,NASDAQ
-CEPF,Cantor Equity Partners IV  Inc.,NASDAQ
-ACDC,ProFrac Holding Corp.,NASDAQ
-OIO,Oio Group,NASDAQ
-SANA,Sana Biotechnology  Inc.,NASDAQ
-ALMS,Alumis Inc.,NASDAQ
-ELMT,Elmet Group Co,NASDAQ
-CMCO,Columbus McKinnon Corp,NASDAQ
-WRLD,World Acceptance Corp,NASDAQ
-CRML,Critical Metals Corp,NASDAQ
-BWB,Bridgewater Bancshares Inc,NASDAQ
-KRNY,Kearny Financial Corp,NASDAQ
-UNTY,Unity Bancorp Inc,NASDAQ
-CIVB,Civista Bancshares Inc,NASDAQ
-CXII,Churchill Capital Corp XII,NASDAQ
-XIII,Churchill Capital Corp XIII,NASDAQ
-QDEL,QuidelOrtho Corp,NASDAQ
-MNPR,Monopar Therapeutics Inc.,NASDAQ
-CCD,Calamos Dynamic Convertible And Income Closed Fund,NASDAQ
-GAIN,Gladstone Investment Corp,NASDAQ
-LYTS,LSI Industries Inc,NASDAQ
-AVZO,Avenzo Therapeutics  Inc.,NASDAQ
-TREE,LendingTree  Inc.,NASDAQ
-SOPH,SOPHiA GENETICS SA,NASDAQ
 ZVRA,Zevra Therapeutics  Inc.,NASDAQ
-PANL,Pangaea Logistics Solutions Ltd.,NASDAQ
-RZLT,Rezolute  Inc.,NASDAQ
-ETRA,Electra Therapeutics  Inc.,NASDAQ
-SFST,Southern First Bancshares Inc,NASDAQ
-ASTL,Algoma Steel Group Inc,NASDAQ
-AGNCP,Agnc Invt 1000 Dep Shs Repstg Cum Red Prf Series F,NASDAQ
-BWFG,Bankwell Financial Group Inc,NASDAQ
-FBYD,Falcon's Beyond Global Inc,NASDAQ
-DNUT,Krispy Kreme  Inc.,NASDAQ
-ENTX,Entera Bio Ltd,NASDAQ
-NRC,NRC Health,NASDAQ
-CARL,Carlsmed  Inc.,NASDAQ
-CRESY,Cresud SACIF y A ADR,NASDAQ
-VACH,Voyager Acquisition Corp,NASDAQ
-CSHR,Coinshares PLC,NASDAQ
-GLRE,Greenlight Capital Re Ltd,NASDAQ
-TBLA,Taboola.com Ltd,NASDAQ
-MCFT,Mastercraft Boat Holdings Inc,NASDAQ
-MTC,MMTEC Inc,NASDAQ
-MYGN,Myriad Genetics  Inc.,NASDAQ
-RMR,The RMR Group Inc.,NASDAQ
-QMCO,Quantum Corp,NASDAQ
-RGNX,REGENXBIO Inc.,NASDAQ
-RXT,Rackspace Technology Inc,NASDAQ
-COFS,ChoiceOne Financial Services Inc,NASDAQ
-TITN,Titan Machinery Inc,NASDAQ
-OBIO,Orchestra Biomed Holdings Inc,NASDAQ
-MAMA,Mama's Creations Inc,NASDAQ
-OBT,Orange County Bancorp Inc,NASDAQ
 KOPN,Kopin Corp,NASDAQ
-ITIC,Investors Title Co,NASDAQ
-NRDS,NerdWallet  Inc.,NASDAQ
-PDLB,Ponce Financial Group Inc,NASDAQ
-NRIM,Northrim BanCorp Inc,NASDAQ
-BSRR,Sierra Bancorp,NASDAQ
-WEYS,WEYCO Group Inc,NASDAQ
-NGNE,Neurogene Inc.,NASDAQ
-YORW,York Water Co,NASDAQ
-FOSL,Fossil Group  Inc.,NASDAQ
-HNST,The Honest Company  Inc.,NASDAQ
-SHEN,Shenandoah Telecommunications Co,NASDAQ
-NNE,NANO Nuclear Energy Inc.,NASDAQ
-STTK,Shattuck Labs Inc,NASDAQ
-OPRT,Oportun Financial Corp,NASDAQ
-CHSCO,CHS Cumulative Redeemable Pref Shs Class B,NASDAQ
-ASMB,Assembly Biosciences Inc,NASDAQ
-OVID,Ovid Therapeutics Inc.,NASDAQ
-VALN,Valneva SE ADR,NASDAQ
-TKNO,Alpha Teknova  Inc.,NASDAQ
-CBIO,Crescent Biopharma  Inc.,NASDAQ
+CRML,Critical Metals Corp,NASDAQ
+ELMT,Elmet Group Co,NASDAQ
+AVR,Anteris Technologies Global Corp,NASDAQ
+IRLA,IRulya Therapeutics Inc,NASDAQ
+NRC,NRC Health,NASDAQ
+GCBC,Greene Bancorp  Inc.,NASDAQ
+SLRC,SLR Investment Corp,NASDAQ
+MNPR,Monopar Therapeutics Inc.,NASDAQ
+DBVT,Dbv Technologies SA ADR,NASDAQ
+CXII,Churchill Capital Corp XII,NASDAQ
+BRCB,Black Rock Coffee Bar  Inc.,NASDAQ
+DGICA,Donegal Group Inc Class A,NASDAQ
+WRLD,World Acceptance Corp,NASDAQ
+XIII,Churchill Capital Corp XIII,NASDAQ
+LYTS,LSI Industries Inc,NASDAQ
+MOMO,Hello Group Inc. ADR,NASDAQ
 HQ,Horizon Quantum Holdings Ltd,NASDAQ
 OCS,Oculis Holding AG,NASDAQ
-RCEL,AVITA Medical Inc,NASDAQ
-EOSE,Eos Energy Enterprises  Inc.,NASDAQ
-IIIV,I3 Verticals  Inc.,NASDAQ
-NTGR,NETGEAR  Inc.,NASDAQ
-BLSM,BlossomHill Therapeutics Inc,NASDAQ
-PACB,Pacific Biosciences of California  Inc.,NASDAQ
-GRVY,Gravity Co Ltd ADR,NASDAQ
-CZNC,Citizens & Northern Corp,NASDAQ
-JOUT,Johnson Outdoors Inc,NASDAQ
-LYEL,Lyell Immunopharma  Inc.,NASDAQ
-MLAA,Mountain Lake Acquisition Corp II,NASDAQ
-OXLC,Oxford Lane Capital Corp,NASDAQ
-ACIC,American Coastal Insurance Corp,NASDAQ
-WTBA,West Bancorporation Inc,NASDAQ
+DNUT,Krispy Kreme  Inc.,NASDAQ
+UNTY,Unity Bancorp Inc,NASDAQ
+FOSL,Fossil Group  Inc.,NASDAQ
+ALMS,Alumis Inc.,NASDAQ
+BWB,Bridgewater Bancshares Inc,NASDAQ
+CCB,Coastal Financial Corp (EVERETT),NASDAQ
+AGNCP,Agnc Invt 1000 Dep Shs Repstg Cum Red Prf Series F,NASDAQ
+SOPH,SOPHiA GENETICS SA,NASDAQ
 EVO,Evotec SE ADR,NASDAQ
-RMIX,Suncrete  Inc,NASDAQ
-FMAO,Farmers & Merchants Bancorp Inc,NASDAQ
-AQST,Aquestive Therapeutics  Inc.,NASDAQ
-CTMX,CytomX Therapeutics  Inc.,NASDAQ
-SENS,Senseonics Holdings Inc,NASDAQ
-BRCB,Black Rock Coffee Bar  Inc.,NASDAQ
-ARVN,Arvinas  Inc.,NASDAQ
+GAIN,Gladstone Investment Corp,NASDAQ
+NTGR,NETGEAR  Inc.,NASDAQ
+CIVB,Civista Bancshares Inc,NASDAQ
+MATW,Matthews International Corp,NASDAQ
+KRNY,Kearny Financial Corp,NASDAQ
+OXLC,Oxford Lane Capital Corp,NASDAQ
+QMCO,Quantum Corp,NASDAQ
+XNDU,Xanadu Quantum Technologies Ltd,NASDAQ
+LYEL,Lyell Immunopharma  Inc.,NASDAQ
+BWFG,Bankwell Financial Group Inc,NASDAQ
+VACH,Voyager Acquisition Corp,NASDAQ
 TATT,TAT Technologies Ltd,NASDAQ
-FENC,Fennec Pharmaceuticals Inc.,NASDAQ
-AVTX,Avalo Therapeutics  Inc.,NASDAQ
-PTLO,Portillos Inc,NASDAQ
-MOBI,Mobia Medical Inc,NASDAQ
-IQ,iQIYI  Inc. ADR,NASDAQ
-FRBA,FIRST BANK (Hamilton),NASDAQ
+TREE,LendingTree  Inc.,NASDAQ
+STTK,Shattuck Labs Inc,NASDAQ
+PACB,Pacific Biosciences of California  Inc.,NASDAQ
+ASTL,Algoma Steel Group Inc,NASDAQ
 KMDA,Kamada Ltd.,NASDAQ
-CHSCL,CHS Cumulative Redeemable Pref Shs Series 4 Class B,NASDAQ
-SSYS,Stratasys Ltd.,NASDAQ
-BBCP,Concrete Pumping Holdings Inc,NASDAQ
-HBCP,Home Bancorp  Inc.,NASDAQ
-ADAM,Adamas Trust  Inc.,NASDAQ
-BRTM,B&R Technology Merger Corp,NASDAQ
-CRAN,Crane Harbor Acquisition Corp II,NASDAQ
-EMAT,Evolution Metals & Technologies Corp,NASDAQ
-EOLS,Evolus Inc,NASDAQ
-SGML,Sigma Lithium Corporation,NASDAQ
-GYRE,Gyre Therapeutics  Inc.,NASDAQ
-AGNT,AGNT  Inc.,NASDAQ
-GTEN,Gores Holdings X Inc,NASDAQ
+MYGN,Myriad Genetics  Inc.,NASDAQ
+TITN,Titan Machinery Inc,NASDAQ
+MAMA,Mama's Creations Inc,NASDAQ
+MCFT,Mastercraft Boat Holdings Inc,NASDAQ
+ARVN,Arvinas  Inc.,NASDAQ
+NAVI,Navient Holdings  Inc.,NASDAQ
+TKNO,Alpha Teknova  Inc.,NASDAQ
+MTC,MMTEC Inc,NASDAQ
+CRESY,Cresud SACIF y A ADR,NASDAQ
+CTMX,CytomX Therapeutics  Inc.,NASDAQ
+TBLA,Taboola.com Ltd,NASDAQ
+SFST,Southern First Bancshares Inc,NASDAQ
+OPRT,Oportun Financial Corp,NASDAQ
+CHSCO,CHS Cumulative Redeemable Pref Shs Class B,NASDAQ
+RZLT,Rezolute  Inc.,NASDAQ
+VLGEA,Village Super Market Inc,NASDAQ
+RMIX,Suncrete  Inc,NASDAQ
+FENC,Fennec Pharmaceuticals Inc.,NASDAQ
 NEXN,Nexxen International Ltd,NASDAQ
-CADL,Candel Therapeutics Inc,NASDAQ
-APXT,Apex Treasury Corporation,NASDAQ
+SHEN,Shenandoah Telecommunications Co,NASDAQ
 RMNI,Rimini Street Inc,NASDAQ
+RGNX,REGENXBIO Inc.,NASDAQ
+RXT,Rackspace Technology Inc,NASDAQ
+BSRR,Sierra Bancorp,NASDAQ
+YORW,York Water Co,NASDAQ
+SATS,Strive 15 Perp Sats Series A Pref Shs,NASDAQ
+GLRE,Greenlight Capital Re Ltd,NASDAQ
+OVID,Ovid Therapeutics Inc.,NASDAQ
+RMR,The RMR Group Inc.,NASDAQ
 INDP,Indaptus Therapeutics Inc,NASDAQ
-ANGO,AngioDynamics  Inc.,NASDAQ
-EVGO,EVgo Inc,NASDAQ
-CHW,Calamos Global Dynamic Income Closed Fund,NASDAQ
-LOCO,El Pollo Loco Holdings Inc,NASDAQ
-CCCC,C4 Therapeutics  Inc.,NASDAQ
-FIP,FTAI Infrastructure Inc.,NASDAQ
-GCGR,General Catalyst Global Resilience Merger Corp,NASDAQ
-TVGN,Tevogen Inc,NASDAQ
-FITBI,Fifth Third Bancorp Depositary Shares Representing 1/1000th Perp Pref Shs,NASDAQ
-GSM,Ferroglobe PLC,NASDAQ
-MDXG,MiMedx Group  Inc.,NASDAQ
-BCCQ,Bleichroeder Acquisition Corp III,NASDAQ
-PBAM,Private Bancorp of America Inc,NASDAQ
-GOOD,Gladstone Commercial Corp,NASDAQ
-KE,Kimball Electronics Inc,NASDAQ
-CRMD,CorMedix Inc.,NASDAQ
-XRPN,Evernorth Holdings Inc.,NASDAQ
-PHAT,Phathom Pharmaceuticals  Inc.,NASDAQ
-HNRG,Hallador Energy Company,NASDAQ
+RCEL,AVITA Medical Inc,NASDAQ
+HNST,The Honest Company  Inc.,NASDAQ
+VALN,Valneva SE ADR,NASDAQ
+BBCP,Concrete Pumping Holdings Inc,NASDAQ
+PDLB,Ponce Financial Group Inc,NASDAQ
+IIIV,I3 Verticals  Inc.,NASDAQ
+COFS,ChoiceOne Financial Services Inc,NASDAQ
+NGNE,Neurogene Inc.,NASDAQ
+OBT,Orange County Bancorp Inc,NASDAQ
+RZLV,Rezolve AI PLC,NASDAQ
+NRDS,NerdWallet  Inc.,NASDAQ
 LWLG,Lightwave Logic  Inc.,NASDAQ
-IRLA,IRulya Therapeutics Inc,NASDAQ
-KBON,Karbon Capital Partners Corp.,NASDAQ
-CBK,Commercial BancGroup Inc,NASDAQ
-PRTA,Prothena Corporation PLC,NASDAQ
+ASMB,Assembly Biosciences Inc,NASDAQ
+MLAA,Mountain Lake Acquisition Corp II,NASDAQ
+NRIM,Northrim BanCorp Inc,NASDAQ
+SGML,Sigma Lithium Corporation,NASDAQ
+PTLO,Portillos Inc,NASDAQ
+ALEC,Alector  Inc.,NASDAQ
+TRXB,TRex Bio  Inc.,NASDAQ
+GYRE,Gyre Therapeutics  Inc.,NASDAQ
+FAC,Factorial Energy Inc,NASDAQ
+CHSCL,CHS Cumulative Redeemable Pref Shs Series 4 Class B,NASDAQ
+SENS,Senseonics Holdings Inc,NASDAQ
+ACIC,American Coastal Insurance Corp,NASDAQ
+GRVY,Gravity Co Ltd ADR,NASDAQ
+AQST,Aquestive Therapeutics  Inc.,NASDAQ
 BOT,RoboStrategy Inc,NASDAQ
-EMBC,Embecta Corp.,NASDAQ
+BRTM,B&R Technology Merger Corp,NASDAQ
+JOUT,Johnson Outdoors Inc,NASDAQ
+CRAN,Crane Harbor Acquisition Corp II,NASDAQ
+CZNC,Citizens & Northern Corp,NASDAQ
+GTEN,Gores Holdings X Inc,NASDAQ
+QVCG,QVC Group  Inc.,NASDAQ
+WEYS,WEYCO Group Inc,NASDAQ
+FMAO,Farmers & Merchants Bancorp Inc,NASDAQ
+HNRG,Hallador Energy Company,NASDAQ
+WTBA,West Bancorporation Inc,NASDAQ
+LOCO,El Pollo Loco Holdings Inc,NASDAQ
+YDES,YD Bio Ltd,NASDAQ
+GSM,Ferroglobe PLC,NASDAQ
+CERS,Cerus Corp,NASDAQ
+APXT,Apex Treasury Corporation,NASDAQ
+EVGO,EVgo Inc,NASDAQ
+TECX,Tectonic Therapeutic  Inc.,NASDAQ
+AVTX,Avalo Therapeutics  Inc.,NASDAQ
+EOLS,Evolus Inc,NASDAQ
+PSNY,Polestar Automotive Holding UK PLC ADR Class A,NASDAQ
 IPX,IperionX Limited ADR,NASDAQ
-MBVI,M3-Brigade Acquisition VI Corp,NASDAQ
-GHXI,Gores Holdings XI Inc,NASDAQ
+FRBA,FIRST BANK (Hamilton),NASDAQ
+PHAT,Phathom Pharmaceuticals  Inc.,NASDAQ
+SSYS,Stratasys Ltd.,NASDAQ
+GCGR,General Catalyst Global Resilience Merger Corp,NASDAQ
+NNE,NANO Nuclear Energy Inc.,NASDAQ
+ANGO,AngioDynamics  Inc.,NASDAQ
+ALLT,Allot Ltd,NASDAQ
+FITBI,Fifth Third Bancorp Depositary Shares Representing 1/1000th Perp Pref Shs,NASDAQ
+BCCQ,Bleichroeder Acquisition Corp III,NASDAQ
+LPTH,LightPath Technologies Inc,NASDAQ
+AGCC,Agencia Comercial Spirits Ltd,NASDAQ
 OTLY,Oatly Group AB ADR,NASDAQ
+IRD,Opus Genetics Inc,NASDAQ
+CHW,Calamos Global Dynamic Income Closed Fund,NASDAQ
+BLSM,BlossomHill Therapeutics Inc,NASDAQ
+HBCP,Home Bancorp  Inc.,NASDAQ
+WYFI,WhiteFiber Inc,NASDAQ
+ITIC,Investors Title Co,NASDAQ
+CRMD,CorMedix Inc.,NASDAQ
+ELRY,Inflection Point Acquisition Corp. VII,NASDAQ
+KBON,Karbon Capital Partners Corp.,NASDAQ
+KE,Kimball Electronics Inc,NASDAQ
+GHXI,Gores Holdings XI Inc,NASDAQ
+PRTA,Prothena Corporation PLC,NASDAQ
+MBVI,M3-Brigade Acquisition VI Corp,NASDAQ
+PBFS,Pioneer Bancorp Inc,NASDAQ
 PWRL,PowerLaw10 LLC,NASDAQ
 CXIIU,Churchill Capital XII Units,NASDAQ
-IEAG,Infinite Eagle Acquisition Corp,NASDAQ
-TECX,Tectonic Therapeutic  Inc.,NASDAQ
-IACO,Idea Acquisition Corp,NASDAQ
-PBFS,Pioneer Bancorp Inc,NASDAQ
-MESH,Meshflow Acquisition Corp,NASDAQ
-BMRC,Bank of Marin Bancorp,NASDAQ
-DBCA,D Boral Acquisition I Corp,NASDAQ
-ASPE,Aspen Neuroscience  Inc,NASDAQ
-WTFCN,Wintrust Financial Depositary Shares Rep 1000 Share 7 875 Fixed Rate Reset Non,NASDAQ
-GRPN,Groupon  Inc.,NASDAQ
-BLZE,Backblaze Inc,NASDAQ
-QVCG,QVC Group  Inc.,NASDAQ
-KRAQ,KRAKacquisition Corp,NASDAQ
-XIIIU,Churchill Capital XIII Units,NASDAQ
-LPTH,LightPath Technologies Inc,NASDAQ
-MFI,mF International Limited,NASDAQ
-PLBC,Plumas Bancorp,NASDAQ
-ESEA,Euroseas Ltd,NASDAQ
-XNDU,Xanadu Quantum Technologies Ltd,NASDAQ
-SRTA,Strata Critical Medical  Inc.,NASDAQ
-MPLT,MapLight Therapeutics  Inc.,NASDAQ
-EPRX,Eupraxia Pharmaceuticals Inc,NASDAQ
-CERS,Cerus Corp,NASDAQ
-IRD,Opus Genetics Inc,NASDAQ
-PHOE,Phoenix Asia Holdings Ltd,NASDAQ
-XMAX,XMax Inc,NASDAQ
-GCGRU,General Catalyst Global Resilience Merger Units,NASDAQ
-BRBI,BRBI BR Partners SA ADR,NASDAQ
-RBB,RBB Bancorp,NASDAQ
-CENT,Central Garden & Pet Company,NASDAQ
-KELYA,Kelly Services Inc Class A,NASDAQ
-FITBM,Fifth Third Bancorp Depositary Shares Representing a 1 40th Ownership Interest,NASDAQ
-ATNI,ATN International Inc,NASDAQ
-STRZ,Starz Entertainment Corp.,NASDAQ
-BPYPM,Brookfield Property Preferred Pref Shs Class A,NASDAQ
-GLAD,Gladstone Capital Corp,NASDAQ
-PRAA,PRA Group  Inc.,NASDAQ
-ALEC,Alector  Inc.,NASDAQ
-PBYI,Puma Biotechnology Inc,NASDAQ
-RFAIU,RF Acquisition II Units,NASDAQ
-FNLC,First Bancorp Inc,NASDAQ
-FAC,Factorial Energy Inc,NASDAQ
-SATL,Satellogic Inc.,NASDAQ
-NPAC,New Providence Acquisition Corp III,NASDAQ
-CHSCM,CHS Reset Rate Cumulative Redeemable Pref Shs Series 3 Class B,NASDAQ
-PCB,PCB Bancorp,NASDAQ
-HTZ,Hertz Global Holdings Inc,NASDAQ
-OSPR,Osprey Acquisition Corp. III,NASDAQ
-ALLT,Allot Ltd,NASDAQ
-GEVO,Gevo  Inc.,NASDAQ
-MEVO,M Evo Global Acquisition Corp II,NASDAQ
-CWCO,Consolidated Water Co Ltd,NASDAQ
-INDI,indie Semiconductor Inc,NASDAQ
-PEPG,PepGen Inc.,NASDAQ
-MASS,908 Devices Inc.,NASDAQ
-AGCC,Agencia Comercial Spirits Ltd,NASDAQ
-PSNY,Polestar Automotive Holding UK PLC ADR Class A,NASDAQ
-ALFUU,Centurion Acquisition Units Expiry 22nd May 2029,NASDAQ
-ELVR,Elevra Lithium Ltd ADR,NASDAQ
-ADV,Advantage Solutions Inc.,NASDAQ
-AGNCO,AGNC Investment DS REP 1/1000 Cumulative Pref Shs Series E,NASDAQ
-FSTR,L B Foster Co,NASDAQ
-NECB,Northeast Community Bancorp Inc,NASDAQ
-TACO,Berto Acquisition Corp,NASDAQ
-RCKY,Rocky Brands Inc,NASDAQ
-ZKP,Lafayette Digital Acquisition Corp I,NASDAQ
-RDAG,Republic Digital Acquisition Co,NASDAQ
-CZFS,Citizens Financial Services Inc,NASDAQ
-WENN,Wen Acquisition Corp,NASDAQ
 CTNM,Contineum Therapeutics  Inc.,NASDAQ
-ARKO,Arko Corp.,NASDAQ
-ACTG,Acacia Research Corporation,NASDAQ
-GUAC,Berto Acquisition Corp II,NASDAQ
-MBUU,Malibu Boats Inc,NASDAQ
-ILPT,Industrial Logistics Properties Trust,NASDAQ
-BWAY,Brainsway Ltd ADR,NASDAQ
-BLDP,Ballard Power Systems Inc,NASDAQ
-CHMG,Chemung Financial Corp,NASDAQ
-GILT,Gilat Satellite Networks Ltd.,NASDAQ
-FDBC,Fidelity D&D Bancorp Inc,NASDAQ
-JAKK,JAKKS Pacific Inc,NASDAQ
-KEYY,Keystone Acquisition Corp,NASDAQ
-NWFL,Norwood Financial Corp,NASDAQ
-CLFD,Clearfield Inc,NASDAQ
-AVBH,Avidbank Holdings Inc,NASDAQ
-GTENU,Gores Holdings X Units,NASDAQ
-ALOV,Aldabra 4 Liquidity Opportunity Vehicle Inc,NASDAQ
-RPAY,Repay Holdings Corp,NASDAQ
-AMCX,AMC Global Media Inc.,NASDAQ
-GOGO,Gogo Inc.,NASDAQ
-RZLV,Rezolve AI PLC,NASDAQ
-YICC,Yorkville International Capital Corp,NASDAQ
-PROK,Prokidney Corp,NASDAQ
-VITL,Vital Farms Inc,NASDAQ
-LILAP,Liberty Latin America 9 0 Fixed Rate Cumulative Perpetual Redeemable Prf Shs,NASDAQ
-NVEC,NVE Corp,NASDAQ
-IPHX,Inflection Point Acquisition Corp. VIII,NASDAQ
-ISTR,Investar Holding Corp,NASDAQ
-HACQ,HCM IV Acquisition Corp,NASDAQ
-TBCV,Thunder Bridge Capital Partners V  Ltd,NASDAQ
-CSIQ,Canadian Solar Inc.,NASDAQ
-GBC,Georgia Banking Company  Inc.,NASDAQ
-GIW,GigCapital8 Corp.,NASDAQ
-YB,Yuanbao Inc ADR,NASDAQ
-MLAAU,Mountain Lake Acquisition II Units,NASDAQ
-PKBK,Parke Bancorp Inc,NASDAQ
-CCAP,Crescent Capital BDC Inc,NASDAQ
+XRPN,Evernorth Holdings Inc.,NASDAQ
+IEAG,Infinite Eagle Acquisition Corp,NASDAQ
+CCCC,C4 Therapeutics  Inc.,NASDAQ
+IACO,Idea Acquisition Corp,NASDAQ
+ADAM,Adamas Trust  Inc.,NASDAQ
+PBAM,Private Bancorp of America Inc,NASDAQ
+MESH,Meshflow Acquisition Corp,NASDAQ
+WTFCN,Wintrust Financial Depositary Shares Rep 1000 Share 7 875 Fixed Rate Reset Non,NASDAQ
+DBCA,D Boral Acquisition I Corp,NASDAQ
+CBK,Commercial BancGroup Inc,NASDAQ
+XIIIU,Churchill Capital XIII Units,NASDAQ
+ASPE,Aspen Neuroscience  Inc,NASDAQ
+GOOD,Gladstone Commercial Corp,NASDAQ
+ESEA,Euroseas Ltd,NASDAQ
+STRZ,Starz Entertainment Corp.,NASDAQ
+KRAQ,KRAKacquisition Corp,NASDAQ
+MASS,908 Devices Inc.,NASDAQ
 ADTN,ADTRAN Holdings Inc,NASDAQ
-CTRN,Citi Trends Inc,NASDAQ
-SDHI,Siddhi Acquisition Corp,NASDAQ
-MTLS,Materialise NV ADR,NASDAQ
-FVAV,Fortress Value Acquisition Corp V,NASDAQ
-FDMM,Freedom Metals Acquisition Corp,NASDAQ
-HIVE,HIVE Digital Technologies Ltd,NASDAQ
-PNRG,Primeenergy Resources Corp,NASDAQ
-CDRO,Codere Online Luxembourg SA,NASDAQ
-GIX,GigCapital9 Corp,NASDAQ
-PERI,Perion Network Ltd,NASDAQ
-TACH,Titan Acquisition Corp,NASDAQ
-BRTMU,B&R Technology Merger Units,NASDAQ
-OIM,OneIM Acquisition Corp,NASDAQ
-CHSCN,CHS Reset Rate Pref Shs Class B Series 2,NASDAQ
-VALU,Value Line Inc,NASDAQ
-CRANU,Crane Harbor Acquisition II Units,NASDAQ
-USCB,USCB Financial Holdings Inc,NASDAQ
+SRTA,Strata Critical Medical  Inc.,NASDAQ
+PHOE,Phoenix Asia Holdings Ltd,NASDAQ
+PRAA,PRA Group  Inc.,NASDAQ
+GRPN,Groupon  Inc.,NASDAQ
+MDXG,MiMedx Group  Inc.,NASDAQ
+PLBC,Plumas Bancorp,NASDAQ
+CD,Chaince Digital Holdings Inc,NASDAQ
+EMBC,Embecta Corp.,NASDAQ
+EPRX,Eupraxia Pharmaceuticals Inc,NASDAQ
+FIP,FTAI Infrastructure Inc.,NASDAQ
+PEPG,PepGen Inc.,NASDAQ
+ATNI,ATN International Inc,NASDAQ
+GCGRU,General Catalyst Global Resilience Merger Units,NASDAQ
+ARQQ,Arqit Quantum Inc,NASDAQ
+FITBM,Fifth Third Bancorp Depositary Shares Representing a 1 40th Ownership Interest,NASDAQ
+FSTR,L B Foster Co,NASDAQ
+ACTG,Acacia Research Corporation,NASDAQ
+GEVO,Gevo  Inc.,NASDAQ
+BLDP,Ballard Power Systems Inc,NASDAQ
+IQ,iQIYI  Inc. ADR,NASDAQ
+PBYI,Puma Biotechnology Inc,NASDAQ
+BMRC,Bank of Marin Bancorp,NASDAQ
+GLAD,Gladstone Capital Corp,NASDAQ
+RFAIU,RF Acquisition II Units,NASDAQ
+CHSCM,CHS Reset Rate Cumulative Redeemable Pref Shs Series 3 Class B,NASDAQ
+AGNT,AGNT  Inc.,NASDAQ
+PCT,PureCycle Technologies  Inc.,NASDAQ
+KELYA,Kelly Services Inc Class A,NASDAQ
+CSHR,Coinshares PLC,NASDAQ
+NPAC,New Providence Acquisition Corp III,NASDAQ
+XMAX,XMax Inc,NASDAQ
+GILT,Gilat Satellite Networks Ltd.,NASDAQ
+ARKO,Arko Corp.,NASDAQ
+OSPR,Osprey Acquisition Corp. III,NASDAQ
+BPYPM,Brookfield Property Preferred Pref Shs Class A,NASDAQ
+CLFD,Clearfield Inc,NASDAQ
+RLMD,Relmada Therapeutics Inc,NASDAQ
+MEVO,M Evo Global Acquisition Corp II,NASDAQ
+AGNCO,AGNC Investment DS REP 1/1000 Cumulative Pref Shs Series E,NASDAQ
+ELVR,Elevra Lithium Ltd ADR,NASDAQ
+MBUU,Malibu Boats Inc,NASDAQ
+SLDP,Solid Power  Inc.,NASDAQ
+CWCO,Consolidated Water Co Ltd,NASDAQ
+CENT,Central Garden & Pet Company,NASDAQ
+ALFUU,Centurion Acquisition Units Expiry 22nd May 2029,NASDAQ
+TACO,Berto Acquisition Corp,NASDAQ
+RDAG,Republic Digital Acquisition Co,NASDAQ
+ZKP,Lafayette Digital Acquisition Corp I,NASDAQ
+RBB,RBB Bancorp,NASDAQ
+WENN,Wen Acquisition Corp,NASDAQ
+RPAY,Repay Holdings Corp,NASDAQ
+NVEC,NVE Corp,NASDAQ
+INDI,indie Semiconductor Inc,NASDAQ
+FNLC,First Bancorp Inc,NASDAQ
+AMCX,AMC Global Media Inc.,NASDAQ
+GUAC,Berto Acquisition Corp II,NASDAQ
+LILAP,Liberty Latin America 9 0 Fixed Rate Cumulative Perpetual Redeemable Prf Shs,NASDAQ
+VITL,Vital Farms Inc,NASDAQ
+MFI,mF International Limited,NASDAQ
+PCB,PCB Bancorp,NASDAQ
 REAX,Real REMAX Group Inc.,NASDAQ
-CASK,Sempreon  Inc,NASDAQ
-KBONU,Karbon Capital Partners Units,NASDAQ
-YDES,YD Bio Ltd,NASDAQ
-PRLD,Prelude Therapeutics Incorporated,NASDAQ
-GHXIU,Gores Holdings XI Units,NASDAQ
+GOGO,Gogo Inc.,NASDAQ
+CZFS,Citizens Financial Services Inc,NASDAQ
+NECB,Northeast Community Bancorp Inc,NASDAQ
+RCKY,Rocky Brands Inc,NASDAQ
+BWAY,Brainsway Ltd ADR,NASDAQ
+PNRG,Primeenergy Resources Corp,NASDAQ
+KEYY,Keystone Acquisition Corp,NASDAQ
+GTENU,Gores Holdings X Units,NASDAQ
+YICC,Yorkville International Capital Corp,NASDAQ
+MPLT,MapLight Therapeutics  Inc.,NASDAQ
+BTQ,BTQ Technologies Corp.,NASDAQ
+HACQ,HCM IV Acquisition Corp,NASDAQ
+ALOV,Aldabra 4 Liquidity Opportunity Vehicle Inc,NASDAQ
 BELFA,Bel Fuse Inc. Class A,NASDAQ
-WLACU,Willow Lane Acquisition Units,NASDAQ
-MBVIU,M3 Brigade Acquisition VI Units,NASDAQ
-CCII,Cohen Circle Acquisition Corp. II,NASDAQ
-TCPC,BlackRock TCP Capital Corp,NASDAQ
-TSBK,Timberland Bancorp Inc,NASDAQ
-LILA,Liberty Latin America Ltd. Class A,NASDAQ
-ACAA,Averin Capital Acquisition Corp,NASDAQ
-FRPH,FRP Holdings Inc,NASDAQ
-BDCI,BTC Development Corp.,NASDAQ
-OYSE,Oyster Enterprises II Acquisition Corp,NASDAQ
-HCIC,Hennessy Capital Investment Corp. VIII,NASDAQ
-ARCI,Archimedes Tech SPAC Partners III Co,NASDAQ
-APXTU,Apex Treasury Units,NASDAQ
-BLZR,Trailblazer Acquisition Corp.,NASDAQ
-IEAGU,Infinite Eagle Acquisition Units,NASDAQ
+ILPT,Industrial Logistics Properties Trust,NASDAQ
+ATER,Aterian Inc,NASDAQ
+OCGN,Ocugen  Inc.,NASDAQ
+IPHX,Inflection Point Acquisition Corp. VIII,NASDAQ
+TBCV,Thunder Bridge Capital Partners V  Ltd,NASDAQ
+GIW,GigCapital8 Corp.,NASDAQ
+AVBH,Avidbank Holdings Inc,NASDAQ
+ADV,Advantage Solutions Inc.,NASDAQ
+ECX,Ecarx Holdings Inc.,NASDAQ
+SATL,Satellogic Inc.,NASDAQ
 ERII,Energy Recovery  Inc.,NASDAQ
+SPRY,ARS Pharmaceuticals  Inc.,NASDAQ
+MLAAU,Mountain Lake Acquisition II Units,NASDAQ
+HIVE,HIVE Digital Technologies Ltd,NASDAQ
+CHSCN,CHS Reset Rate Pref Shs Class B Series 2,NASDAQ
+SDHI,Siddhi Acquisition Corp,NASDAQ
+JAKK,JAKKS Pacific Inc,NASDAQ
+VALU,Value Line Inc,NASDAQ
+CHMG,Chemung Financial Corp,NASDAQ
+FDMM,Freedom Metals Acquisition Corp,NASDAQ
+MTLS,Materialise NV ADR,NASDAQ
+SSP,E W Scripps Co,NASDAQ
+YB,Yuanbao Inc ADR,NASDAQ
+BRUN,Boost Run Inc,NASDAQ
+HTZ,Hertz Global Holdings Inc,NASDAQ
+GIX,GigCapital9 Corp,NASDAQ
+BRBI,BRBI BR Partners SA ADR,NASDAQ
+FDBC,Fidelity D&D Bancorp Inc,NASDAQ
+FVAV,Fortress Value Acquisition Corp V,NASDAQ
+TACH,Titan Acquisition Corp,NASDAQ
+NWFL,Norwood Financial Corp,NASDAQ
+NB,NioCorp Developments Ltd.,NASDAQ
+PERI,Perion Network Ltd,NASDAQ
+BRTMU,B&R Technology Merger Units,NASDAQ
+PRLD,Prelude Therapeutics Incorporated,NASDAQ
+OIM,OneIM Acquisition Corp,NASDAQ
+ASPI,ASP Isotopes Inc.,NASDAQ
+KBONU,Karbon Capital Partners Units,NASDAQ
+TRVG,Trivago NV ADR,NASDAQ
+IA,Innovative Solutions and Support Inc,NASDAQ
+CRANU,Crane Harbor Acquisition II Units,NASDAQ
+GBC,Georgia Banking Company  Inc.,NASDAQ
+ACAA,Averin Capital Acquisition Corp,NASDAQ
+CRNC,Cerence Inc.,NASDAQ
+VMD,Viemed Healthcare Inc,NASDAQ
+RCAT,Red Cat Holdings Inc,NASDAQ
+GHXIU,Gores Holdings XI Units,NASDAQ
+PROK,Prokidney Corp,NASDAQ
+LILA,Liberty Latin America Ltd. Class A,NASDAQ
+CCII,Cohen Circle Acquisition Corp. II,NASDAQ
+SHIP,Seanergy Maritime Holdings Corp,NASDAQ
+WLACU,Willow Lane Acquisition Units,NASDAQ
+IEAGU,Infinite Eagle Acquisition Units,NASDAQ
+MBVIU,M3 Brigade Acquisition VI Units,NASDAQ
+ASUR,Asure Software Inc,NASDAQ
+CDRO,Codere Online Luxembourg SA,NASDAQ
+CASK,Sempreon  Inc,NASDAQ
+HCIC,Hennessy Capital Investment Corp. VIII,NASDAQ
+OYSE,Oyster Enterprises II Acquisition Corp,NASDAQ
+APXTU,Apex Treasury Units,NASDAQ
+CCAP,Crescent Capital BDC Inc,NASDAQ
+ARCI,Archimedes Tech SPAC Partners III Co,NASDAQ
+QTTB,Q32 Bio Inc.,NASDAQ
+ISTR,Investar Holding Corp,NASDAQ
+BDCI,BTC Development Corp.,NASDAQ
+BLZR,Trailblazer Acquisition Corp.,NASDAQ
+PKBK,Parke Bancorp Inc,NASDAQ
 IACOU,Idea Acquisition Units,NASDAQ
+FCNCN,First Ctzns Bancshares Del Dep Sh Repstg 1 40Th Int Non Cum Perp Pfd Ser E,NASDAQ
+TWIN,Twin Disc Inc,NASDAQ
+MESHU,Meshflow Acquisition Units,NASDAQ
 BCCQU,Bleichroeder Acquisition III Units,NASDAQ
-AFRI,Forafric Global PLC,NASDAQ
+TSBK,Timberland Bancorp Inc,NASDAQ
 ARTC,Art Technology Acquisition Corp,NASDAQ
+KRAQU,KRAKacquisition Units,NASDAQ
+HCMA,HCM III Acquisition Corp,NASDAQ
+AFRI,Forafric Global PLC,NASDAQ
 TLNC,Talon Capital Corp.,NASDAQ
 SORN,Soren Acquisition Corp,NASDAQ
-NB,NioCorp Developments Ltd.,NASDAQ
-HCMA,HCM III Acquisition Corp,NASDAQ
-MESHU,Meshflow Acquisition Units,NASDAQ
-KRAQU,KRAKacquisition Units,NASDAQ
-FRST,Primis Financial Corp,NASDAQ
-CFFI,C&F Financial Corp,NASDAQ
-FCNCN,First Ctzns Bancshares Del Dep Sh Repstg 1 40Th Int Non Cum Perp Pfd Ser E,NASDAQ
-AMAC,AMR Resources Acquisition Corp,NASDAQ
-IA,Innovative Solutions and Support Inc,NASDAQ
-VMD,Viemed Healthcare Inc,NASDAQ
-AGMB,Agomab Therapeutics NV ADR,NASDAQ
-AACI,Armada Acquisition Corp III,NASDAQ
-STLN,Starling Oncology  Inc.,NASDAQ
-DSAC,Daedalus Special Acquisition Corp,NASDAQ
-CAII,Collective Acquisition Corp. II,NASDAQ
+FRPH,FRP Holdings Inc,NASDAQ
 LRMR,Larimar Therapeutics  Inc.,NASDAQ
+CV,CapsoVision Inc,NASDAQ
+OPTX,Syntec Optics Holdings  Inc,NASDAQ
+AMAC,AMR Resources Acquisition Corp,NASDAQ
+AACI,Armada Acquisition Corp III,NASDAQ
+USCB,USCB Financial Holdings Inc,NASDAQ
+ABTC,American Bitcoin Corp.,NASDAQ
+TCPC,BlackRock TCP Capital Corp,NASDAQ
+DSAC,Daedalus Special Acquisition Corp,NASDAQ
+AGEN,Agenus Inc,NASDAQ
+IPSC,Century Therapeutics  Inc.,NASDAQ
+CAII,Collective Acquisition Corp. II,NASDAQ
 SIMAU,SM Acquisition Units,NASDAQ
+DRUG,Bright Minds Biosciences Inc.,NASDAQ
+CFFI,C&F Financial Corp,NASDAQ
 PTOR,Praetorian Acquisition Corp,NASDAQ
+AVIR,Atea Pharmaceuticals  Inc.,NASDAQ
 BLUW,Blue Water Acquisition Corp III,NASDAQ
-HTOEU,H2O America Equity Units,NASDAQ
-AMSF,Amerisafe Inc,NASDAQ
 CGCF,Cartesian Growth Corporation IV,NASDAQ
+AGMB,Agomab Therapeutics NV ADR,NASDAQ
+HTOEU,H2O America Equity Units,NASDAQ
 FNKO,Funko  Inc.,NASDAQ
-HCKT,The Hackett Group  Inc.,NASDAQ
-ASUR,Asure Software Inc,NASDAQ
-VCRE,Vicore Pharma Holding AB ADR,NASDAQ
-FERA,Fifth Era Acquisition Corp I,NASDAQ
-FSBW,FS Bancorp  Inc.,NASDAQ
-DRDB,Roman DBDR Acquisition Corp. II,NASDAQ
 LXEO,Lexeo Therapeutics  Inc.,NASDAQ
-BCML,BayCom Corp,NASDAQ
+FRST,Primis Financial Corp,NASDAQ
+PMA,PMA Graphene Technology Group Inc,NASDAQ
+ALT,Altimmune  Inc.,NASDAQ
+FERA,Fifth Era Acquisition Corp I,NASDAQ
+GPATU,GP Act III Acquisition Units,NASDAQ
 PCAP,ProCap Acquisition Corp,NASDAQ
-CDZI,Cadiz Inc,NASDAQ
-SFIX,Stitch Fix  Inc.,NASDAQ
-WSBF,Waterstone Financial Inc,NASDAQ
-SPRY,ARS Pharmaceuticals  Inc.,NASDAQ
+DRDB,Roman DBDR Acquisition Corp. II,NASDAQ
 RREV,RRE Ventures Acquisition Corp,NASDAQ
 SZZL,Sizzle Acquisition Corp II,NASDAQ
-PACH,Pioneer Acquisition I Corp,NASDAQ
-SNDL,SNDL Inc,NASDAQ
-OBA,Oxley Bridge Acquisition Ltd,NASDAQ
-CRAQ,Cal Redwood Acquisition Corp.,NASDAQ
-SLDP,Solid Power  Inc.,NASDAQ
-BRAI,Braiin Ltd,NASDAQ
-RTAC,Renatus Tactical Acquisition Corp I,NASDAQ
 METC,Ramaco Resources  Inc. Class A,NASDAQ
-NPACU,New Providence Acquisition III Units,NASDAQ
+SNDL,SNDL Inc,NASDAQ
+PACH,Pioneer Acquisition I Corp,NASDAQ
+OBA,Oxley Bridge Acquisition Ltd,NASDAQ
+ITG,ITG Inc,NASDAQ
+NNBR,NN Inc,NASDAQ
+CRAQ,Cal Redwood Acquisition Corp.,NASDAQ
+AMSF,Amerisafe Inc,NASDAQ
 BNTC,Benitec Biopharma Inc,NASDAQ
-DTIL,Precision BioSciences  Inc.,NASDAQ
-EVOX,Evolution Global Acquisition Corp,NASDAQ
-PCT,PureCycle Technologies  Inc.,NASDAQ
-LNKB,LINKBANCORP Inc,NASDAQ
-SHIP,Seanergy Maritime Holdings Corp,NASDAQ
-FDGX,First Digital Acquisition Corp Ltd.,NASDAQ
-WLAC,Willow Lane Acquisition Corp,NASDAQ
-CEPV,Cantor Equity Partners V Inc,NASDAQ
-TWIN,Twin Disc Inc,NASDAQ
-GFUZ,General Fusion Group Ltd,NASDAQ
-AGNCN,Agnc Invt 1000 DS Repstg Pref Shs Series C,NASDAQ
-INO,Inovio Pharmaceuticals Inc,NASDAQ
-AGNCZ,AGNC Investment 8 75 Fixed Rate Cumulative Redeemable Prf Shs Series H,NASDAQ
-TWFG,TWFG  Inc.,NASDAQ
-PMTR,Perimeter Acquisition I Corp,NASDAQ
-HBANL,Huntington Bancshares Dep Shs Repstg 1 40Th Int Non Cum Perp Prf Depositary,NASDAQ
-TRVG,Trivago NV ADR,NASDAQ
-SDHIU,Siddhi Acquisition Units,NASDAQ
-IACQ,Irenic Acquisition Corp,NASDAQ
-RNGT,Range Capital Acquisition Corp II,NASDAQ
-ISBA,Isabella Bank Corp,NASDAQ
-TACOU,Berto Acquisition Units,NASDAQ
-KFIIU,K F Growth Acquisition Units,NASDAQ
-CAES,Cantor Equity Partners VII Inc,NASDAQ
-ATER,Aterian Inc,NASDAQ
-GPATU,GP Act III Acquisition Units,NASDAQ
+RTAC,Renatus Tactical Acquisition Corp I,NASDAQ
+STLN,Starling Oncology  Inc.,NASDAQ
 JXG,JX Luxventure Group Inc,NASDAQ
+VCRE,Vicore Pharma Holding AB ADR,NASDAQ
+NPACU,New Providence Acquisition III Units,NASDAQ
+BCML,BayCom Corp,NASDAQ
+FDGX,First Digital Acquisition Corp Ltd.,NASDAQ
+EVOX,Evolution Global Acquisition Corp,NASDAQ
+AGNCN,Agnc Invt 1000 DS Repstg Pref Shs Series C,NASDAQ
+LNKB,LINKBANCORP Inc,NASDAQ
+CEPV,Cantor Equity Partners V Inc,NASDAQ
+WLAC,Willow Lane Acquisition Corp,NASDAQ
+FSBW,FS Bancorp  Inc.,NASDAQ
+AGNCZ,AGNC Investment 8 75 Fixed Rate Cumulative Redeemable Prf Shs Series H,NASDAQ
+PMTR,Perimeter Acquisition I Corp,NASDAQ
+SWRD,Stewards Inc,NASDAQ
+GBLI,Global Indemnity Group LLC,NASDAQ
+IACQ,Irenic Acquisition Corp,NASDAQ
+HCKT,The Hackett Group  Inc.,NASDAQ
+PMTS,CPI Card Group Inc,NASDAQ
+RNGT,Range Capital Acquisition Corp II,NASDAQ
+TWFG,TWFG  Inc.,NASDAQ
+HBANL,Huntington Bancshares Dep Shs Repstg 1 40Th Int Non Cum Perp Prf Depositary,NASDAQ
+TACOU,Berto Acquisition Units,NASDAQ
+PPHC,Public Policy Holding Company Inc,NASDAQ
+KFIIU,K F Growth Acquisition Units,NASDAQ
 GUACU,Berto Acquisition II Units,NASDAQ
+CAES,Cantor Equity Partners VII Inc,NASDAQ
 RDAGU,Republic Digital Acquisition Units,NASDAQ
 AEAQ,Activate Energy Acquisition Corp,NASDAQ
-CV,CapsoVision Inc,NASDAQ
-JMSB,John Marshall Bancorp Inc,NASDAQ
-ECX,Ecarx Holdings Inc.,NASDAQ
-WENNU,WEN Acquisition Units,NASDAQ
-ILLUU,Illumination Acquisition I Units,NASDAQ
-XFOR,X4 Pharmaceuticals  Inc.,NASDAQ
-SSP,E W Scripps Co,NASDAQ
 CLNE,Clean Energy Fuels Corp.,NASDAQ
-MKTW,MarketWise Inc,NASDAQ
+ISBA,Isabella Bank Corp,NASDAQ
+NAUT,Nautilus Biotechnology  Inc.,NASDAQ
+WENNU,WEN Acquisition Units,NASDAQ
 SAAQ,Space Asset Acquisition Corp,NASDAQ
+EIKN,Eikon Therapeutics  Inc.,NASDAQ
 AACO,Abony Acquisition Corp I,NASDAQ
-KRUS,Kura Sushi USA  Inc.,NASDAQ
-VLOSU,Velos Acquisition I Units,NASDAQ
-LPAAU,Launch One Acquisition Units,NASDAQ
-ILLU,Illumination Acquisition I Corp,NASDAQ
-LWAC,LightWave Acquisition Corp,NASDAQ
-TMS,Teamshares Inc.,NASDAQ
-CAQ,Cambridge Acquisition Corp,NASDAQ
-AVIR,Atea Pharmaceuticals  Inc.,NASDAQ
-ZKPU,Lafayette Digital Acquisition I Units,NASDAQ
-POWW,Outdoor Holding Company.,NASDAQ
-ITHA,ITHAX Acquisition Corp III,NASDAQ
-VHCP,Vine Hill Capital Investment Corp II,NASDAQ
-MEVOU,M Evo Global Acquisition II Units,NASDAQ
+ILLUU,Illumination Acquisition I Units,NASDAQ
 NPCE,NeuroPace  Inc.,NASDAQ
-CCCT,Columbus Circle Capital Corp III,NASDAQ
-SHOE,Shoe Station Group Inc,NASDAQ
-HBANP,Huntington Bancshares 4.500 Depositary Shares Rep Perp Prf Shs Series H,NASDAQ
-SVIV,Spring Valley Acquisition Corp. IV,NASDAQ
-GBLI,Global Indemnity Group LLC,NASDAQ
-ZJYL,Jin Medical International Ltd,NASDAQ
-NODK,NI Holdings Inc,NASDAQ
-ALOVU,Aldabra 4 Liquidity Opportunity Vehicle Units,NASDAQ
-TMTS,Spartacus Acquisition Corp II,NASDAQ
-FRAF,Franklin Financial Services Corp,NASDAQ
-BIXI,Bitcoin Infrastructure Acquisition Corp Ltd,NASDAQ
-LAES,Sealsq Corp,NASDAQ
-KINS,Kingstone Companies Inc,NASDAQ
-NEWT,NewtekOne  Inc.,NASDAQ
-III,Information Services Group Inc,NASDAQ
+ILLU,Illumination Acquisition I Corp,NASDAQ
 CHSCP,CHS 8 Cumulative Redeemable Pref Shs,NASDAQ
-EGHT,8x8 Inc,NASDAQ
+XFOR,X4 Pharmaceuticals  Inc.,NASDAQ
+AIOT,Powerfleet  Inc.,NASDAQ
+WSBF,Waterstone Financial Inc,NASDAQ
+POWW,Outdoor Holding Company.,NASDAQ
+TMS,Teamshares Inc.,NASDAQ
+LWAC,LightWave Acquisition Corp,NASDAQ
+VLOSU,Velos Acquisition I Units,NASDAQ
+CAQ,Cambridge Acquisition Corp,NASDAQ
+LPAAU,Launch One Acquisition Units,NASDAQ
+KINS,Kingstone Companies Inc,NASDAQ
+ITHA,ITHAX Acquisition Corp III,NASDAQ
+III,Information Services Group Inc,NASDAQ
+SABS,SAB Biotherapeutics  Inc.,NASDAQ
+VHCP,Vine Hill Capital Investment Corp II,NASDAQ
+SVIV,Spring Valley Acquisition Corp. IV,NASDAQ
+MKTW,MarketWise Inc,NASDAQ
+MEVOU,M Evo Global Acquisition II Units,NASDAQ
+CCCT,Columbus Circle Capital Corp III,NASDAQ
+JMSB,John Marshall Bancorp Inc,NASDAQ
+TLRY,Tilray Brands Inc,NASDAQ
+DTIL,Precision BioSciences  Inc.,NASDAQ
+SOHU,Sohu.com Ltd ADR,NASDAQ
+TMTS,Spartacus Acquisition Corp II,NASDAQ
+SDHIU,Siddhi Acquisition Units,NASDAQ
+ADUR,Aduro Clean Technologies Inc,NASDAQ
+VOXR,Vox Royalty Corp,NASDAQ
+HVMC,Highview Merger Corp,NASDAQ
+BIXI,Bitcoin Infrastructure Acquisition Corp Ltd,NASDAQ
+ZKPU,Lafayette Digital Acquisition I Units,NASDAQ
+HBANP,Huntington Bancshares 4.500 Depositary Shares Rep Perp Prf Shs Series H,NASDAQ
 UMBFO,Umb Finl Corp Dep Shs Repstg 1 400Th Perp Pfd Ser B,NASDAQ
 OTGA,OTG Acquisition Corp. I,NASDAQ
-MVBF,MVB Financial Corp,NASDAQ
-HVMC,Highview Merger Corp,NASDAQ
 GSRF,GSR IV Acquisition Corp,NASDAQ
+SCTX,Scribe Therapeutics Inc,NASDAQ
 OSPRU,Osprey Acquisition III Units,NASDAQ
-BRUN,Boost Run Inc,NASDAQ
-ARTNA,Artesian Resources Corp,NASDAQ
-GALT,Galectin Therapeutics Inc,NASDAQ
-GSRV,GSR V Acquisition Corp,NASDAQ
-SVAQ,Silicon Valley Acquisition Corp,NASDAQ
-OPTX,Syntec Optics Holdings  Inc,NASDAQ
-RLMD,Relmada Therapeutics Inc,NASDAQ
-SMTI,Sanara MedTech Inc.,NASDAQ
-VOXR,Vox Royalty Corp,NASDAQ
-SOHU,Sohu.com Ltd ADR,NASDAQ
+ALOVU,Aldabra 4 Liquidity Opportunity Vehicle Units,NASDAQ
 TBCVU,Thunder Bridge Capital Partners V Units,NASDAQ
-CRNC,Cerence Inc.,NASDAQ
-KYTX,Kyverna Therapeutics  Inc.,NASDAQ
-HCAC,Hall Chadwick Acquisition Corp,NASDAQ
-ALT,Altimmune  Inc.,NASDAQ
-IPSC,Century Therapeutics  Inc.,NASDAQ
-BPRN,Princeton Bancorp Inc,NASDAQ
-GPAC,General Purpose Acquisition Corp,NASDAQ
-LWAY,Lifeway Foods Inc,NASDAQ
-MYFW,First Western Financial Inc,NASDAQ
-WYFI,WhiteFiber Inc,NASDAQ
-TACHU,Titan Acquisition Units,NASDAQ
-PMTS,CPI Card Group Inc,NASDAQ
-IPXG,Inflection Point Acquisition Corp. VII,NASDAQ
-TRXB,TRex Bio  Inc.,NASDAQ
-IRHO,Iron Horse Acquisitions Corp II,NASDAQ
-QTTB,Q32 Bio Inc.,NASDAQ
-FCCO,First Community Corp (South Carolina),NASDAQ
-EIKN,Eikon Therapeutics  Inc.,NASDAQ
-DBCAU,D Boral Acquisition I Units,NASDAQ
+ARTNA,Artesian Resources Corp,NASDAQ
+FRAF,Franklin Financial Services Corp,NASDAQ
+SVAQ,Silicon Valley Acquisition Corp,NASDAQ
+SMTI,Sanara MedTech Inc.,NASDAQ
+CTRN,Citi Trends Inc,NASDAQ
 ACGLN,Arch Capital Group Depositary Shares Rep1000 Non Cumu Pref Shs Series G,NASDAQ
+GSRV,GSR V Acquisition Corp,NASDAQ
+CAMP,CAMP4 Therapeutics Corp,NASDAQ
+GLSI,Greenwich Lifesciences Inc,NASDAQ
+HWBK,Hawthorn Bancshares  Inc.,NASDAQ
+HCAC,Hall Chadwick Acquisition Corp,NASDAQ
+ZJYL,Jin Medical International Ltd,NASDAQ
+ENTA,Enanta Pharmaceuticals Inc,NASDAQ
+CDZI,Cadiz Inc,NASDAQ
+ALOY,REalloys Inc,NASDAQ
+IRHO,Iron Horse Acquisition II Corp,NASDAQ
+VFF,Village Farms International Inc,NASDAQ
+GPAC,General Purpose Acquisition Corp,NASDAQ
+MVBF,MVB Financial Corp,NASDAQ
+KYTX,Kyverna Therapeutics  Inc.,NASDAQ
+FULC,Fulcrum Therapeutics  Inc.,NASDAQ
+ROMA,Roma Green Finance Ltd,NASDAQ
+KDK,Kodiak AI Inc,NASDAQ
 ACGC,ACP Holdings Acquisition Corp,NASDAQ
+IMSR,Terrestrial Energy Inc,NASDAQ
 ESCA,Escalade Inc,NASDAQ
-PPHC,Public Policy Holding Company Inc,NASDAQ
+TACHU,Titan Acquisition Units,NASDAQ
+EDIT,Editas Medicine  Inc.,NASDAQ
+LWAY,Lifeway Foods Inc,NASDAQ
+DBCAU,D Boral Acquisition I Units,NASDAQ
 BEAGU,Bold Eagle Acquisition Units,NASDAQ
-ATLO,Ames National Corp,NASDAQ
 OIMAU,OneIM Acquisition Units,NASDAQ
 BACC,Blue Acquisition Corp.,NASDAQ
-GLSI,Greenwich Lifesciences Inc,NASDAQ
+EGHT,8x8 Inc,NASDAQ
 FGII,FG Imperii Acquisition Corp,NASDAQ
-TBCH,Turtle Beach Corporation,NASDAQ
+NODK,NI Holdings Inc,NASDAQ
+MRAM,Everspin Technologies Inc,NASDAQ
+RXST,RxSight  Inc.,NASDAQ
 ADAC,American Drive Acquisition Co,NASDAQ
-FUNC,First United Corp,NASDAQ
 LPCV,Launchpad Cadenza Acquisition Corp I,NASDAQ
+FCCO,First Community Corp (South Carolina),NASDAQ
+FUND,Sprott Focus Trust,NASDAQ
 HACQU,HCM IV Acquisition Units,NASDAQ
-HWBK,Hawthorn Bancshares  Inc.,NASDAQ
-ADUR,Aduro Clean Technologies Inc,NASDAQ
-YARW,Yarrow Bioscience  Inc.,NASDAQ
+BPRN,Princeton Bancorp Inc,NASDAQ
 KEYYU,Keystone Acquisition Units,NASDAQ
-VFF,Village Farms International Inc,NASDAQ
-FULC,Fulcrum Therapeutics  Inc.,NASDAQ
-LAND,Gladstone Land Corporation,NASDAQ
-OPI,Office Properties Income Trust,NASDAQ
-RCAT,Red Cat Holdings Inc,NASDAQ
 SHOT,RMG ML Sports Holdings,NASDAQ
+CYPH,Cypherpunk Technologies Inc,NASDAQ
+SSII,SS Innovations International  Inc.,NASDAQ
 ARCIU,Archimedes Tech SPAC Partners III Units,NASDAQ
+RCKT,Rocket Pharmaceuticals  Inc.,NASDAQ
 CUB,Lionheart Holdings,NASDAQ
-QNBC,QNB Corp,NASDAQ
+SENEB,Seneca Foods Corporation Class B,NASDAQ
+NEWT,NewtekOne  Inc.,NASDAQ
+SFIX,Stitch Fix  Inc.,NASDAQ
 TVAI,Thayer Ventures Acquisition Corporation II,NASDAQ
-IPHXU,Inflection Point Acquisition VIII Units,NASDAQ
-VABK,Virginia National Bankshares Corp,NASDAQ
-OYSEU,Oyster Enterprises II Acquisition Units,NASDAQ
 ATLQ,Atlantic Acquisition Corp I,NASDAQ
-FVCB,FVCBankcorp Inc,NASDAQ
-CMRC,Commerce.com  Inc.,NASDAQ
+GFUZ,General Fusion Group Ltd,NASDAQ
+LAND,Gladstone Land Corporation,NASDAQ
+OYSEU,Oyster Enterprises II Acquisition Units,NASDAQ
+ANTX,AN2 Therapeutics Inc,NASDAQ
+VABK,Virginia National Bankshares Corp,NASDAQ
+MYFW,First Western Financial Inc,NASDAQ
+IPHXU,Inflection Point Acquisition VIII Units,NASDAQ
 AXIN,Axiom Intelligence Acquisition Corp 1,NASDAQ
 BLZRU,Trailblazer Acquisition Units,NASDAQ
-FUND,Sprott Focus Trust,NASDAQ
-SABS,SAB Biotherapeutics  Inc.,NASDAQ
-WLCO,Wilco 63 Corp,NASDAQ
-FDMMU,Freedom Metals Acquisition Units,NASDAQ
+KRUS,Kura Sushi USA  Inc.,NASDAQ
+OPI,Office Properties Income Trust,NASDAQ
 XCBE,X3 Acquisition Corp Ltd,NASDAQ
-FLXS,Flexsteel Industries Inc,NASDAQ
-LCNB,LCNB Corp,NASDAQ
+ATLO,Ames National Corp,NASDAQ
+WLCO,Wilco 63 Corp,NASDAQ
+INO,Inovio Pharmaceuticals Inc,NASDAQ
+VRXA,Veraxa Biotech AG,NASDAQ
+SHOE,Shoe Station Group Inc,NASDAQ
+TBCH,Turtle Beach Corporation,NASDAQ
 LOVI,Live Oak Acquisition Corp. VI,NASDAQ
-ALOY,REalloys Inc,NASDAQ
-BCBP,BCB Bancorp Inc,NASDAQ
-EDIT,Editas Medicine  Inc.,NASDAQ
-TLRY,Tilray Brands Inc,NASDAQ
-ROMA,Roma Green Finance Ltd,NASDAQ
-ALCO,Alico Inc,NASDAQ
-OVLY,Oak Valley Bancorp,NASDAQ
-ENTA,Enanta Pharmaceuticals Inc,NASDAQ
-FNRN,First Northern Community Bancorp,NASDAQ
-RCKT,Rocket Pharmaceuticals  Inc.,NASDAQ
-KCHVU,Kochav Defense Acquisition Units,NASDAQ
-LSAK,Lesaka Technologies Inc,NASDAQ
-JACK,Jack in the Box Inc,NASDAQ
+CMRC,Commerce.com  Inc.,NASDAQ
+FUNC,First United Corp,NASDAQ
 BMM,Blue Moon Metals Inc.,NASDAQ
-XSLL,Xsolla SPAC 1,NASDAQ
-MTAK,Market Technology Acquisition Corp,NASDAQ
-CDNL,Cardinal Infrastructure Group Inc.,NASDAQ
-API,Agora Inc ADR,NASDAQ
-ABTC,American Bitcoin Corp.,NASDAQ
-ISNR,Snow Rothschild Acquisition Corp,NASDAQ
-ENRD,Einride AB (publ) ADR,NASDAQ
-PROF,Profound Medical Corp,NASDAQ
-ACB,Aurora Cannabis Inc.,NASDAQ
-TMCI,Treace Medical Concepts  Inc.,NASDAQ
-AGEN,Agenus Inc,NASDAQ
-ENVX,Enovix Corporation,NASDAQ
-CEPO,Cantor Equity Partners I Inc,NASDAQ
-CUBWU,Lionheart Holdings Units,NASDAQ
-SENEB,Seneca Foods Corporation Class B,NASDAQ
-NHIV,Newhold Investment Corp IV,NASDAQ
-MUZE,Muzero Acquisition Corp,NASDAQ
-JONE,Jones Ventures INTL Acquisition1 Corp,NASDAQ
-FRD,Friedman Industries  Incorporated,NASDAQ
-GASS,StealthGas Inc,NASDAQ
-SSII,SS Innovations International  Inc.,NASDAQ
-DNMX,Dynamix Corp III,NASDAQ
-CGCFU,Cartesian Growth IV Units,NASDAQ
-FWDI,Forward Industries Inc,NASDAQ
-NTRSO,Northern Trust DS Representing 1 1000th Non Cumulative Perpetual Pref Shs,NASDAQ
-BLUWU,Blue Water Acquisition III Units,NASDAQ
-OFIX,Orthofix Medical Inc.,NASDAQ
-CCIIU,Cohen Circle Acquisition II Units,NASDAQ
-ITG,ITG Inc,NASDAQ
-AMACU,AMR Resources Acquisition Units,NASDAQ
+FDMMU,Freedom Metals Acquisition Units,NASDAQ
+ALCO,Alico Inc,NASDAQ
 SLBT,SL Science Holding Ltd,NASDAQ
+PESI,Perma-Fix Environmental Services Inc,NASDAQ
+API,Agora Inc ADR,NASDAQ
+KCHVU,Kochav Defense Acquisition Units,NASDAQ
+XSLL,Xsolla SPAC 1,NASDAQ
+TMCI,Treace Medical Concepts  Inc.,NASDAQ
+FLXS,Flexsteel Industries Inc,NASDAQ
+ISNR,Snow Rothschild Acquisition Corp,NASDAQ
+MTAK,Market Technology Acquisition Corp,NASDAQ
+FVCB,FVCBankcorp Inc,NASDAQ
+BRAI,Braiin Ltd,NASDAQ
+PUSA,Powerus Corporation,NASDAQ
+CEPO,Cantor Equity Partners I Inc,NASDAQ
+FRD,Friedman Industries  Incorporated,NASDAQ
+BCBP,BCB Bancorp Inc,NASDAQ
+NTRSO,Northern Trust DS Representing 1 1000th Non Cumulative Perpetual Pref Shs,NASDAQ
+MUZE,Muzero Acquisition Corp,NASDAQ
+JACK,Jack in the Box Inc,NASDAQ
+LCNB,LCNB Corp,NASDAQ
+QNBC,QNB Corp,NASDAQ
+FNRN,First Northern Community Bancorp,NASDAQ
+JONE,Jones Ventures INTL Acquisition1 Corp,NASDAQ
+ACB,Aurora Cannabis Inc.,NASDAQ
+DNMX,Dynamix Corp III,NASDAQ
+NHIV,Newhold Investment Corp IV,NASDAQ
+CCIIU,Cohen Circle Acquisition II Units,NASDAQ
+CURR,CURRENC Group Inc.,NASDAQ
+CGCFU,Cartesian Growth IV Units,NASDAQ
 SLMBP,SLM Floating Rate Non Cumulative Pref Shs Series B,NASDAQ
-AIOT,Powerfleet  Inc.,NASDAQ
 CMTV,Community Bancorp.,NASDAQ
-LE,Lands' End  Inc.,NASDAQ
+BLUWU,Blue Water Acquisition III Units,NASDAQ
+ARCT,Arcturus Therapeutics Holdings Inc,NASDAQ
+OVLY,Oak Valley Bancorp,NASDAQ
 XTER,Xterax Corporation II,NASDAQ
-WNEB,Western New England Bancorp Inc,NASDAQ
-SORNU,Soren Acquisition Units,NASDAQ
+AMACU,AMR Resources Acquisition Units,NASDAQ
 PCAPU,Procap Acquisition Units A,NASDAQ
+CSIQ,Canadian Solar Inc.,NASDAQ
+LSAK,Lesaka Technologies Inc,NASDAQ
 TLNCU,Talon Capital Units,NASDAQ
 BDCIU,BTC Development Units,NASDAQ
 PMTRU,Perimeter Acquisition I Units,NASDAQ
-AUTL,Autolus Therapeutics PLC ADR,NASDAQ
-OCGN,Ocugen  Inc.,NASDAQ
+SORNU,Soren Acquisition Units,NASDAQ
 PACHU,Pioneer Acquisition I Units,NASDAQ
-CRAQU,Cal Redwood Acquisition Units,NASDAQ
 GIWWU,Gigcapital8 Units,NASDAQ
-PESI,Perma-Fix Environmental Services Inc,NASDAQ
 OBAWU,Oxley Bridge Acquisition Units,NASDAQ
 DMAA,Drugs Made In America Acquisition Corp.,NASDAQ
+AUTL,Autolus Therapeutics PLC ADR,NASDAQ
 IMRX,Immuneering Corporation,NASDAQ
-DSACU,Daedalus Special Acquisition Units,NASDAQ
 HCMAU,HCM III Acquisition Units,NASDAQ
+DSACU,Daedalus Special Acquisition Units,NASDAQ
+VNDA,Vanda Pharmaceuticals Inc,NASDAQ
 ARTCU,Art Technology Acquisition Units,NASDAQ
-FXNC,First National Corp,NASDAQ
 CATL,Catalyst Acquisition Corp,NASDAQ
-VRRM,Verra Mobility Corporation,NASDAQ
 IACQU,Irenic Acquisition Units,NASDAQ
-GIXXU,GigCapital9 Units,NASDAQ
-HLP,Hongli Group Inc,NASDAQ
-MRAM,Everspin Technologies Inc,NASDAQ
-TRGS,TRG Latin America Acquisitions Corp,NASDAQ
 FBLA,FB Bancorp  Inc.,NASDAQ
-AACIU,Armada Acquisition III Units,NASDAQ
-RWAY,Runway Growth Finance Corp,NASDAQ
-RMBI,Richmond Mutual Bancorporation  Inc.,NASDAQ
 ULBI,Ultralife Corp,NASDAQ
-CAIIU,Collective Acquisition II Units,NASDAQ
+GASS,StealthGas Inc,NASDAQ
+GIXXU,GigCapital9 Units,NASDAQ
+TRGS,TRG Latin America Acquisitions Corp,NASDAQ
+WNEB,Western New England Bancorp Inc,NASDAQ
+GALT,Galectin Therapeutics Inc,NASDAQ
+FXNC,First National Corp,NASDAQ
+SNFCA,Security National Financial Corp,NASDAQ
+AACIU,Armada Acquisition III Units,NASDAQ
 KROS,Keros Therapeutics  Inc.,NASDAQ
-KDK,Kodiak AI Inc,NASDAQ
-CAMP,CAMP4 Therapeutics Corp,NASDAQ
-DMAAU,Drugs Made In America Acquisition Units,NASDAQ
+CAIIU,Collective Acquisition II Units,NASDAQ
+CRAQU,Cal Redwood Acquisition Units,NASDAQ
 POLEU,Andretti Acquisition II Units,NASDAQ
+ASLE,AerSale Corp,NASDAQ
+RWAY,Runway Growth Finance Corp,NASDAQ
+DMAAU,Drugs Made In America Acquisition Units,NASDAQ
+TRDA,Entrada Therapeutics  Inc.,NASDAQ
 PTORU,Praetorian Acquisition Units,NASDAQ
-FERAU,Fifth Era Acquisition I Units,NASDAQ
 SCII,SC II Acquisition Corp,NASDAQ
 RTACU,Renatus Tactical Acquisition I Units,NASDAQ
+CDNL,Cardinal Infrastructure Group Inc.,NASDAQ
+ENRD,Einride AB (publ) ADR,NASDAQ
 ACAAU,Averin Capital Acquisition Unit,NASDAQ
-PYXS,Pyxis Oncology Inc,NASDAQ
-NAUT,Nautilus Biotechnology  Inc.,NASDAQ
 IPVV,InterPrivate Investment Partners V Inc,NASDAQ
-ALLO,Allogene Therapeutics  Inc.,NASDAQ
-NNBR,NN Inc,NASDAQ
-BETR,Better Home & Finance Holding Co,NASDAQ
+FERAU,Fifth Era Acquisition I Units,NASDAQ
+CUVL,Clinuvel Pharmaceuticals Ltd ADR,NASDAQ
+PYXS,Pyxis Oncology Inc,NASDAQ
 QADR,QDRO Acquisition Corp,NASDAQ
-HCICU,Hennessy Capital Investment VIII Units,NASDAQ
-MKLY,McKinley Acquisition Corp,NASDAQ
-VLOS,Velos Acquisition I Corp,NASDAQ
 OHAC,Oceanhawk Acquisition Corp,NASDAQ
-TTRX,Turn Therapeutics Inc,NASDAQ
+MKLY,McKinley Acquisition Corp,NASDAQ
+BIOA,BioAge Labs  Inc.,NASDAQ
+FWDI,Forward Industries Inc,NASDAQ
+VLOS,Velos Acquisition I Corp,NASDAQ
+GLOO,Gloo Holdings  Inc.,NASDAQ
+CUBWU,Lionheart Holdings Units,NASDAQ
 VNME,Vendome Acquisition Corporation I,NASDAQ
-SNFCA,Security National Financial Corp,NASDAQ
-GSRFU,GSR IV Acquisition Units,NASDAQ
-CURR,CURRENC Group Inc.,NASDAQ
+OFIX,Orthofix Medical Inc.,NASDAQ
+ENVX,Enovix Corporation,NASDAQ
 LPBBU,Launch Two Acquisition Units,NASDAQ
 RREVU,RRE Ventures Acquisition Units,NASDAQ
+HCICU,Hennessy Capital Investment VIII Units,NASDAQ
+PROF,Profound Medical Corp,NASDAQ
 SZZLU,Sizzle Acquisition II Units,NASDAQ
-MNRO,Monro  Inc.,NASDAQ
-GIBO,Gibo Holdings Ltd,NASDAQ
-IMSR,Terrestrial Energy Inc,NASDAQ
-DRDBU,Roman DBDR Acquisition II Units,NASDAQ
-MIAC,Meridian3 Industrials Acquisition Corp,NASDAQ
-IRHOU,Iron Horse Acquisition II Units,NASDAQ
-CYPH,Cypherpunk Technologies Inc,NASDAQ
-PCYO,Pure Cycle Corp,NASDAQ
-FTH,Faeth Therapeutics  Inc,NASDAQ
 FDGXU,First Digital Acquisition Units,NASDAQ
-OTGAU,OTG Acquisition I Units,NASDAQ
-ARCT,Arcturus Therapeutics Holdings Inc,NASDAQ
-STRT,Strattec Security Corp,NASDAQ
-CPZ,Calamos Long Short Equity Dynamic Income Trust Closed Fund,NASDAQ
-MCGA,Yorkville Acquisition Corp.,NASDAQ
-BIOA,BioAge Labs  Inc.,NASDAQ
-EVOXU,Evolution Global Acquisition Units,NASDAQ
-SOCA,Solarius Capital Acquisition Corp.,NASDAQ
-AEHL,Antelope Enterprise Holdings Ltd,NASDAQ
-SSAC,Spacsphere Acquisition Corp,NASDAQ
-HVMCU,Highview Merger Units,NASDAQ
-ASLE,AerSale Corp,NASDAQ
-CUVL,Clinuvel Pharmaceuticals Ltd ADR,NASDAQ
+RELL,Richardson Electronics Ltd,NASDAQ
 RNGTU,Range Capital Acquisition II Units,NASDAQ
-IGAC,Invest Green Acquisition Corporation,NASDAQ
-EFSI,Eagle Financial Services Inc,NASDAQ
-RXST,RxSight  Inc.,NASDAQ
-GNFT,Genfit SA ADR,NASDAQ
-VNDA,Vanda Pharmaceuticals Inc,NASDAQ
-DAAQ,Digital Asset Acquisition Corp,NASDAQ
+GSRFU,GSR IV Acquisition Units,NASDAQ
+DRDBU,Roman DBDR Acquisition II Units,NASDAQ
+RMBI,Richmond Mutual Bancorporation  Inc.,NASDAQ
+MIAC,Meridian3 Industrials Acquisition Corp,NASDAQ
+CPZ,Calamos Long Short Equity Dynamic Income Trust Closed Fund,NASDAQ
+ALTO,Alto Ingredients Inc,NASDAQ
+HVMCU,Highview Merger Units,NASDAQ
+OTGAU,OTG Acquisition I Units,NASDAQ
+STRT,Strattec Security Corp,NASDAQ
+YARW,Yarrow Bioscience  Inc.,NASDAQ
+MCGA,Yorkville Acquisition Corp.,NASDAQ
+EVOXU,Evolution Global Acquisition Units,NASDAQ
 OSUR,OraSure Technologies Inc,NASDAQ
-CLPT,Clearpoint Neuro Inc,NASDAQ
-TVACU,Texas Ventures Acquisition III Units,NASDAQ
+SSAC,Spacsphere Acquisition Corp,NASDAQ
+PALI,Palisade Bio Inc,NASDAQ
+SOCA,Solarius Capital Acquisition Corp.,NASDAQ
 LFCR,Lifecore Biomedical  Inc.,NASDAQ
-SWRD,Stewards Inc,NASDAQ
-SCTX,Scribe Therapeutics Inc,NASDAQ
+AOUT,American Outdoor Brands Inc,NASDAQ
+SVAQU,Silicon Valley Acquisition Units,NASDAQ
+IGAC,Invest Green Acquisition Corporation,NASDAQ
+IKT,Inhibikase Therapeutics  Inc.,NASDAQ
+DAAQ,Digital Asset Acquisition Corp,NASDAQ
+GNFT,Genfit SA ADR,NASDAQ
+TVACU,Texas Ventures Acquisition III Units,NASDAQ
+CABA,Cabaletta Bio  Inc.,NASDAQ
+AIOS,AIOS Tech Inc,NASDAQ
+AMRN,Amarin Corporation PLC ADR,NASDAQ
+FTH,Faeth Therapeutics  Inc,NASDAQ
 AEAQU,Activate Energy Acquisition Units,NASDAQ
-GRRR,Gorilla Technology Group Inc.,NASDAQ
-AACOU,Abony Acquisition I Units,NASDAQ
+IRHOU,Iron Horse Acquisition II Units,NASDAQ
 TDWD,Tailwind 2.0 Acquisition Corp,NASDAQ
+SVCO,Silvaco Group Inc,NASDAQ
+SAAQU,Space Asset Acquisition Units,NASDAQ
+NGEN,NervGen Pharma Corp,NASDAQ
+AACOU,Abony Acquisition I Units,NASDAQ
+HLP,Hongli Group Inc,NASDAQ
+GSRVU,GSR V Acquisition Units,NASDAQ
+AACP,Apogee Acquisition Corp,NASDAQ
+TDAC,Translational Development Acquisition Corp,NASDAQ
+LAB,Standard BioTools Inc.,NASDAQ
+CCCTU,Columbus Circle Capital III Units,NASDAQ
+ACGLO,Acrh Cap Group 1000 Dep Shs Repstg Non Cumulative Pref Shs Series F,NASDAQ
+CLPT,Clearpoint Neuro Inc,NASDAQ
 TWLV,Twelve Seas Investment Company III,NASDAQ
 FGIIU,Fg Imperii Acquisition Units,NASDAQ
-ARQQ,Arqit Quantum Inc,NASDAQ
-GSRVU,GSR V Acquisition Units,NASDAQ
-SAAQU,Space Asset Acquisition Units,NASDAQ
-FCNCP,First Citizens Bancshares 40 DS Rep 1 Non Cumulative Perpetual Pref Shs Series A,NASDAQ
-NKSH,National Bankshares Inc,NASDAQ
-TDAC,Translational Development Acquisition Corp,NASDAQ
-AACP,Apogee Acquisition Corp,NASDAQ
-CCCTU,Columbus Circle Capital III Units,NASDAQ
-CABA,Cabaletta Bio  Inc.,NASDAQ
-SVAQU,Silicon Valley Acquisition Units,NASDAQ
 CAQUU,Cambridge Acquisition Units,NASDAQ
-AENT,Alliance Entertainment Holding Corp,NASDAQ
-ADACU,American Drive Acquisition Units,NASDAQ
+EFSI,Eagle Financial Services Inc,NASDAQ
 LATA,Galata Acquisition Corp II,NASDAQ
+ALLO,Allogene Therapeutics  Inc.,NASDAQ
 LPCVU,Launchpad Cadenza Acquisition I Units,NASDAQ
-SVIVU,Spring Valley Acquisition IV Units,NASDAQ
-PUSA,Powerus Corporation,NASDAQ
-SUMA,SUMA Acquisition Corp,NASDAQ
-PMA,PMA Graphene Technology Group Inc,NASDAQ
-NGEN,NervGen Pharma Corp,NASDAQ
-WSBCO,Wesbanco Depositary Shs Each Repstg 1 40Th In Sh Of Fxd Rate Rst Non Cumulatv,NASDAQ
+SILC,Silicom Ltd,NASDAQ
+QSI,Quantum-Si Inc,NASDAQ
 DYOR,Insight Digital Partners II,NASDAQ
-VHCPU,Vine Hill Capital Investment II Units,NASDAQ
-DRUG,Bright Minds Biosciences Inc.,NASDAQ
-ITHAU,ITHAX Acquisition III Units,NASDAQ
-BLRK,Bluerock Acquisition Corp,NASDAQ
-ACGLO,Acrh Cap Group 1000 Dep Shs Repstg Non Cumulative Pref Shs Series F,NASDAQ
-AMRN,Amarin Corporation PLC ADR,NASDAQ
 TMTSU,Spartacus Acquisition II Units,NASDAQ
-ALTO,Alto Ingredients Inc,NASDAQ
-ACIU,AC Immune AG,NASDAQ
-IPXGU,Inflection Point Acquisition Units,NASDAQ
-BIXIU,Bitcoin Infrastructure Acquisition Units,NASDAQ
-IKT,Inhibikase Therapeutics  Inc.,NASDAQ
-LWACU,Lightwave Acquisition Units,NASDAQ
-CRAC,Crown Reserve Acquisition Corp. I,NASDAQ
-AOUT,American Outdoor Brands Inc,NASDAQ
-TVIV,Texas Ventures Acquisition IV Corp,NASDAQ
-YICCU,Yorkville International Capital Units,NASDAQ
-LTGR,Long Table Growth Corp,NASDAQ
-CFBK,CF Bankshares Inc,NASDAQ
-RELL,Richardson Electronics Ltd,NASDAQ
-BRRK,Bluerock Acquisition Corp. II,NASDAQ
-SVCC,Stellar V Capital Corp.,NASDAQ
-LOVIU,Live Oak Acquisition VI Units,NASDAQ
-RCMT,R C M Technologies Inc,NASDAQ
-WLCOU,Wilco 63 Units,NASDAQ
-XCBEU,X3 Acquisition Units,NASDAQ
-MRCO,Mercator Acquisition Corp,NASDAQ
-NNDM,Nano Dimension Ltd. ADR,NASDAQ
-HLXC,Helix Acquisition Corp III,NASDAQ
-TRDA,Entrada Therapeutics  Inc.,NASDAQ
-AZ,A2Z Cust2Mate Solutions Corp.,NASDAQ
-PEBK,Peoples Bancorp of North Carolina Inc,NASDAQ
-RGCO,RGC Resources Inc,NASDAQ
-REFI,Chicago Atlantic Real Estate Finance Inc,NASDAQ
+AVNW,Aviat Networks Inc,NASDAQ
+SUMA,SUMA Acquisition Corp,NASDAQ
+FCNCP,First Citizens Bancshares 40 DS Rep 1 Non Cumulative Perpetual Pref Shs Series A,NASDAQ
+DGXX,Digi Power X Inc,NASDAQ
+ADACU,American Drive Acquisition Units,NASDAQ
+VHCPU,Vine Hill Capital Investment II Units,NASDAQ
+BLRK,Bluerock Acquisition Corp,NASDAQ
+CNCK,Coincheck Group NV,NASDAQ
+SVIVU,Spring Valley Acquisition IV Units,NASDAQ
+ITHAU,ITHAX Acquisition III Units,NASDAQ
 BCYC,Bicycle Therapeutics PLC ADR,NASDAQ
-ACGCU,ACP Holdings Acquisition Units,NASDAQ
-SVCO,Silvaco Group Inc,NASDAQ
-CZWI,Citizens Community Bancorp Inc,NASDAQ
-ONCH,1RT Acquisition Corp.,NASDAQ
-ALTI,AlTi Global  Inc.,NASDAQ
-ISNRU,Snow Rothschild Acquisition Units,NASDAQ
+RCMT,R C M Technologies Inc,NASDAQ
+RGCO,RGC Resources Inc,NASDAQ
+BIXIU,Bitcoin Infrastructure Acquisition Units,NASDAQ
+NKSH,National Bankshares Inc,NASDAQ
+SUJA,Suja Life Inc,NASDAQ
+CRAC,Crown Reserve Acquisition Corp. I,NASDAQ
+PCYO,Pure Cycle Corp,NASDAQ
+LWACU,Lightwave Acquisition Units,NASDAQ
+LTGR,Long Table Growth Corp,NASDAQ
+TVIV,Texas Ventures Acquisition IV Corp,NASDAQ
+BRRK,Bluerock Acquisition Corp. II,NASDAQ
+WLCOU,Wilco 63 Units,NASDAQ
+SVCC,Stellar V Capital Corp.,NASDAQ
+WSTNU,Westin Acquisition Units,NASDAQ
+LOVIU,Live Oak Acquisition VI Units,NASDAQ
+YICCU,Yorkville International Capital Units,NASDAQ
+XCBEU,X3 Acquisition Units,NASDAQ
+WSBCO,Wesbanco Depositary Shs Each Repstg 1 40Th In Sh Of Fxd Rate Rst Non Cumulatv,NASDAQ
+NNDM,Nano Dimension Ltd. ADR,NASDAQ
+MRCO,Mercator Acquisition Corp,NASDAQ
 FISN,Deep Fission  Inc,NASDAQ
+CGEN,Compugen Ltd.,NASDAQ
+HLXC,Helix Acquisition Corp III,NASDAQ
+BHFAN,Brighthouse Financial 1000 DS Repstg Non Cum Pfd Ser C,NASDAQ
+ACIU,AC Immune AG,NASDAQ
+MTRX,Matrix Service Co,NASDAQ
+ACGCU,ACP Holdings Acquisition Units,NASDAQ
+HQI,Hirequest Inc,NASDAQ
+ONCH,1RT Acquisition Corp.,NASDAQ
+AENT,Alliance Entertainment Holding Corp,NASDAQ
+PDEX,Pro-Dex Inc,NASDAQ
